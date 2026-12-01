@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Performance, reliability, safety and solar integration: Installing residential batteries in Europe | pv magazine Global</title>
+<meta property="og:title" content="Installing residential batteries in Europe | pv magazine Webinar">
+<meta property="og:description" content="Residential battery storage is scaling fast across Europe, and so are questions about performance, installation effort, safety and integration with existing PV.">
+<meta property="og:image" content="https://www.pv-magazine.com/wp-content/uploads/2024/09/cropped-Group-446-270x270.png">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/pv-magazine/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://www.pv-magazine.com/wp-content/uploads/2024/09/cropped-Group-446-270x270.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pv:#004892; --pv-lt:#2f6ba7; --pv-deep:#00336a; --pv-night:#001d3d; --foot:#194052;
+  --ink:#141414; --muted:#5a6370; --line:#e1e5ea; --mist:#f2f5f8; --paper:#fff; --sun:#f5b324;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --sh-md:0 10px 30px rgba(0,51,106,.14); --sh-lg:0 28px 70px rgba(0,20,45,.45);
+  --sans:"Source Sans 3",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --serif:"Source Serif 4",Georgia,serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit;text-decoration:none}
+.box{max-width:1120px;margin:0 auto;padding:0 30px}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+.label{font-family:var(--sans);font-size:20px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--pv)}
+
+/* ===== header: faithful to pv-magazine.com ===== */
+header{position:sticky;top:0;z-index:50;background:var(--paper);transition:box-shadow .3s var(--ease)}
+header.scrolled{box-shadow:var(--sh-md)}
+.hd{max-width:1120px;margin:0 auto}
+.hd-top{background:var(--pv);display:flex;align-items:center;justify-content:space-between;padding:0 30px;height:117px;transition:height .3s var(--ease)}
+header.scrolled .hd-top{height:84px}
+.logo svg{display:block;width:330px;height:auto;fill:#fff;color:#fff;transition:width .3s var(--ease)}
+header.scrolled .logo svg{width:250px}
+.util{display:flex;align-items:center;gap:22px;color:#fff;font-size:16px;font-weight:600}
+.util a{display:flex;align-items:center;gap:8px}
+.util svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.5}
+.nav-links a.pill{background:#fff;color:var(--pv);border:1px solid #fff;border-radius:0;padding:6px 12px;display:flex;align-items:center;gap:8px}
+.nav-links a.pill svg{stroke:var(--pv)}
+.hd-nav{background:linear-gradient(0deg,var(--pv) 0%,var(--pv-lt) 100%);display:flex;align-items:center;justify-content:space-between;padding:0 30px;height:56px}
+.hd-nav nav{display:flex;gap:20px;color:#fff;font-size:20px;font-weight:600}
+.hd-nav nav a{position:relative;height:56px;display:flex;align-items:center}
+.hd-nav nav a.on::after{content:"";position:absolute;bottom:0;left:50%;transform:translateX(-50%);border:7px solid transparent;border-bottom-color:#fff}
+.edition{color:#fff;font-size:20px;font-weight:600;display:flex;align-items:center;gap:10px}
+.edition svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:1.6}
+.hd-sub{display:flex;gap:20px;padding:0 30px;height:38px;align-items:center;font-size:15px;border-bottom:1px solid var(--line)}
+.hd-sub a.on{color:var(--pv);box-shadow:inset 0 -2px 0 var(--pv);height:38px;display:flex;align-items:center}
+
+/* ===== hero + embed: one surface ===== */
+.dark-wrap{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--pv-deep) 0%,var(--pv-night) 100%);color:#fff;margin-top:22px}
+.dark-wrap::before{content:"";position:absolute;inset:-30% -10% auto 40%;height:90%;background:radial-gradient(circle,rgba(47,107,167,.65),transparent 62%);pointer-events:none}
+.dark-wrap::after{content:"";position:absolute;inset:auto 45% -30% -15%;height:75%;background:radial-gradient(circle,rgba(245,179,36,.14),transparent 65%);pointer-events:none}
+.hero{padding:64px 30px 38px;position:relative;z-index:2;display:grid;grid-template-columns:1.4fr .8fr;gap:56px;align-items:end;max-width:1120px;margin:0 auto}
+.badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:6px 14px;margin-bottom:24px}
+.dot{width:8px;height:8px;border-radius:50%;background:#ff5a4e;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,90,78,.6)}70%{box-shadow:0 0 0 10px rgba(255,90,78,0)}100%{box-shadow:0 0 0 0 rgba(255,90,78,0)}}
+.kicker{display:flex;gap:14px;align-items:center;margin-bottom:16px;font-size:14px;font-weight:600;color:rgba(255,255,255,.8)}
+.kicker b{color:var(--sun);font-weight:700;letter-spacing:1px;text-transform:uppercase}
+h1{font-family:var(--serif);font-weight:800;font-size:clamp(30px,4vw,50px);line-height:1.1;letter-spacing:-.015em;max-width:20ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 14px}
+.chip{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:7px 13px;font-size:15px;font-weight:600}
+.sub{color:rgba(255,255,255,.75);font-size:16px}
+.local{color:rgba(255,255,255,.55);font-size:14px;margin-top:6px}
+.side{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);padding:24px;backdrop-filter:blur(6px)}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 20px}
+.count div{text-align:center;background:rgba(0,0,0,.25);padding:12px 4px}
+.count b{display:block;font-size:30px;font-weight:700;font-variant-numeric:tabular-nums}
+.count span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(255,255,255,.6)}
+.liveNow{font-family:var(--serif);font-size:22px;font-weight:800;margin:14px 0 20px;display:none}
+.btn{display:flex;justify-content:center;align-items:center;background:#fff;color:var(--pv);font-weight:700;font-size:17px;padding:14px 22px;border:1px solid #fff;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.cal{display:flex;gap:8px;margin-top:10px}
+.cal a{flex:1;text-align:center;font-size:14px;font-weight:600;padding:9px;border:1px solid rgba(255,255,255,.3)}
+.cal a:hover{background:rgba(255,255,255,.08)}
+.embed-sec{padding:8px 30px 76px;position:relative;z-index:2;max-width:1120px;margin:0 auto}
+#sequel_root{min-height:520px;box-shadow:var(--sh-lg)}
+
+/* ===== stat ===== */
+.stat{padding:104px 0 88px}
+.stat .grid{display:grid;grid-template-columns:auto 1fr;gap:54px;align-items:end}
+.big{font-family:var(--serif);font-weight:800;font-size:clamp(120px,17vw,200px);line-height:.8;letter-spacing:-.04em;color:var(--pv)}
+.stat p{font-family:var(--serif);font-weight:600;font-size:clamp(22px,2.4vw,30px);line-height:1.3;max-width:26ch}
+.stat small{display:block;margin-top:16px;color:var(--muted)}
+.eds{display:flex;flex-wrap:wrap;gap:8px;margin-top:38px}
+.eds span{font-size:14px;font-weight:600;padding:6px 12px;border:1px solid var(--line);color:var(--pv)}
+
+/* ===== lede ===== */
+.lede{background:var(--mist);padding:96px 0}
+.lede .grid{display:grid;grid-template-columns:230px 1fr;gap:46px}
+.lede .label{position:sticky;top:240px;align-self:start;font-size:16px}
+.lede .body{max-width:66ch;font-size:19px;line-height:1.65;color:#2b2f35}
+.lede .body p+p{margin-top:1em}
+.lede .lead{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.45;color:var(--ink)}
+
+/* ===== mechanism band ===== */
+.mech{background:var(--pv-night);color:#fff;padding:94px 0}
+.mech h2{font-family:var(--serif);font-weight:800;font-size:clamp(28px,3.3vw,42px);line-height:1.15;max-width:24ch;margin-bottom:46px}
+.flow{display:grid;grid-template-columns:1fr 64px 1.1fr 64px 1fr;align-items:center}
+.node{border:1px solid rgba(255,255,255,.18);padding:22px;background:rgba(255,255,255,.04)}
+.node .mono{color:var(--sun);display:block;margin-bottom:10px}
+.node b{font-size:20px;display:block;margin-bottom:6px}
+.node p{color:rgba(255,255,255,.7);font-size:15.5px;line-height:1.5}
+.node.center{background:var(--pv);border-color:var(--pv-lt)}
+.node.center svg{width:150px;fill:#fff;display:block;margin-bottom:14px}
+.dashes{height:2px;margin:0 8px;background-image:linear-gradient(90deg,var(--sun) 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march .9s linear infinite}
+@keyframes march{to{background-position:12px 0}}
+
+/* ===== content rows ===== */
+.learn{padding:96px 0}
+.learn .label{margin-bottom:26px;display:block}
+.row{display:grid;grid-template-columns:64px 1fr 1.1fr;gap:28px;padding:30px 18px 30px 10px;border-top:1px solid var(--line);position:relative;transition:background .35s var(--ease)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:0;background:var(--pv);transition:width .5s var(--ease)}
+.row:hover{background:var(--mist)}.row:hover::before{width:100%}
+.row .n{color:var(--pv);padding-top:5px}
+.row h3{font-family:var(--serif);font-weight:800;font-size:22px;line-height:1.25}
+.row p{color:var(--muted);line-height:1.6;font-size:17px}
+
+/* ===== speakers ===== */
+.speakers{background:var(--mist);padding:88px 0}
+.speakers .label{display:block;margin-bottom:26px}
+.sp{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.person{padding:28px 20px 28px 0;display:flex;gap:18px;align-items:center}
+.person img{width:84px;height:84px;border-radius:50%;object-fit:cover;background:#dfe6ee}
+.role{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--pv);text-transform:uppercase}
+.person b{display:block;font-family:var(--serif);font-weight:800;font-size:21px;margin:3px 0}
+.person span{color:var(--muted);font-size:16px}
+
+/* ===== CTA ===== */
+.cta{background:var(--pv);color:#fff;padding:86px 0}
+.cta .box{display:flex;justify-content:space-between;align-items:center;gap:36px;flex-wrap:wrap}
+.cta h2{font-family:var(--serif);font-weight:800;font-size:clamp(30px,3.8vw,48px);line-height:1.08;max-width:20ch}
+.cta .btn{padding:16px 32px}
+
+/* ===== footer: mirrors theirs ===== */
+footer{background:var(--foot);color:#fff;padding:64px 0 28px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+footer h4{font-family:var(--serif);font-weight:800;font-size:17px;margin-bottom:14px}
+footer li{list-style:none;margin-bottom:8px}
+footer a:hover{text-decoration:underline}
+.frow{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;align-items:end;margin-top:56px}
+.frow h4{font-size:22px;margin-bottom:6px}
+.nl{display:flex;align-items:center;gap:18px;margin-top:18px}
+.nl input{width:320px;max-width:100%;padding:11px 12px;border:0;font-family:inherit;font-size:14px}
+.nl button{background:none;border:0;color:#fff;font-weight:700;font-family:inherit;font-size:15px;cursor:pointer}
+.adv{font-family:var(--serif);font-weight:800;font-size:17px}
+.soc{display:flex;gap:18px;justify-content:flex-end}
+.soc svg{width:20px;height:20px;fill:#fff}
+.legal{border-top:1px solid rgba(255,255,255,.25);margin-top:52px;padding-top:24px;text-align:center}
+.legal div{display:flex;gap:28px;justify-content:center;margin-bottom:22px}
+.legal small{opacity:.75}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+
+@media (max-width:960px){
+  .hd-top{height:76px;padding:0 18px}.logo svg{width:200px}header.scrolled .logo svg{width:180px}header.scrolled .hd-top{height:66px}
+  .util a:not(.pill){display:none}.util{gap:10px}
+  .hd-nav{height:48px;padding:0 18px}.hd-nav nav{font-size:17px;gap:16px}.hd-nav nav a{height:48px}.edition{display:none}
+  .hd-sub{overflow-x:auto;white-space:nowrap;padding:0 18px;font-size:14px}
+  .box{padding:0 18px}
+  .hero{grid-template-columns:1fr;gap:28px;padding:42px 18px 30px}.embed-sec{padding:8px 18px 56px}
+  .stat .grid,.lede .grid{grid-template-columns:1fr;gap:24px}.lede .label{position:static}
+  .flow{grid-template-columns:1fr}
+  .dashes{width:2px;height:32px;margin:0 auto;background-image:linear-gradient(180deg,var(--sun) 55%,transparent 0);background-size:2px 12px;background-repeat:repeat-y;animation:none}
+  .row{grid-template-columns:40px 1fr}.row p{grid-column:2}
+  .sp{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}.frow{grid-template-columns:1fr}.soc{justify-content:flex-start}
+}
+@media (max-width:420px){.count b{font-size:24px}.hd-nav nav{font-size:16px;gap:12px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pvlogo" viewBox="0 0 328 61"><path fill="currentColor" d="M319.218 27.4552H311.005V22.0467C311.005 19.714 312.542 18.2071 315.154 18.2071C317.765 18.2071 319.218 19.714 319.218 22.0467V27.4552ZM327.979 37.756V35.4234H319.408V38.9533C319.408 41.2034 318.144 42.7103 315.175 42.7103C312.458 42.7103 311.026 41.2034 311.026 38.9533V31.2122H328V23.244C328 16.4731 323.03 11.8078 315.091 11.8078C307.151 11.8078 301.823 16.4731 301.823 23.244V37.6734C301.823 44.5063 307.235 49.1096 315.091 49.1096C322.946 49.1096 328 44.6095 328 37.756M295.337 48.511V20.8494C295.337 15.4409 292.094 11.8284 286.134 11.8284C282.154 11.8284 278.637 14.0166 276.847 18.2897L276.299 12.4271H268.086V48.511H277.563V23.244C277.563 21.3655 279.269 18.2897 282.154 18.2897C284.323 18.2897 285.86 19.714 285.86 21.9022V48.511H295.337ZM260.863 12.4271H251.386V48.5316H260.863V12.4064V12.4271ZM260.673 0.020643H251.47V7.61726H260.673V0V0.020643ZM246.058 16.2667V12.4271H222.408V19.198H235.865L221.524 44.6921V48.5316H245.616V41.4717H231.99L246.079 16.2873L246.058 16.2667ZM206.803 39.4281C206.803 41.6162 204.634 43.1851 202.023 43.1851C199.685 43.1851 198.422 41.7607 198.422 39.7997V37.7766C198.422 34.4738 201.117 32.6572 206.803 31.6044V39.4281ZM218.175 49.1303V43.4948C216.638 43.4122 216.006 42.8135 216.006 41.6162V22.8105C216.006 16.4937 212.215 11.8284 203.56 11.8284C194.905 11.8284 190.924 16.1841 190.924 21.9848V24.2349H199.58V21.6132C199.58 19.4457 200.485 18.3103 203.097 18.3103C205.708 18.3103 206.803 19.5076 206.803 21.4687V26.6501C196.695 28.7557 189.387 31.5425 189.387 38.8294V39.8822C189.387 45.7448 193.536 49.1303 199.222 49.1303C203.455 49.1303 206.803 47.5614 208.888 44.5476C209.794 47.7885 212.405 49.1303 215.922 49.1303H218.175ZM178.099 51.1739C178.099 53.2795 176.288 54.8484 171.971 54.8484C167.654 54.8484 165.737 53.3415 165.737 51.2359V49.3574C165.737 47.2518 167.717 45.8274 171.971 45.8274C176.583 45.8274 178.099 47.1692 178.099 49.2748V51.1533V51.1739ZM175.656 25.9069C175.656 28.0125 174.035 29.664 171.423 29.664C168.812 29.664 167.191 28.0125 167.191 25.9069V21.6958C167.191 19.5076 168.728 17.8562 171.423 17.8562C174.119 17.8562 175.656 19.5076 175.656 21.6958V25.9069ZM188.292 11.5394C188.292 10.7756 188.292 10.0325 188.018 8.52555H181.153C181.153 10.7756 180.332 12.4271 176.562 12.4271C175.741 12.4271 174.224 11.8284 171.423 11.8284C164.032 11.8284 158.346 16.4112 158.346 22.3563V24.689C158.346 28.5905 160.325 32.4301 164.032 33.6274C160.409 34.0816 157.63 36.7858 157.63 39.3455C157.63 41.5956 159.335 43.7838 162.684 44.754C159.083 45.7242 157.082 48.0569 157.082 50.6166V52.268C157.082 57.532 163.4 61 171.887 61C181.174 61 186.607 56.7063 186.607 50.5547V48.8206C186.607 43.4122 182.374 39.8822 172.708 39.8822C166.938 39.8822 165.316 38.9739 165.316 37.467C165.316 36.1871 166.496 34.9899 168.475 34.9899C169.107 35.1344 170.728 35.2169 171.445 35.2169C179.384 35.2169 184.628 30.9232 184.628 24.9161V22.2944C184.628 19.6728 183.28 17.402 180.921 15.5235C182.016 15.9777 182.901 16.1222 183.806 16.1222C186.249 16.1222 188.313 14.5533 188.313 11.5394M141.919 39.4281C141.919 41.6162 139.75 43.1851 137.139 43.1851C134.801 43.1851 133.517 41.7607 133.517 39.7997V37.7766C133.517 34.4738 136.233 32.6572 141.919 31.6044V39.4281ZM153.291 49.1303V43.4948C151.754 43.4122 151.122 42.8135 151.122 41.6162V22.8105C151.122 16.4937 147.331 11.8284 138.676 11.8284C130.021 11.8284 126.04 16.1841 126.04 21.9848V24.2349H134.696V21.6132C134.696 19.4457 135.601 18.3103 138.213 18.3103C140.824 18.3103 141.919 19.5076 141.919 21.4687V26.6501C131.811 28.7557 124.503 31.5425 124.503 38.8294V39.8822C124.503 45.7448 128.652 49.1303 134.338 49.1303C138.571 49.1303 141.919 47.5614 143.983 44.5476C144.889 47.7885 147.5 49.1303 151.017 49.1303H153.27H153.291ZM119.259 48.5316V20.932C119.259 15.2964 116.1 11.8284 110.604 11.8284C106.624 11.8284 103.57 13.645 101.949 17.8355C100.769 14.1611 98.1578 11.8284 94.1776 11.8284C90.1974 11.8284 87.228 13.934 85.6907 18.1452L84.8693 12.4271H76.6562V48.511H86.1329V23.244C86.1329 21.2829 87.3122 18.2897 90.0921 18.2897C91.9874 18.2897 93.1667 19.6315 93.1667 21.5926V48.511H102.728V23.4711C102.728 21.51 103.802 18.4342 106.518 18.4342C108.603 18.4342 109.762 19.7966 109.762 21.7371V48.511H119.238L119.259 48.5316ZM58.5662 12.4064H49.637L45.7621 30.3039L44.4143 37.2193L43.0665 30.3039L39.002 12.4064H29.7148L40.0128 48.4904H48.3102L58.6083 12.4064H58.5662ZM17.6899 38.2721C17.6899 41.0589 16.1526 42.5658 13.6254 42.5658C11.0983 42.5658 9.47673 40.9144 9.47673 38.4992V22.2531C9.47673 19.6315 11.3721 18.1865 13.6254 18.1865C16.1526 18.1865 17.6899 19.6108 17.6899 22.4802V38.2721ZM26.9771 39.779V21.7371C26.9771 15.957 23.3759 11.8078 16.8686 11.8078C13.1621 11.8078 9.6452 13.2322 7.83409 16.535L7.28655 12.4064H0V60.2981H9.47673V45.5591C11.8143 47.9536 14.0677 49.089 17.8584 49.089C22.9126 49.089 26.9771 44.9604 26.9771 39.7584"/></symbol></svg>
+
+<header id="hdr">
+  <div class="hd">
+    <div class="hd-top">
+      <a class="logo" href="https://www.pv-magazine.com/" target="_blank" aria-label="pv magazine"><svg viewBox="0 0 328 61"><use href="#pvlogo"/></svg></a>
+      <div class="util nav-links">
+        <a href="https://www.pv-magazine.com/?s=" target="_blank"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>Search</a>
+        <a href="#newsletter"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14"/><path d="M2.5 5l9.5 8 9.5-8"/></svg>Newsletter</a>
+        <a href="https://shop.pv-magazine.com/en/my-account/" target="_blank"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M3.5 21c1-4.5 4.5-7 8.5-7s7.5 2.5 8.5 7"/></svg>Login</a>
+        <a class="pill" href="https://www.pv-magazine.com/magazine/magazine-subscriptions/" target="_blank"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Subscribe</a>
+      </div>
+    </div>
+    <div class="hd-nav">
+      <nav>
+        <a href="https://www.pv-magazine.com/latest-news/" target="_blank">News &amp; Analysis</a>
+        <a href="https://www.pv-magazine.com/magazine/" target="_blank">Magazine</a>
+        <a class="on" href="https://www.pv-magazine.com/events/" target="_blank">Events</a>
+        <a href="https://www.pv-magazine.com/pv-magazine-awards/" target="_blank">More</a>
+      </nav>
+      <span class="edition">pv magazine Global <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+    </div>
+    <div class="hd-sub">
+      <a href="https://www.pv-magazine.com/pv-magazine-events/" target="_blank">Week Europe 2026</a>
+      <a href="https://www.pv-magazine.com/events/" target="_blank">Overview</a>
+      <a href="https://www.pv-magazine.com/events/pv-mag-events/" target="_blank">Events</a>
+      <a class="on" href="https://www.pv-magazine.com/events/webinars/" target="_blank">Webinars</a>
+      <a href="https://www.pv-magazine.com/webinarplus/" target="_blank">Webinar+</a>
+      <a href="https://www.pv-magazine.com/events/on-demand/" target="_blank">On-Demand</a>
+      <a href="https://www.pv-magazine.com/events/partner-events/" target="_blank">Partner Events</a>
+      <a href="https://www.pv-magazine.com/events/events-calendar/" target="_blank">Events Calendar</a>
+    </div>
+  </div>
+</header>
+
+<div class="dark-wrap">
+  <section class="hero">
+    <div>
+      <div class="badge"><span class="dot" id="dot"></span><span class="mono" id="badgeTxt">Live Webinar</span></div>
+      <div class="kicker"><b>pv magazine Webinar</b><span>with Huawei Digital Power</span></div>
+      <h1>Performance, reliability, safety and solar integration: Installing residential batteries in Europe</h1>
+      <div class="chips"><span class="chip">17 Dec 2026</span><span class="chip">10:00 am CET, Berlin</span><span class="chip">60 min</span><span class="chip">English</span><span class="chip">Free</span></div>
+      <div class="sub">Streaming live and on-demand on pv-magazine.com</div>
+      <div class="local" id="localTime"></div>
+    </div>
+    <aside class="side" id="register">
+      <div class="mono" id="sideLabel" style="color:rgba(255,255,255,.7)">Starts in</div>
+      <div class="count" id="count"><div><b id="d">0</b><span>DAYS</span></div><div><b id="h">00</b><span>HRS</span></div><div><b id="m">00</b><span>MIN</span></div><div><b id="s">00</b><span>SEC</span></div></div>
+      <div class="liveNow" id="liveNow">We’re live now. Join below.</div>
+      <a class="btn" href="#sequel_root" id="mainCta">Register now</a>
+      <div class="cal" id="cal"><a id="gcal" target="_blank">Google Calendar</a><a id="ics" download="pv-magazine-webinar.ics">iCal / Outlook</a></div>
+    </aside>
+  </section>
+  <section class="embed-sec"><div id="sequel_root"></div></section>
+</div>
+
+<section class="stat">
+  <div class="box">
+    <div class="grid reveal">
+      <div class="big">12</div>
+      <div>
+        <p>pv magazine editions, from Deutschland to India, all bringing readers back to one home.</p>
+        <small class="mono">pv magazine edition network</small>
+      </div>
+    </div>
+    <div class="eds reveal"><span>Global</span><span>Deutschland</span><span>España</span><span>France</span><span>Italia</span><span>USA</span><span>México</span><span>Latinoamérica</span><span>Brasil</span><span>Australia</span><span>India</span><span>China</span></div>
+  </div>
+</section>
+
+<section class="lede">
+  <div class="box grid">
+    <div class="label">About this webinar</div>
+    <div class="body reveal">
+      <p class="lead">Residential battery storage is scaling fast across Europe, and so are questions about performance, installation effort, safety and how to manage integration with existing PV systems.</p>
+      <p>In this pv magazine Webinar, we’ll explore how installers and distributors are under pressure to meet demand and also ensure they uphold standards around system safety and reliability for customers. Huawei will present their new LUTERRA S2 home battery system, launched in Europe in November 2026, as a case study of where residential storage design is heading.</p>
+      <p>We will learn what industry-standard safety certification looks like in practice and what to ask of any storage system manufacturer before selling or installing a battery.</p>
+      <p>Questions for this webinar can be submitted when registering or in the chat during the live webinar. Registration for this webinar is free of charge.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mech">
+  <div class="box">
+    <h2 class="reveal">From the newsroom to the webinar to the partner, all on pv-magazine.com.</h2>
+    <div class="flow reveal">
+      <div class="node"><span class="mono">Read</span><b>Readers find the story</b><p>Energy storage coverage on pv-magazine.com links straight into the session.</p></div>
+      <div class="dashes"></div>
+      <div class="node center"><svg viewBox="0 0 328 61"><use href="#pvlogo"/></svg><b>They watch on pv-magazine.com</b><p style="color:rgba(255,255,255,.85)">Live and on-demand, surrounded by your articles, newsletter and partner placements.</p></div>
+      <div class="dashes"></div>
+      <div class="node"><span class="mono">Partner</span><b>Richer leads for partners</b><p>Who watched, for how long, what they asked and clicked, synced to your CRM.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="learn">
+  <div class="box">
+    <span class="label">pv magazine Webinar content</span>
+    <div class="row reveal"><span class="mono n">01</span><h3>Performance, safety standards and system reliability</h3><p>What residential battery installation should deliver, and what industry-standard safety certification looks like in practice.</p></div>
+    <div class="row reveal"><span class="mono n">02</span><h3>How to add storage to existing PV</h3><p>Integration with other assets, low noise levels and the householder’s day-to-day experience.</p></div>
+    <div class="row reveal"><span class="mono n">03</span><h3>What AI-driven energy management can deliver</h3><p>Forecasting and scheduling the battery from an app to deliver more value for the householder.</p></div>
+    <div class="row reveal"><span class="mono n">04</span><h3>How simpler design helps the channel</h3><p>Why an integrated, stackable design eases installation, commissioning and stock planning for distributors and installers.</p></div>
+  </div>
+</section>
+
+<section class="speakers">
+  <div class="box">
+    <span class="label">Speakers</span>
+    <div class="sp">
+      <div class="person"><img src="https://www.pv-magazine.com/wp-content/uploads/2026/12/Bouke-van-der-Weerdt-150x150.png" alt="Bouke van der Weerdt"><div><span class="role">Speaker</span><b>Bouke van der Weerdt</b><span>Chief Technical Officer, Huawei Digital Power, Benelux &amp; Ireland</span></div></div>
+      <div class="person"><img src="https://www.pv-magazine.com/wp-content/uploads/2025/08/Blathnaid-ODea-500x500-1-150x150.png" alt="Blathnaid O’Dea"><div><span class="role">Moderator</span><b>Blathnaid O’Dea</b><span>Features Editor, pv magazine</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="box">
+    <h2>Save your seat for 17 December on pv-magazine.com.</h2>
+    <a class="btn" href="#sequel_root" id="ctaBtn">Register now</a>
+  </div>
+</section>
+
+<footer id="newsletter">
+  <div class="box">
+    <div class="fgrid">
+      <div><h4>News &amp; Analysis</h4><ul><li><a href="https://www.pv-magazine.com/category/markets-policy/" target="_blank">Markets &amp; Policy</a></li><li><a href="https://www.pv-magazine.com/category/technology-products/" target="_blank">Technology &amp; Products</a></li><li><a href="https://www.pv-magazine.com/category/applications-installations/" target="_blank">Applications &amp; Installations</a></li><li><a href="https://www.pv-magazine.com/category/research-development/" target="_blank">Research &amp; Development</a></li></ul></div>
+      <div><h4>Magazine</h4><ul><li><a href="https://www.pv-magazine.com/magazine/magazine-subscriptions/" target="_blank">Subscribe</a></li><li><a href="https://www.pv-magazine.com/magazine/magazine-archive/" target="_blank">Magazine Archive</a></li></ul></div>
+      <div><h4>Events</h4><ul><li><a href="https://www.pv-magazine.com/events/" target="_blank">Overview</a></li><li><a href="https://www.pv-magazine.com/events/pv-mag-events/" target="_blank">Events</a></li><li><a href="https://www.pv-magazine.com/events/webinars/" target="_blank">Webinars</a></li><li><a href="https://www.pv-magazine.com/events/on-demand/" target="_blank">On-Demand</a></li><li><a href="https://www.pv-magazine.com/events/partner-events/" target="_blank">Partner Events</a></li><li><a href="https://www.pv-magazine.com/events/events-calendar/" target="_blank">Events Calendar</a></li></ul></div>
+      <div><h4>Helpful Links</h4><ul><li><a href="http://shop.pv-magazine.com" target="_blank">pv magazine Shop</a></li><li><a href="https://www.pv-magazine.com/info/about-us/" target="_blank">About Us</a></li><li><a href="https://www.pv-magazine.com/info/pv-magazine-team/" target="_blank">pv magazine Team</a></li><li><a href="https://www.pv-magazine.com/info/contact-us/" target="_blank">Contact Us</a></li><li><a href="https://www.pv-magazine.com/info/community-standards/" target="_blank">Community Standards</a></li></ul></div>
+    </div>
+    <div class="frow">
+      <div><h4>Daily PV news direct to your inbox</h4><div>Sign up to our daily newsletter below by entering your email</div>
+        <div class="nl"><input type="email" placeholder="newsletter@pv.com" aria-label="Email"><button type="button">Sign Up</button></div></div>
+      <a class="adv" href="https://www.pv-magazine.com/info/advertising-contacts/" target="_blank">Advertise with us</a>
+      <div class="soc">
+        <a href="https://x.com/pvmagazine" target="_blank" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+        <a href="https://www.facebook.com/pvmagazine" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.6V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V13h2.7v8z"/></svg></a>
+        <a href="https://www.linkedin.com/company/pv-magazine" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a>
+        <a href="https://www.youtube.com/channel/UCm7yeii8VfSPzZ3TWHdbFCw" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.8.3c-.4.1-1.4.1-2.3 1C1.2 5.6 1 7.2 1 7.2S.8 9.1.8 11v1.8c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2 .9 2.5 1 1.8.2 7.6.3 7.6.3s4.6 0 7.8-.3c.4-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8V11c0-1.9-.2-3.8-.2-3.8zM9.7 14.7V8.3l6.2 3.2z"/></svg></a>
+      </div>
+    </div>
+    <div class="legal">
+      <div><a href="https://www.pv-magazine.com/legal/terms-conditions/" target="_blank">Terms &amp; Conditions</a><a href="https://privacy.pv-magazine.com/en/" target="_blank">Privacy Policy</a><a href="https://www.pv-magazine.com/legal/legal-notice/" target="_blank">Legal Notice</a></div>
+      <small>© pv magazine 2026</small>
+    </div>
+  </div>
+</footer>
+
+<script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{Sequel.renderEvent({eventId:"a49d8688-11b4-4e4f-af4a-7be67c8dce7a"})});
+(function stripBorder(){
+  const c=document.getElementById("sequel_root").firstElementChild;
+  if(c&&c.shadowRoot){const st=document.createElement("style");st.textContent="iframe.sequel-iframe{border:none !important}";c.shadowRoot.appendChild(st);}
+  else{setTimeout(stripBorder,200);}
+})();
+const EVENT={title:"pv magazine Webinar: Installing residential batteries in Europe",
+  start:new Date("2026-12-17T10:00:00+01:00"),mins:60,
+  details:"Performance, reliability, safety and solar integration: Installing residential batteries in Europe. A pv magazine Webinar with Huawei Digital Power.",
+  location:"https://www.pv-magazine.com/events/webinars/"};
+const end=new Date(EVENT.start.getTime()+EVENT.mins*60000);
+const utc=d=>d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+document.getElementById("gcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(EVENT.title)+"&dates="+utc(EVENT.start)+"/"+utc(end)+"&details="+encodeURIComponent(EVENT.details)+"&location="+encodeURIComponent(EVENT.location);
+const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//pv magazine//Webinar//EN","BEGIN:VEVENT","UID:pvmag-resbattery-20261217","DTSTAMP:"+utc(new Date()),"DTSTART:"+utc(EVENT.start),"DTEND:"+utc(end),"SUMMARY:"+EVENT.title,"DESCRIPTION:"+EVENT.details,"LOCATION:"+EVENT.location,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+document.getElementById("ics").href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+try{const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
+  if(!/Berlin|Vienna|Paris|Madrid|Rome|Amsterdam|Brussels|Prague/.test(tz)){document.getElementById("localTime").textContent="Your time: "+EVENT.start.toLocaleString([], {weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit",timeZoneName:"short"});}}catch(e){}
+const pad=n=>String(n).padStart(2,"0"), $=id=>document.getElementById(id);
+function tick(){
+  const now=Date.now(), ms=EVENT.start-now;
+  if(now>end){$("badgeTxt").textContent="On Demand";$("dot").style.display="none";$("sideLabel").textContent="Recording available";
+    $("count").style.display="none";$("cal").style.display="none";$("mainCta").textContent="Watch the recording";$("ctaBtn").textContent="Watch the recording";
+    document.querySelector(".cta h2").textContent="Watch the recording on pv-magazine.com.";return false;}
+  if(ms<=0){$("count").style.display="none";$("liveNow").style.display="block";$("sideLabel").textContent="Happening now";$("mainCta").textContent="Join live";$("cal").style.display="none";return true;}
+  const s=Math.floor(ms/1000);
+  $("d").textContent=Math.floor(s/86400);$("h").textContent=pad(Math.floor(s%86400/3600));$("m").textContent=pad(Math.floor(s%3600/60));$("s").textContent=pad(s%60);return true;
+}
+if(tick()){const t=setInterval(()=>{if(!tick())clearInterval(t)},1000);}
+addEventListener("scroll",()=>$("hdr").classList.toggle("scrolled",scrollY>8),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
