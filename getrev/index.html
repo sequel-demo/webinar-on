@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The End of the Read-Through: How AI Agents Are Rewriting Content Syndication | GetRev</title>
+<meta name="description" content="Buyers still want your eBook. They just don't want to read it. Live on getrev.ai.">
+<meta property="og:title" content="The End of the Read-Through: How AI Agents Are Rewriting Content Syndication">
+<meta property="og:description" content="Buyers still want your eBook. They just don't want to read it. Live on getrev.ai.">
+<meta property="og:image" content="https://getrev.ai/og-default.png">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/getrev/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://getrev.ai/favicon.svg?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://prod-assets.sequelvideo.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>:root{--display:'Montserrat',system-ui,sans-serif;--body:'Montserrat',system-ui,sans-serif;--ink:#12191C;--sub:#4a5560;--bg:#fff;--bg2:#F2F8F4;--line:#DCE0E4;--accent:#3FBF7F;--accentText:#008549;--green:#008549;--dark:#161F22;--ease:cubic-bezier(.16,1,.3,1)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.08}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(26px);transition:opacity .6s var(--ease),transform .6s var(--ease)}.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}.stagger.in>*:nth-child(3){transition-delay:.16s}.stagger.in>*:nth-child(4){transition-delay:.24s}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+@keyframes march{to{background-position:12px 0}}
+.nav{position:sticky;top:0;z-index:60;transition:box-shadow .25s,background .25s}
+.nav.scrolled{box-shadow:0 8px 28px rgba(0,0,0,.08);backdrop-filter:saturate(180%) blur(10px)}
+.nav-inner{display:flex;align-items:center;gap:28px;transition:height .25s var(--ease)}
+.nav-links{display:flex;align-items:center;gap:26px;margin:0 auto}
+.nav-links a{display:inline-flex;align-items:center;gap:5px;position:relative}
+.caret{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2.4;opacity:.65}
+.dark-wrap{position:relative;overflow:hidden;color:#fff}
+.dark-wrap::before,.dark-wrap::after{content:"";position:absolute;pointer-events:none}
+.hero{position:relative;z-index:2;padding:72px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end}
+.live{display:inline-flex;align-items:center;gap:9px;border-radius:999px;padding:7px 15px;font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:22px}
+.live .dot{width:8px;height:8px;border-radius:50%;animation:pulse 1.6s infinite}
+.hero h1{font-size:clamp(36px,5.2vw,64px);margin-bottom:22px;max-width:15ch}
+.hero .lead{font-size:18px;opacity:.82;max-width:58ch;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500}
+.chip svg{width:15px;height:15px;stroke:currentColor;opacity:.8}
+.subline{font-size:14px;opacity:.7;margin-bottom:6px}.localtime{font-size:13px;opacity:.55;min-height:20px;margin-bottom:24px}
+.countdown{display:flex;gap:10px;margin-bottom:26px}
+.cd{width:74px;padding:12px 0 9px;text-align:center;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.cd b{display:block;font-family:var(--display);font-size:28px;line-height:1;font-variant-numeric:tabular-nums}
+.cd span{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px}
+.cd-live{font-family:var(--display);font-weight:700;font-size:18px;display:flex;align-items:center;gap:10px}
+.actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.cal{display:flex;gap:8px;align-items:center;font-size:13px;opacity:.9}
+.cal a{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 13px;font-weight:600;transition:transform .18s var(--ease),border-color .18s}
+.cal a:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.6)}.cal svg{width:14px;height:14px;stroke:currentColor}
+.statcard{border-radius:20px;padding:30px 28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px)}
+.statcard .k{opacity:.7;margin-bottom:14px}.statcard .n{font-family:var(--display);font-size:56px;line-height:1;letter-spacing:-.03em}
+.statcard p{font-size:14.5px;opacity:.78;margin-top:12px}.statcard .src{font-size:11.5px;opacity:.5;margin-top:10px}
+.embed-sec{position:relative;z-index:2;padding:8px 0 80px}
+#sequel_root{min-height:520px}
+.pull{padding:120px 0 96px;background:var(--bg)}
+.pull-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:end}
+.pull .big{font-family:var(--display);font-size:clamp(96px,15vw,176px);line-height:.85;letter-spacing:-.05em;color:var(--accentText)}
+.pull h2{font-size:clamp(26px,3vw,38px);margin-bottom:14px}.pull p{color:var(--sub);max-width:52ch}.pull .src{font-size:12.5px;color:var(--sub);margin-top:14px;opacity:.8}
+.lede{padding:40px 0 110px;background:var(--bg)}
+.lede-grid{display:grid;grid-template-columns:220px 1fr;gap:48px;border-top:1px solid var(--line);padding-top:48px}
+.lede .side{position:sticky;top:120px;align-self:start;color:var(--accentText)}
+.lede .body{max-width:66ch;font-size:19px;line-height:1.7}.lede .body p+p{margin-top:20px}.lede .body strong{font-weight:700}
+.mech{padding:110px 0;color:#fff;position:relative;overflow:hidden}
+.mech h2{font-size:clamp(30px,3.6vw,46px);max-width:20ch;margin-bottom:56px}
+.flow{display:grid;grid-template-columns:1fr 56px 1fr 56px 1fr 56px 1fr;align-items:center}
+.flow.three{grid-template-columns:1fr 64px 1fr 64px 1fr}
+.node{border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:24px 20px;background:rgba(255,255,255,.04);min-height:170px;transition:transform .3s var(--ease),border-color .3s}
+.node:hover{transform:translateY(-6px);border-color:var(--accent)}
+.node .mono{color:var(--accent);display:block;margin-bottom:14px}.node h3{font-size:19px;margin-bottom:8px}.node p{font-size:14px;opacity:.72}
+.dashes{height:2px;background-image:linear-gradient(90deg,var(--accent) 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march 900ms linear infinite}
+.learn{padding:110px 0;background:var(--bg2)}
+.learn h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:46px;max-width:18ch}
+.row{display:grid;grid-template-columns:72px 1fr 1.15fr;gap:28px;padding:34px 18px 34px 8px;border-top:1px solid var(--line);position:relative;transition:background .35s var(--ease)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--ink);transition:width .5s var(--ease)}
+.row:hover::before{width:100%}.row:hover{background:rgba(0,0,0,.02)}
+.row .mono{color:var(--accentText);padding-top:6px}.row h3{font-size:22px}.row p{color:var(--sub)}
+.speakers{padding:104px 0;background:var(--bg)}
+.speakers h2{font-size:clamp(28px,3.2vw,40px);margin-bottom:44px}
+.spk{display:grid;grid-template-columns:repeat(2,minmax(0,360px));gap:32px}
+.sp{display:flex;gap:18px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+.av{width:76px;height:76px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:22px}
+.sp h3{font-size:18px}.sp p{font-size:14px;color:var(--sub)}.sp .ph{font-size:11px;color:var(--sub);opacity:.7;margin-top:3px}
+.ctaband{padding:96px 0;text-align:center}
+.ctaband h2{font-size:clamp(30px,4vw,52px);margin-bottom:14px}.ctaband p{max-width:52ch;margin:0 auto 30px;font-size:17px}
+@media(max-width:900px){.nav-links,.util,.hide-m{display:none!important}.hero-grid,.pull-grid,.lede-grid{grid-template-columns:1fr;gap:34px}
+.lede .side{position:static}.flow,.flow.three{grid-template-columns:1fr}.dashes{width:2px;height:34px;margin:0 auto;background-image:linear-gradient(180deg,var(--accent) 55%,transparent 0);background-size:2px 12px;background-repeat:repeat-y}
+.row{grid-template-columns:44px 1fr}.row p{grid-column:2}.spk{grid-template-columns:1fr}.cd{width:64px}.hero{padding:48px 0 30px}.pull{padding:80px 0 64px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal,.stagger>*{opacity:1!important;transform:none!important}}
+
+.announce{background:#E0F0E6;color:var(--ink);font-size:13.5px;text-align:center;padding:9px 16px;font-weight:500}.announce a{color:var(--green);font-weight:700;text-decoration:underline}
+.nav{background:#fff;border-bottom:1px solid #eef0f2}.nav.scrolled{background:rgba(255,255,255,.92)}
+.nav-inner{height:72px}.nav.scrolled .nav-inner{height:62px}
+.logo{color:#2D3640;display:block;flex-shrink:0}.logo svg{height:30px;width:auto;display:block}
+.nav-links{gap:24px}.nav-links a{font-size:14px;font-weight:500;color:#2a3338;padding:6px 10px;border-radius:10px}.nav-links a.cur{color:var(--green);background:#EAF5EE}
+.nav-links a:hover{color:var(--green)}
+.nav .getstarted{background:var(--green);color:#fff;font-weight:700;font-size:14px;padding:12px 18px;border-radius:14px;transition:transform .18s var(--ease),box-shadow .18s}
+.nav .getstarted:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,133,73,.25)}
+h1,h2,h3{font-weight:900;letter-spacing:-.01em}.hero h1{font-weight:900;line-height:1.05}
+.dark-wrap{background:var(--dark)}
+.dark-wrap::before{inset:-25% -10% auto -10%;height:80%;background:radial-gradient(circle at 30% 40%,rgba(0,133,73,.34),transparent 62%)}
+.dark-wrap::after{inset:auto -10% -25% -10%;height:70%;background:radial-gradient(circle at 70% 60%,rgba(63,191,127,.14),transparent 62%)}
+.gmark{position:absolute;right:-120px;top:-40px;width:620px;opacity:.07;z-index:1;pointer-events:none;color:#fff}
+.gmark svg{width:100%;height:auto}.gmark svg path{fill:#fff}
+.live{background:rgba(0,133,73,.18);color:#7FE0AE;border:1px solid rgba(63,191,127,.35)}.live .dot{background:#3FBF7F}
+.eyebrow{color:#7FE0AE;font-weight:800;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px;display:block}
+.btn-primary{background:var(--green);color:#fff;font-weight:700;font-size:15px;padding:13px 22px;border-radius:14px;transition:transform .18s var(--ease),box-shadow .18s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,133,73,.35)}
+.statcard .n{color:#7FE0AE;font-weight:900}
+.mech{background:var(--dark)}
+.pull .big{font-weight:900}
+.av0{background:var(--green);color:#fff}.av1{background:#2D3640;color:#fff}
+.ctaband{background:var(--green);color:#fff}.ctaband p{opacity:.9}
+.btn-cta{display:inline-block;background:#fff;color:var(--green);font-weight:800;padding:14px 26px;border-radius:14px;transition:transform .18s var(--ease)}.btn-cta:hover{transform:translateY(-2px)}
+footer{background:#fff;border-top:1px solid #e6e9ec;padding:56px 0 30px;font-size:14px;color:#4a5560}
+.ft{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:40px}.ft .logo svg{height:28px}
+.ft h4{font-size:14px;font-weight:800;color:var(--ink);margin-bottom:12px}.ft a{display:block;margin-bottom:8px}.ft a:hover{color:var(--green)}
+.legal{border-top:1px solid #e6e9ec;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13px}.legal a:hover{color:var(--green)}
+</style>
+</head>
+<body>
+<div class="announce">Rev View, live: AI agents and the future of content syndication. <a href="#register">Save your seat</a></div>
+<nav class="nav" id="nav"><div class="wrap nav-inner">
+ <a class="logo" href="https://getrev.ai/" target="_blank" rel="noopener" aria-label="GetRev home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850.35 208.50" role="img" aria-label="GetRev"><g transform="translate(0,4.17) scale(0.641538) translate(-110,-330)"><path d="M347.11,489.28c-9.76.23-18.2,5.76-22.57,13.83-4.98,9.2-12.27,16.94-21.3,22.21l-5.44,3.17c-9.15,5.34-19.63,7.64-30.22,7.59h-.26c-10.77.06-21.42-2.26-30.75-7.63l-5.95-3.43c-8.91-5.13-16.3-12.59-21.12-21.68-.18-.34-.37-.69-.57-1.02-5.350-9.1-8.67-19.25-8.67-29.81v-6.63c0-10.56,3.31-20.71,8.67-29.81.2-.34.39-.68.57-1.02,4.81-9.09,12.21-16.55,21.12-21.68l6.31-3.630c9.1-5.24,19.48-7.65,29.98-7.43.18,0,.36,0,.54,0h.13c10.6-.05,21.07,2.26,30.22,7.59,5.75,3.35,10.99,7.42,15.68,12.05.11-5.46,1.52-10.86,4.22-15.79,2.84-5.18,6.87-9.43,11.72-12.5-4.77-1.42-9.39-3.38-13.74-5.91l-4.73-2.76c-8.76-5.11-15.5-12.84-20.37-21.74-4.47-8.18-13.15-13.72-23.14-13.72s-18.6,5.51-23.09,13.64c-5.55,10.06-14.26,18.02-24.22,23.75l-1.61.93c-9.93,5.72-21.21,8.35-32.67,8.49-.11,0-.21,0-.32,0-14.52.34-26.31,12.93-25.74,27.43.17,4.48,1.47,8.67,3.61,12.3,5.37,9.1,8.69,19.26,8.69,29.83v6.62c0,10.57-3.32,20.72-8.69,29.83-2.14,3.63-3.44,7.82-3.61,12.3-.57,14.51,11.22,27.09,25.74,27.43.11,0,.22,0,.32,0,11.46.14,22.75,2.77,32.68,8.49l1.6.92c9.96,5.73,18.66,13.69,24.21,23.75,4.49,8.14,13.14,13.65,23.09,13.65s18.66-5.55,23.14-13.73c4.87-8.9,11.61-16.63,20.37-21.74l4.73-2.76c9.69-5.65,20.71-8.61,31.92-8.58h.13c14.93,0,26.96-12.39,26.38-27.44-.55-14.21-12.79-25.68-27.01-25.34" fill="currentColor"/><path d="M375.11,422.92c0,14.9-12.08,26.98-26.99,26.98s-26.99-12.08-26.99-26.98,12.08-26.98,26.99-26.98,26.99,12.08,26.99,26.98" fill="#008542"/><path d="M320.44,441.65c0-3.09-2.51-5.6-5.6-5.6-.9,0-1.74.24-2.5.62h0s-49.84,19.99-49.84,19.99v.02c-5.01,1.94-8.57,6.79-8.57,12.49,0,7.39,5.99,13.39,13.39,13.39,3.54,0,6.75-1.38,9.14-3.63h0s41.7-32.77,41.7-32.77h0c1.38-1.03,2.28-2.65,2.28-4.5" fill="currentColor"/></g><g transform="translate(189.90,-10.62)" fill="currentColor"><path d="M646.16,43.59c-6.2-2.51-13.31.36-15.88,6.42l-24.92,58.7-2.18,23.58c-.17,1.89-1.77,3.34-3.67,3.34s-3.5-1.45-3.67-3.34l-2.16-23.36-24.75-58.78c-2.6-6.16-9.81-9.1-16.12-6.57l-7.27,2.92,43.18,105.76c1.56,3.7,6.59,6.11,10.68,6.12h.01c4.08,0,9.12-2.4,10.68-6.09l43.52-105.68-7.45-3.02Z"/><path d="M484.07,158.36c-33.41,0-60.31-28.35-57.76-62.19,2.13-28.24,24.99-51.03,53.31-53.15,33.94-2.54,62.37,24.28,62.37,57.59v9.5h-57.93c0-10.49,8.53-19,19.06-19h18.63c-4.4-17.33-20.53-30.05-39.44-29.21-19.62.86-35.76,16.6-37.03,36.14-1.47,22.53,16.5,41.33,38.79,41.33,8.45,0,16.65-2.77,23.33-7.76,3.41-2.55,8.2-2.18,11.34.69l8.03,7.34c-10.95,11.9-26.51,18.73-42.7,18.73"/><path d="M202.56,158.36c-33.41,0-60.31-28.35-57.76-62.19,2.13-28.24,24.99-51.030,53.31-53.15,33.94-2.54,62.37,24.28,62.37,57.59v9.5h-57.93c0-10.49,8.53-19,19.06-19h18.63c-4.4-17.33-20.53-30.05-39.44-29.21-19.62.86-35.76,16.6-37.03,36.14-1.47,22.53,16.5,41.33,38.79,41.33,8.45,0,16.65-2.77,23.33-7.76,3.41-2.55,8.2-2.18,11.34.69l8.03,7.34c-10.95,11.9-26.51,18.73-42.7,18.73"/><path d="M358.37,102.6s0,.02-.01.04v-60.17c8.22,0,15.53,6.67,20.25,12.79,9.43-7.82,22.53-12.77,40.1-12.77v9.99c0,5.24-3.85,9.71-9.05,10.49-27.08,4.11-31.41,26.88-31.41,40.99v44.06c0,5.68-4.62,10.28-10.31,10.28h-9.59v-54.34c0-.45,0-.9.01-1.35Z"/><path d="M329.18,41.92h-25.93v-12.41c0-10.43-8.45-18.88-18.88-18.88h-1.72v105.85c0,4.66-.04,18.83,10.98,29.86,8.14,8.16,20.1,12.29,35.55,12.29h1.72v-10.86c0-5.12-3.86-9.5-8.98-10.19-6.08-.82-10.69-2.77-13.71-5.79-4.98-4.99-4.97-12.46-4.96-15.28v-54h17.5c5.6,0,10.14-4.54,10.14-10.14v-10.46h-1.72Z"/><path d="M103.92,53.6l-.53.53-.54.54-.61-.46-.6-.45c-10.21-7.65-21.85-11.54-34.61-11.54-15.92,0-29.66,5.67-40.84,16.84-11.17,11.18-16.84,24.92-16.84,40.84s5.67,29.66,16.84,40.84c11.180,11.17,24.92,16.84,40.84,16.84,12.53,0,24.18-3.88,34.62-11.55l1.37-1,1.4-1.03v15.31c0,10.25-3.69,19.14-10.96,26.42-7.07,7.07-16.46,10.97-26.43,10.97-7.7,0-14.71-2.13-20.81-6.3-1.12-.77-2.44-1.17-3.81-1.17-1.83,0-3.55.71-4.84,2.01l-10.13,10.13c10.94,10.37,24.26,15.63,39.59,15.63s29.66-5.67,40.84-16.84c11.17-11.4,16.84-25.14,16.84-40.84V42.28c-6.54.42-12.66,3.18-17.32,7.84l-3.48,3.48ZM93.47,126.33c-7.28,7.28-16.17,10.97-26.42,10.97s-19.14-3.69-26.42-10.97c-7.28-7.28-10.97-16.17-10.97-26.42s3.69-19.15,10.97-26.42c7.27-7.28,16.16-10.97,26.42-10.97s19.15,3.69,26.42,10.97c7.28,7.280,10.97,16.17,10.97,26.42s-3.69,19.14-10.97,26.42Z"/></g></svg>
+</a>
+ <div class="nav-links">
+  <a href="https://getrev.ai/" target="_blank" rel="noopener">Home</a><a href="https://getrev.ai/how-it-works" target="_blank" rel="noopener">AI Demand</a>
+  <a href="https://getrev.ai/about" target="_blank" rel="noopener">About</a><a href="https://getrev.ai/solutions" target="_blank" rel="noopener">Solutions</a>
+  <a class="cur" href="https://getrev.ai/resources" target="_blank" rel="noopener">Resources</a><a href="https://getrev.ai/partners" target="_blank" rel="noopener">Partners</a>
+  <a href="https://getrev.ai/careers" target="_blank" rel="noopener">Careers</a>
+ </div>
+ <a class="getstarted" href="https://getrev.ai/contact" target="_blank" rel="noopener">Get Started</a>
+</div></nav>
+<div class="dark-wrap" id="register">
+ <div class="gmark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="150 380 260 270"><path d="M347.11,489.28c-9.76.23-18.2,5.76-22.57,13.830-4.98,9.2-12.27,16.94-21.3,22.21l-5.44,3.17c-9.15,5.34-19.63,7.64-30.22,7.59h-.26c-10.77.06-21.42-2.260-30.75-7.630l-5.95-3.43c-8.91-5.13-16.3-12.59-21.12-21.68-.18-.34-.37-.69-.57-1.02-5.35-9.1-8.67-19.25-8.67-29.81v-6.63c0-10.56,3.31-20.71,8.67-29.81.2-.34.39-.68.57-1.02,4.81-9.09,12.21-16.55,21.12-21.68l6.31-3.63c9.1-5.24,19.48-7.65,29.98-7.43.18,0,.36,0,.54,0h.13c10.6-.05,21.07,2.26,30.22,7.59,5.75,3.35,10.99,7.42,15.68,12.05.11-5.46,1.52-10.86,4.22-15.79,2.84-5.18,6.87-9.43,11.72-12.5-4.77-1.42-9.39-3.38-13.74-5.91l-4.73-2.76c-8.76-5.11-15.5-12.84-20.37-21.74-4.47-8.18-13.15-13.72-23.140-13.72s-18.6,5.51-23.09,13.64c-5.55,10.06-14.26,18.020-24.22,23.75l-1.61.93c-9.93,5.72-21.21,8.35-32.67,8.49-.11,0-.21,0-.32,0-14.52.34-26.31,12.93-25.74,27.43.17,4.48,1.47,8.67,3.61,12.3,5.37,9.1,8.69,19.26,8.69,29.83v6.62c0,10.57-3.32,20.72-8.69,29.83-2.14,3.63-3.44,7.82-3.61,12.3-.57,14.51,11.22,27.09,25.74,27.43.11,0,.22,0,.32,0,11.46.14,22.75,2.77,32.68,8.49l1.6.92c9.96,5.73,18.66,13.69,24.21,23.75,4.49,8.14,13.14,13.650,23.09,13.65s18.66-5.55,23.14-13.73c4.87-8.9,11.61-16.63,20.37-21.74l4.73-2.76c9.69-5.65,20.71-8.61,31.92-8.58h.13c14.93,0,26.96-12.39,26.38-27.44-.55-14.21-12.79-25.68-27.01-25.34"/><path d="M375.11,422.92c0,14.9-12.08,26.98-26.99,26.98s-26.99-12.08-26.99-26.98,12.08-26.98,26.99-26.98,26.99,12.08,26.99,26.98"/><path d="M320.44,441.65c0-3.09-2.51-5.6-5.6-5.6-.9,0-1.74.24-2.5.62h0s-49.84,19.99-49.84,19.99v.02c-5.01,1.94-8.57,6.79-8.57,12.49,0,7.39,5.99,13.39,13.39,13.39,3.54,0,6.75-1.38,9.14-3.63h0s41.7-32.77,41.7-32.77h0c1.38-1.03,2.28-2.65,2.28-4.5"/></svg>
+</div>
+ <header class="hero">
+  <div class="wrap hero-grid">
+   <div class="reveal">
+    <div class="live" id="liveTag"><span class="dot"></span> Live webinar</div>
+    <h1>The End of the Read-Through</h1>
+    <p class="lead"><span class='eyebrow'>Rev View Live · How AI agents are rewriting content syndication</span>Buyers still want your eBook. They just don't want to read it. AI agents are changing how buyers consume content, and how marketers can measure engagement beyond a PDF download.</p>
+    <div class="chips"><span class="chip"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>Thursday, January 21, 2027</span><span class="chip"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>10:00 AM PT · 45 min + live Q&amp;A</span></div>
+    <p class="subline">Streaming live and on-demand on getrev.ai</p>
+    <p class="localtime" id="localtime"></p>
+    <div class="countdown" id="countdown" aria-label="Time until the webinar starts">
+     <div class="cd"><b data-cd="d">00</b><span>Days</span></div><div class="cd"><b data-cd="h">00</b><span>Hrs</span></div>
+     <div class="cd"><b data-cd="m">00</b><span>Min</span></div><div class="cd"><b data-cd="s">00</b><span>Sec</span></div>
+    </div>
+    <div class="actions">
+     <a class="btn-primary" href="#sequel_root">Save your seat</a>
+     <div class="cal" id="calRow"><a id="gcal" target="_blank" rel="noopener"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>Google</a><a id="ical" download="getrev-webinar.ics"><svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>iCal</a></div>
+    </div>
+   </div>
+   <aside class="statcard reveal hide-m">
+    <div class="mono k">Before the search starts</div>
+    <div class="n">41%</div>
+    <p>of B2B buyers already have a vendor in mind before they even start researching.</p>
+    <div class="src">Source: TechnologyAdvice, as shared by GetRev</div>
+   </aside>
+  </div>
+ </header>
+ <section class="embed-sec"><div class="wrap"><div id="sequel_root"></div></div></section>
+</div>
+
+<section class="pull"><div class="wrap pull-grid">
+ <div class="big reveal">41%</div>
+ <div class="reveal"><h2>Most buyers have a shortlist before they ever fill out a form.</h2><p>If preference forms that early, the question isn't how many PDFs get downloaded. It's whether your content reaches the right accounts, and whether it can answer their questions when they (or their AI assistant) come looking.</p><p class="src">Stat: TechnologyAdvice, as shared by GetRev</p></div>
+</div></section>
+<section class="lede"><div class="wrap lede-grid">
+ <div class="side mono">About this session</div>
+ <div class="body reveal"><p>You spend weeks producing a research report, eBook, or white paper. You put budget behind promoting it. Traffic arrives. And then the form appears.</p><p>In this live Rev View session, the GetRev team walks through <strong>Agent Syndication</strong>: a Content Agent on a traditional form-fill page that answers questions about the asset and captures buyer context, paired with AI Visibility work that prepares the content for answer engines.</p><p>Bring your questions. The last 15 minutes are open Q&amp;A, and the recording lives on this page the moment we wrap.</p></div>
+</div></section>
+<section class="mech"><div class="wrap">
+ <span class="mono" style="color:var(--accent);display:block;margin-bottom:16px">From audience to follow-up</span>
+ <h2 class="reveal">One connected campaign, shaped around your audience and content.</h2>
+ <div class="flow stagger"><div class="node"><span class="mono">Stage 1</span><h3>Audience selection</h3><p>Identify and prioritize accounts using audience intelligence.</p></div><div class="dashes"></div><div class="node"><span class="mono">Stage 2</span><h3>Campaign design</h3><p>Review content and messaging, and use simulation to inform the plan.</p></div><div class="dashes"></div><div class="node"><span class="mono">Stage 3</span><h3>Campaign execution</h3><p>Reach the selected audience through relevant campaign channels.</p></div><div class="dashes"></div><div class="node"><span class="mono">Stage 4</span><h3>Lead delivery</h3><p>Leads plus available engagement context for nurturing and follow-up.</p></div></div>
+</div></section>
+<section class="learn"><div class="wrap">
+ <span class="mono" style="color:var(--accentText);display:block;margin-bottom:14px">What you'll learn</span>
+ <h2 class="reveal">Four things you'll walk away with.</h2>
+ <div class="stagger"><div class="row"><span class="mono">01</span><h3>Why the form is the silent killer</h3><p>What happens in the seconds a visitor decides whether your gated asset is worth the effort, and what to do about it.</p></div><div class="row"><span class="mono">02</span><h3>How a Content Agent changes the trade</h3><p>Answering questions about the asset and capturing buyer context alongside the traditional form-fill page.</p></div><div class="row"><span class="mono">03</span><h3>Getting cited by answer engines</h3><p>Answer-first summaries, question-led headings and citable passages that help AI assistants use your content during buyer research.</p></div><div class="row"><span class="mono">04</span><h3>Measuring what actually matters</h3><p>Audience fit, engagement, lead quality, sales acceptance and pipeline contribution, agreed before the campaign starts.</p></div></div>
+</div></section>
+<section class="speakers"><div class="wrap">
+ <h2 class="reveal">Speakers</h2>
+ <div class="spk stagger"><div class="sp"><div class="av av0">GR</div><div><h3>Speaker Name</h3><p>Demand Generation Lead, GetRev</p><p class="ph">Placeholder speaker</p></div></div><div class="sp"><div class="av av1">GR</div><div><h3>Speaker Name</h3><p>Solutions Director, GetRev</p><p class="ph">Placeholder speaker</p></div></div></div>
+</div></section>
+<section class="ctaband"><div class="wrap reveal">
+ <h2>Make your next campaign more audience-focused.</h2><p>Can't make it live? Register anyway. The full session streams on-demand right here on getrev.ai.</p><a class="btn-cta" href="#register">Save your seat</a>
+</div></section>
+<footer><div class="wrap">
+ <div class="ft"><a class="logo" href="https://getrev.ai/" target="_blank" rel="noopener" aria-label="GetRev"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850.35 208.50" role="img" aria-label="GetRev"><g transform="translate(0,4.17) scale(0.641538) translate(-110,-330)"><path d="M347.11,489.28c-9.76.23-18.2,5.76-22.57,13.83-4.98,9.2-12.27,16.94-21.3,22.21l-5.44,3.17c-9.15,5.34-19.63,7.64-30.22,7.59h-.26c-10.77.06-21.42-2.26-30.75-7.63l-5.95-3.43c-8.91-5.13-16.3-12.59-21.12-21.68-.18-.34-.37-.69-.57-1.02-5.350-9.1-8.67-19.25-8.67-29.81v-6.63c0-10.56,3.31-20.71,8.67-29.81.2-.34.39-.68.57-1.02,4.81-9.09,12.21-16.55,21.12-21.68l6.31-3.630c9.1-5.24,19.48-7.65,29.98-7.43.18,0,.36,0,.54,0h.13c10.6-.05,21.07,2.26,30.22,7.59,5.75,3.35,10.99,7.42,15.68,12.05.11-5.46,1.52-10.86,4.22-15.79,2.84-5.18,6.87-9.43,11.72-12.5-4.77-1.42-9.39-3.38-13.74-5.91l-4.73-2.76c-8.76-5.11-15.5-12.84-20.37-21.74-4.47-8.18-13.15-13.72-23.14-13.72s-18.6,5.51-23.09,13.64c-5.55,10.06-14.26,18.02-24.22,23.75l-1.61.93c-9.93,5.72-21.21,8.35-32.67,8.49-.11,0-.21,0-.32,0-14.52.34-26.31,12.93-25.74,27.43.17,4.48,1.47,8.67,3.61,12.3,5.37,9.1,8.69,19.26,8.69,29.83v6.62c0,10.57-3.32,20.72-8.69,29.83-2.14,3.63-3.44,7.82-3.61,12.3-.57,14.51,11.22,27.09,25.74,27.43.11,0,.22,0,.32,0,11.46.14,22.75,2.77,32.68,8.49l1.6.92c9.96,5.73,18.66,13.69,24.21,23.75,4.49,8.14,13.14,13.65,23.09,13.65s18.66-5.55,23.14-13.73c4.87-8.9,11.61-16.63,20.37-21.74l4.73-2.76c9.69-5.65,20.71-8.61,31.92-8.58h.13c14.93,0,26.96-12.39,26.38-27.44-.55-14.21-12.79-25.68-27.01-25.34" fill="currentColor"/><path d="M375.11,422.92c0,14.9-12.08,26.98-26.99,26.98s-26.99-12.08-26.99-26.98,12.08-26.98,26.99-26.98,26.99,12.08,26.99,26.98" fill="#008542"/><path d="M320.44,441.65c0-3.09-2.51-5.6-5.6-5.6-.9,0-1.74.24-2.5.62h0s-49.84,19.99-49.84,19.99v.02c-5.01,1.94-8.57,6.79-8.57,12.49,0,7.39,5.99,13.39,13.39,13.39,3.54,0,6.75-1.38,9.14-3.63h0s41.7-32.77,41.7-32.77h0c1.38-1.03,2.28-2.65,2.28-4.5" fill="currentColor"/></g><g transform="translate(189.90,-10.62)" fill="currentColor"><path d="M646.16,43.59c-6.2-2.51-13.31.36-15.88,6.42l-24.92,58.7-2.18,23.58c-.17,1.89-1.77,3.34-3.67,3.34s-3.5-1.45-3.67-3.34l-2.16-23.36-24.75-58.78c-2.6-6.16-9.81-9.1-16.12-6.57l-7.27,2.92,43.18,105.76c1.56,3.7,6.59,6.11,10.68,6.12h.01c4.08,0,9.12-2.4,10.68-6.09l43.52-105.68-7.45-3.02Z"/><path d="M484.07,158.36c-33.41,0-60.31-28.35-57.76-62.19,2.13-28.24,24.99-51.03,53.31-53.15,33.94-2.54,62.37,24.28,62.37,57.59v9.5h-57.93c0-10.49,8.53-19,19.06-19h18.63c-4.4-17.33-20.53-30.05-39.44-29.21-19.62.86-35.76,16.6-37.03,36.14-1.47,22.53,16.5,41.33,38.79,41.33,8.45,0,16.65-2.77,23.33-7.76,3.41-2.55,8.2-2.18,11.34.69l8.03,7.34c-10.95,11.9-26.51,18.73-42.7,18.73"/><path d="M202.56,158.36c-33.41,0-60.31-28.35-57.76-62.19,2.13-28.24,24.99-51.030,53.31-53.15,33.94-2.54,62.37,24.28,62.37,57.59v9.5h-57.93c0-10.49,8.53-19,19.06-19h18.63c-4.4-17.33-20.53-30.05-39.44-29.21-19.62.86-35.76,16.6-37.03,36.14-1.47,22.53,16.5,41.33,38.79,41.33,8.45,0,16.65-2.77,23.33-7.76,3.41-2.55,8.2-2.18,11.34.69l8.03,7.34c-10.95,11.9-26.51,18.73-42.7,18.73"/><path d="M358.37,102.6s0,.02-.01.04v-60.17c8.22,0,15.53,6.67,20.25,12.79,9.43-7.82,22.53-12.77,40.1-12.77v9.99c0,5.24-3.85,9.71-9.05,10.49-27.08,4.11-31.41,26.88-31.41,40.99v44.06c0,5.68-4.62,10.28-10.31,10.28h-9.59v-54.34c0-.45,0-.9.01-1.35Z"/><path d="M329.18,41.92h-25.93v-12.41c0-10.43-8.45-18.88-18.88-18.88h-1.72v105.85c0,4.66-.04,18.83,10.98,29.86,8.14,8.16,20.1,12.29,35.55,12.29h1.72v-10.86c0-5.12-3.86-9.5-8.98-10.19-6.08-.82-10.69-2.77-13.71-5.79-4.98-4.99-4.97-12.46-4.96-15.28v-54h17.5c5.6,0,10.14-4.54,10.14-10.14v-10.46h-1.72Z"/><path d="M103.92,53.6l-.53.53-.54.54-.61-.46-.6-.45c-10.21-7.65-21.85-11.54-34.61-11.54-15.92,0-29.66,5.67-40.84,16.84-11.17,11.18-16.84,24.92-16.84,40.84s5.67,29.66,16.84,40.84c11.180,11.17,24.92,16.84,40.84,16.84,12.53,0,24.18-3.88,34.62-11.55l1.37-1,1.4-1.03v15.31c0,10.25-3.69,19.14-10.96,26.42-7.07,7.07-16.46,10.97-26.43,10.97-7.7,0-14.71-2.13-20.81-6.3-1.12-.77-2.44-1.17-3.81-1.17-1.83,0-3.55.71-4.84,2.01l-10.13,10.13c10.94,10.37,24.26,15.63,39.59,15.63s29.66-5.67,40.84-16.84c11.17-11.4,16.84-25.14,16.84-40.84V42.28c-6.54.42-12.66,3.18-17.32,7.84l-3.48,3.48ZM93.47,126.33c-7.28,7.28-16.17,10.97-26.42,10.97s-19.14-3.69-26.42-10.97c-7.28-7.28-10.97-16.17-10.97-26.42s3.69-19.15,10.97-26.42c7.27-7.28,16.16-10.97,26.42-10.97s19.15,3.69,26.42,10.97c7.28,7.280,10.97,16.17,10.97,26.42s-3.69,19.14-10.97,26.42Z"/></g></svg>
+</a>
+  <div><h4>Company</h4><a href="https://getrev.ai/about" target="_blank" rel="noopener">About Us</a><a href="https://getrev.ai/resources" target="_blank" rel="noopener">Resources</a><a href="https://getrev.ai/contact" target="_blank" rel="noopener">Contact Us</a></div></div>
+ <div class="legal"><span>© copyright all rights reserved</span><span>·</span><a href="https://getrev.ai/terms" target="_blank" rel="noopener">Terms &amp; Conditions</a><span>|</span><a href="https://getrev.ai/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a><span>|</span><a href="https://getrev.ai/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a><span>|</span><a href="https://getrev.ai/privacy-policy#notice-to-residents-of-california" target="_blank" rel="noopener">California Notice at Collection</a></div>
+</div></footer>
+<script>
+(function(){
+ var EVENT={"title": "The End of the Read-Through: How AI Agents Are Rewriting Content Syndication", "start": "2027-01-21T10:00:00-08:00", "end": "2027-01-21T10:45:00-08:00", "startUTC": "20270121T180000Z", "endUTC": "20270121T184500Z", "details": "The End of the Read-Through: How AI Agents Are Rewriting Content Syndication. Streaming live and on-demand on getrev.ai.", "slug": "getrev"};
+ var target=new Date(EVENT.start).getTime(), cd=document.getElementById('countdown');
+ function pad(n){return String(n).padStart(2,'0')}
+ function onDemand(){var b=document.getElementById('liveTag');if(b)b.lastChild.textContent=' On demand';cd.innerHTML='<div class="cd-live">Watch the recording below</div>';var c=document.getElementById('calRow');if(c)c.style.display='none';}
+ function tick(){var diff=target-Date.now();
+  if(diff<=0){ if(Date.now()>new Date(EVENT.end).getTime()+36e5){onDemand();return true;}
+   cd.innerHTML='<div class="cd-live"><span class="dot" style="width:10px;height:10px;border-radius:50%;background:currentColor;display:inline-block;animation:pulse 1.6s infinite"></span> We\u2019re live now, join below</div>';return true;}
+  var v={d:Math.floor(diff/864e5),h:Math.floor(diff%864e5/36e5),m:Math.floor(diff%36e5/6e4),s:Math.floor(diff%6e4/1e3)};
+  cd.querySelectorAll('[data-cd]').forEach(function(el){el.textContent=pad(v[el.dataset.cd])});return false;}
+ if(!tick()){var iv=setInterval(function(){if(tick())clearInterval(iv)},1000);}
+ try{var lt=new Date(EVENT.start).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
+  var tz=Intl.DateTimeFormat().resolvedOptions().timeZone; if(!/Los_Angeles|Vancouver|Tijuana/.test(tz)) document.getElementById('localtime').textContent='That\u2019s '+lt+' where you are';}catch(e){}
+ var g=document.getElementById('gcal');g.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(EVENT.title)+'&dates='+EVENT.startUTC+'/'+EVENT.endUTC+'&details='+encodeURIComponent(EVENT.details)+'&location='+encodeURIComponent(location.href);
+ var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Webinar//EN','BEGIN:VEVENT','UID:'+EVENT.startUTC+'-'+EVENT.slug,'DTSTAMP:'+EVENT.startUTC,'DTSTART:'+EVENT.startUTC,'DTEND:'+EVENT.endUTC,'SUMMARY:'+EVENT.title,'DESCRIPTION:'+EVENT.details,'LOCATION:'+location.href,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+ document.getElementById('ical').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(ics);
+ var nav=document.getElementById('nav');function os(){nav.classList.toggle('scrolled',scrollY>8)}os();addEventListener('scroll',os,{passive:true});
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+ document.querySelectorAll('.reveal,.stagger').forEach(function(el){io.observe(el)});
+ (function stripBorder(){var r=document.getElementById('sequel_root'),c=r&&r.firstElementChild;
+  if(c&&c.shadowRoot){var st=document.createElement('style');st.textContent='iframe.sequel-iframe{border:none !important}';c.shadowRoot.appendChild(st);}else{setTimeout(stripBorder,200)}})();
+})();
+</script>
+<script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){Sequel.renderEvent({eventId:"a49d8688-11b4-4e4f-af4a-7be67c8dce7a"})});</script>
+
+</body>
+</html>
