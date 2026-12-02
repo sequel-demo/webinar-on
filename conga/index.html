@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Price. Quote. Contract. Sign. The revenue lifecycle, rebuilt for AI | Conga</title>
+<meta name="description" content="Align pricing, CPQ, CLM, and document automation with purpose-built AI. A live session from Conga.">
+<meta property="og:title" content="Price. Quote. Contract. Sign. The revenue lifecycle, rebuilt for AI">
+<meta property="og:description" content="Align pricing, CPQ, CLM, and document automation with purpose-built AI. A live session from Conga.">
+<meta property="og:image" content="https://conga.com/sites/default/files/styles/large/public/image/2026-03/Social%20Share%20%281%29%20%281%29.png?itok=uH7gF5iu">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/conga/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://conga.com/themes/custom/conga/assets/images/branding/favicon-conga2026.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Archivo:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B004A;--paper:#ffffff;--paper2:#F2F0FE;--line:rgba(11,0,74,.14);
+  --wrap:#0B004A;--wrap-ink:#fff;--glow1:rgba(128,108,240,.40);--glow2:rgba(173,163,240,.18);
+  --accent:#806CF0;--accent-ink:#fff;--deep:#0B004A;--deep-ink:#fff;
+  --band:#D9D2FC;--band-ink:#0B004A;--foot:#0B004A;--foot-ink:#fff;
+  --hdr:#0B004A;--hdr-ink:#fff;--bar:#806CF0;--bar-ink:#fff;
+  --display:Newsreader,serif;--body:Archivo,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+  --dw:400;--r:8px;--hs:clamp(46px,7vw,96px);--ls:-0.02em;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --sh-sm:0 1px 2px rgba(10,14,30,.06),0 2px 6px rgba(10,14,30,.05);
+  --sh-md:0 6px 18px rgba(10,14,30,.10),0 2px 6px rgba(10,14,30,.06);
+  --sh-lg:0 24px 60px rgba(10,14,30,.22),0 8px 20px rgba(10,14,30,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+/* announce */
+.bar{background:var(--bar);color:var(--bar-ink);font-size:14px;text-align:center;padding:10px 20px;position:relative;z-index:60}
+.bar a{font-weight:600;text-decoration:underline;text-underline-offset:3px;margin-left:8px;white-space:nowrap}
+/* utility */
+.util{background:var(--util,transparent);color:var(--util-ink,var(--hdr-ink));font-size:12.5px}
+.util .wrap{display:flex;justify-content:flex-end;gap:22px;height:34px;align-items:center}
+.util a{opacity:.85}.util a:hover{opacity:1}
+/* header */
+header.nav{position:sticky;top:0;z-index:50;background:var(--hdr);color:var(--hdr-ink);transition:box-shadow .35s var(--ease),height .35s var(--ease);border-bottom:1px solid var(--hdr-line,transparent)}
+header.nav.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header.nav .wrap{display:flex;align-items:center;gap:30px;height:72px;transition:height .35s var(--ease)}
+header.nav.scrolled .wrap{height:62px}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:1;min-width:0}
+.logo img{max-width:44vw;object-fit:contain;object-position:left}
+.nav-links{display:flex;gap:24px;font-size:14.5px;font-weight:500;align-items:center}
+.nav-links a{display:flex;align-items:center;gap:5px;opacity:.92}
+.nav-links a:hover{opacity:1}
+.caret{width:9px;height:9px;opacity:.7}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:14px}
+.nav-right a.pill{font-weight:600;padding:10px 18px;border-radius:var(--hcta-r,var(--r));background:var(--hcta-bg,var(--accent));color:var(--hcta-ink,var(--accent-ink));border:var(--hcta-border,0);transition:transform .3s var(--ease),box-shadow .3s var(--ease);white-space:nowrap}
+.nav-right a.pill:hover{transform:translateY(-2px);box-shadow:var(--sh-md)}
+.burger{display:none;width:22px;height:16px;flex-direction:column;justify-content:space-between}
+.burger i{height:2px;background:currentColor;border-radius:2px}
+/* dark-wrap */
+.dark-wrap{position:relative;overflow:hidden;background:var(--wrap);color:var(--wrap-ink)}
+.dark-wrap::before{content:"";position:absolute;inset:-20% -10% auto -10%;height:80%;background:radial-gradient(ellipse closest-side at 70% 50%,var(--glow1),transparent);pointer-events:none;z-index:0}
+.dark-wrap::after{content:"";position:absolute;inset:auto -10% -20% -10%;height:70%;background:radial-gradient(ellipse closest-side at 30% 50%,var(--glow2),transparent);pointer-events:none;z-index:0}
+.hero{padding:72px 0 44px;position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.06)}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--live,#ff4d4d);box-shadow:0 0 0 0 var(--live,#ff4d4d);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,77,77,.6)}70%{box-shadow:0 0 0 10px rgba(255,77,77,0)}100%{box-shadow:0 0 0 0 rgba(255,77,77,0)}}
+.eyebrow{margin:22px 0 14px;opacity:.8}
+h1.ht{font-family:var(--display);font-weight:var(--dw);font-size:var(--hs);line-height:1.04;letter-spacing:var(--ls);max-width:14ch}
+h1.ht em{font-style:normal;color:var(--hl,var(--accent))}
+.sub{font-size:18px;opacity:.86;max-width:56ch;margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{font-size:13.5px;padding:7px 12px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.streams{font-size:13.5px;opacity:.7;margin-top:12px}
+.cd{display:flex;gap:10px;margin-top:28px;align-items:flex-end}
+.cd div{min-width:62px;text-align:center;padding:10px 6px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.cd b{display:block;font-family:var(--display);font-size:28px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.cd span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;opacity:.65}
+.live-now{margin-top:28px;font-weight:600;font-size:18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:13px 22px;border-radius:var(--r);transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh-lg)}
+.btn.primary{background:var(--btn-bg,var(--accent));color:var(--btn-ink,var(--accent-ink));background-image:var(--btn-img,none)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid rgba(255,255,255,.4)}
+.cal{display:flex;gap:14px;font-size:13.5px;opacity:.8;margin-top:14px}
+.cal a{text-decoration:underline;text-underline-offset:3px}
+.art{position:relative;min-height:360px}
+.embed-sec{padding:8px 0 80px;position:relative;z-index:2}
+#sequel_root{min-height:520px;border-radius:14px;overflow:hidden}
+/* stat */
+.stat{padding:110px 0 70px;background:var(--paper)}
+.stat .big{font-family:var(--display);font-weight:var(--dw);font-size:clamp(72px,12vw,160px);line-height:.95;letter-spacing:-.035em;color:var(--stat,var(--ink))}
+.stat .quote{font-family:var(--display);font-weight:var(--dw);font-size:clamp(40px,6.2vw,84px);line-height:1.02;letter-spacing:-.03em;max-width:18ch}
+.stat .turn{font-size:21px;max-width:52ch;margin-top:26px;opacity:.82}
+.stat .src{margin-top:16px;opacity:.55}
+/* lede */
+.lede{padding:30px 0 110px;background:var(--paper)}
+.lede-grid{display:grid;grid-template-columns:220px 1fr;gap:56px}
+.side{position:sticky;top:110px;align-self:start;opacity:.6;border-top:1px solid var(--line);padding-top:14px}
+.lede p{font-size:19px;max-width:65ch;margin-bottom:22px}
+.lede p:first-child{font-size:23px;line-height:1.5;font-weight:500}
+/* mechanism */
+.mech{background:var(--deep);color:var(--deep-ink);padding:100px 0;position:relative;overflow:hidden}
+.mech h2{font-family:var(--display);font-weight:var(--dw);font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;line-height:1.1;max-width:22ch;margin:14px 0 54px}
+.flow{display:flex;align-items:center;gap:0;flex-wrap:nowrap}
+.node{flex:0 0 auto;padding:16px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);min-width:150px}
+.node .mono{opacity:.6;font-size:10.5px}
+.node b{display:block;font-size:16px;margin-top:6px;font-weight:600}
+.node.hot{border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent)}
+.dashes{flex:1 1 30px;min-width:24px;height:2px;background-image:linear-gradient(90deg,var(--accent) 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march 900ms linear infinite}
+@keyframes march{to{background-position:12px 0}}
+/* learn */
+.learn{padding:110px 0;background:var(--paper2)}
+.learn h2,.spk h2{font-family:var(--display);font-weight:var(--dw);font-size:clamp(30px,4vw,46px);letter-spacing:-.02em;line-height:1.1;margin:12px 0 44px;max-width:20ch}
+.row{display:grid;grid-template-columns:64px 1fr 1.15fr;gap:28px;padding:34px 18px 34px 10px;border-top:1px solid var(--line);position:relative;transition:background .35s var(--ease)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--rowline,var(--ink));transition:width .5s var(--ease)}
+.row:hover::before{width:100%}
+.row:hover{background:rgba(127,127,127,.04)}
+.row .n{font-family:var(--mono);font-size:13px;opacity:.55;padding-top:6px}
+.row h3{font-family:var(--display);font-weight:var(--dw);font-size:23px;line-height:1.25;letter-spacing:-.01em}
+.row p{opacity:.78;font-size:16.5px}
+/* speakers */
+.spk{padding:100px 0;background:var(--paper)}
+.spk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.sp{border-top:1px solid var(--line);padding-top:22px}
+.av{width:72px;height:72px;border-radius:50%;background:var(--paper2);border:1px dashed var(--line);display:grid;place-items:center;font-family:var(--mono);font-size:11px;opacity:.8;margin-bottom:16px}
+.sp b{display:block;font-size:18px}
+.sp span{opacity:.65;font-size:15px}
+/* cta band */
+.band{background:var(--band);color:var(--band-ink);padding:96px 0;text-align:left}
+.band h2{font-family:var(--display);font-weight:var(--dw);font-size:clamp(34px,5vw,62px);letter-spacing:-.025em;line-height:1.05;max-width:18ch}
+.band .btn{margin-top:30px;background:var(--band-btn,var(--band-ink));color:var(--band-btn-ink,var(--band))}
+/* footer */
+footer{background:var(--foot);color:var(--foot-ink);padding:72px 0 34px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:32px}
+.fgrid h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:14px;font-weight:600}
+.fgrid a{display:block;opacity:.85;margin-bottom:9px}
+.fgrid a:hover{opacity:1}
+.legal{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;border-top:1px solid rgba(127,127,127,.25);margin-top:50px;padding-top:22px;opacity:.65;font-size:13px}
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}.stagger.in>*:nth-child(3){transition-delay:.16s}.stagger.in>*:nth-child(4){transition-delay:.24s}.stagger.in>*:nth-child(5){transition-delay:.32s}
+.arcs{position:absolute;inset:-20px -40px 0 0;width:115%;height:115%}
+.arcs circle{fill:none;stroke:#806CF0;stroke-width:22;stroke-dasharray:150 18;opacity:.9;animation:rot 40s linear infinite;transform-origin:330px 330px}
+.arcs circle.b{stroke:#D9D2FC;stroke-dasharray:90 26;animation-direction:reverse;opacity:.75}
+@keyframes rot{to{transform:rotate(360deg)}}
+h1.ht em{color:#D9D2FC;font-style:italic}
+.nav-right a.pill{background:transparent;border:1.5px solid rgba(255,255,255,.8);border-radius:6px;font-family:Archivo;letter-spacing:.06em;font-size:12.5px}
+.stat .quote{font-family:Newsreader,serif}
+@media (max-width:960px){
+  .nav-links,.util{display:none}.burger{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .art{min-height:260px}
+  .lede-grid{grid-template-columns:1fr;gap:18px}.side{position:static}
+  .row{grid-template-columns:44px 1fr;gap:12px 18px}.row p{grid-column:2}
+  .spk-grid{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .flow{flex-direction:column;align-items:stretch}
+  .dashes{flex:0 0 26px;width:2px;height:26px;min-width:0;margin-left:30px;background-image:linear-gradient(180deg,var(--accent) 55%,transparent 0);background-size:2px 12px;background-repeat:repeat-y}
+}
+@media (max-width:560px){
+  .wrap{padding:0 20px}
+  .nav-right .hide-sm{display:none}
+  .nav-right a.pill{padding:9px 13px;font-size:13px}
+  .sub{font-size:16.5px}
+  .cd div{min-width:0;flex:1}
+  .cd b{font-size:22px}
+  .stat{padding:80px 0 50px}
+  .lede p{font-size:17px}.lede p:first-child{font-size:19px}
+  .bar{font-size:12.5px}
+  #sequel_root{min-height:480px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal,.stagger>*{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="bar">Conga live: the revenue lifecycle, rebuilt for AI.<a href="#sequel_root">Save your seat</a></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="https://conga.com/" target="_blank" rel="noopener" aria-label="Conga"><svg style="height:24px;width:auto;color:#fff;" aria-hidden="true" viewBox="0 19.5 77 21" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10.762 31.2605C9.98865 31.5653 9.1072 31.7173 8.11676 31.7173C6.81238 31.7173 5.77955 31.358 5.01864 30.6393C4.25755 29.9211 3.877 28.9284 3.877 27.6614V26.931C3.877 25.5672 4.16066 24.5135 4.72855 23.7706C5.29587 23.0276 6.08743 22.6561 7.1019 22.6561C8.11638 22.6561 8.78078 22.8999 9.23985 23.3868C9.69837 23.8742 9.92828 24.6171 9.92828 25.6154V26.3462H13.8057V25.6154C13.8057 23.6916 13.2378 22.2237 12.1026 21.2128C10.9668 20.2025 9.33617 19.6965 7.21052 19.6965C2.40345 19.6965 0 22.2665 0 27.4057C0 29.9148 0.693916 31.8268 2.08345 33.1421C3.47223 34.4576 5.42303 35.1153 7.93566 35.1153C9.31271 35.1153 10.5929 34.9198 11.7769 34.5305C12.9602 34.1409 13.9387 33.6414 14.7119 33.0323L13.3712 29.9268C12.4048 30.5116 11.5351 30.956 10.762 31.2605Z" fill="currentColor"/><path d="M22.7187 19.6965C20.1576 19.6965 18.2916 20.3422 17.1201 21.633C15.9482 22.9241 15.3627 24.848 15.3627 27.4057C15.3627 32.5454 17.8144 35.1153 22.7189 35.1153C27.6234 35.1153 30.3285 32.5454 30.3285 27.4057C30.3285 24.7997 29.7061 22.8633 28.4621 21.5965C27.2177 20.33 25.3034 19.6967 22.7187 19.6967V19.6965ZM26.2699 27.7713C26.2699 29.1842 26.0218 30.2682 25.5269 31.0228C25.0315 31.778 24.0956 32.1554 22.7187 32.1554C21.5103 32.1554 20.6406 31.7902 20.1096 31.0594C19.578 30.3287 19.3123 29.2325 19.3123 27.7713V27.0039C19.3123 24.1054 20.4477 22.6559 22.7187 22.6559C23.9745 22.6559 24.8805 23.0092 25.4365 23.7154C25.9919 24.4223 26.2699 25.5183 26.2699 27.0039V27.7713Z" fill="currentColor"/><path d="M76.0948 32.1554C75.8048 32.1554 75.5749 32.0707 75.4061 31.8997C75.237 31.7297 75.1524 31.4859 75.1524 31.169V24.4462C75.1524 22.8144 74.6089 21.6145 73.5219 20.8471C72.4348 20.0802 70.9609 19.6965 69.1011 19.6965C67.3374 19.6965 65.8399 20.0499 64.6078 20.7561C63.3757 21.463 62.7597 22.5464 62.7597 24.0075V24.4826H66.5283V24.1905C66.5283 23.5818 66.7514 23.1554 67.1987 22.9114C67.6455 22.6683 68.2794 22.5462 69.1011 22.5462C69.9227 22.5462 70.52 22.7166 70.8948 23.0575C71.2691 23.3993 71.4565 23.947 71.4565 24.7019V25.802C69.7835 25.8232 68.3214 25.9316 67.0719 26.127C65.6707 26.346 64.4929 26.8213 63.5388 27.5517C62.5841 28.2825 62.1074 29.3668 62.1074 30.8038C62.1074 32.2407 62.536 33.2583 63.3938 34.0007C64.251 34.744 65.3806 35.1152 66.7818 35.1152C68.7625 35.1152 70.3811 34.4575 71.6376 33.1419H71.8187C72.0599 33.7757 72.4346 34.2626 72.9421 34.6036C73.4495 34.9444 74.041 35.1153 74.7177 35.1153C75.2006 35.1153 75.5872 35.0842 75.8771 35.0238C76.167 34.9625 76.5413 34.8227 77.0006 34.6036V32.1554H76.0948ZM70.4418 31.3151C69.7653 31.8999 68.9436 32.192 67.9778 32.192C66.6488 32.192 65.9846 31.6687 65.9846 30.6212C65.9846 29.8904 66.2984 29.3483 66.9268 28.9949C67.5549 28.6423 68.2794 28.4286 69.1011 28.3556C69.7668 28.2964 70.5519 28.2611 71.4565 28.2499V29.0133C71.4565 29.9633 71.1179 30.7305 70.4418 31.3149V31.3151Z" fill="currentColor"/><path d="M40.2221 19.6967C39.2557 19.6967 38.386 19.8974 37.6132 20.2995C36.8396 20.7011 36.2119 21.2922 35.7288 22.0713H35.5477L35.2939 20.1714H32.0688V34.7864H35.9101V26.8215C35.9101 25.628 36.1875 24.6719 36.7435 23.9532C37.2989 23.235 38.0236 22.8751 38.9176 22.8751C39.7385 22.8751 40.361 23.1005 40.784 23.5509C41.2063 24.0022 41.4181 24.6654 41.4181 25.5424V34.7862H45.1866V24.8845C45.1866 23.1306 44.7577 21.828 43.9002 20.9751C43.0426 20.123 41.8168 19.6965 40.2223 19.6965L40.2221 19.6967Z" fill="currentColor"/><path d="M60.6418 32.8316C59.8809 32.0886 58.8964 31.7171 57.6887 31.7171H52.217C51.8546 31.7171 51.5524 31.6441 51.3111 31.4981C51.0693 31.3516 50.9488 31.1207 50.9488 30.8038C50.9488 30.4868 51.0814 30.2438 51.3475 30.073C51.6132 29.903 51.9273 29.8173 52.2897 29.8173H54.464C56.179 29.8173 57.5134 29.4336 58.4681 28.6662C59.422 27.8988 60.1042 26.8091 60.5154 25.3962C61.1679 23.1306 61.7475 21.3895 62.2549 20.1712H58.6312L58.2849 21.3773H58.1065C57.7664 20.9224 57.2712 20.5387 56.6203 20.2262C55.883 19.8732 54.9715 19.6965 53.8843 19.6965C52.0724 19.6965 50.5442 20.1108 49.3002 20.9386C48.0558 21.7669 47.434 23.0337 47.434 24.7385C47.434 25.6154 47.6334 26.3954 48.0319 27.077C48.4303 27.7591 48.9921 28.3073 49.7169 28.7213C48.8954 28.9648 48.2312 29.3367 47.7239 29.8354C47.2165 30.335 46.9628 30.9499 46.9628 31.6807C46.9628 33.7515 48.3879 34.7862 51.2389 34.7862H56.3481C56.8791 34.7862 57.2903 34.9142 57.5802 35.1699C57.87 35.4256 58.0151 35.7484 58.0151 36.1384C58.0151 36.5284 57.8637 36.8444 57.5621 37.0884C57.2597 37.3315 56.8067 37.4536 56.2032 37.4536H53.5218V40.3035H56.3481C57.9182 40.3035 59.2163 39.8892 60.2437 39.0614C61.2701 38.2331 61.7837 37.1249 61.7837 35.7362C61.7837 34.5431 61.4031 33.5748 60.642 32.8318L60.6418 32.8316ZM52.0539 22.857C52.5251 22.4065 53.1955 22.1808 54.0651 22.1808C54.9346 22.1808 55.6109 22.413 56.0942 22.8751C56.5773 23.3382 56.819 23.9594 56.819 24.7385C56.819 26.4683 55.9006 27.3327 54.0651 27.3327C53.1709 27.3327 52.4944 27.1316 52.0357 26.7299C51.5766 26.3277 51.3473 25.6645 51.3473 24.7385C51.3473 23.9346 51.5827 23.3079 52.0537 22.857H52.0539Z" fill="currentColor"/></svg></a>
+    <nav class="nav-links"><a href="https://conga.com/" target="_blank" rel="noopener">Platform<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://conga.com/" target="_blank" rel="noopener">Solutions<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://conga.com/" target="_blank" rel="noopener">Resources<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://conga.com/" target="_blank" rel="noopener">Company<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></nav>
+    <div class="nav-right"><a href="https://conga.com/" target="_blank" rel="noopener" class="hide-sm" aria-label="Search"><svg width="17" height="17" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a href="https://conga.com/" target="_blank" rel="noopener" class="hide-sm" aria-label="Language"><svg width="17" height="17" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 10h16M10 2c2.5 2.6 2.5 13.4 0 16M10 2c-2.5 2.6-2.5 13.4 0 16" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="pill" href="https://conga.com/" target="_blank" rel="noopener">EXPLORE THE PLATFORM</a><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span></div>
+  </div>
+</header>
+
+<div class="dark-wrap">
+  
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="badge mono"><span class="dot"></span><span id="badgeTxt">Live Webinar</span></span>
+        <div class="eyebrow mono">Commerce excellence, live</div>
+        <h1 class="ht">Price. Quote. <em>Contract. Sign.</em></h1>
+        <p class="sub">Pricing, CPQ, CLM, and document automation have lived in separate tools for a decade. See how revenue teams are aligning all four with purpose-built AI to scale enterprise growth.</p>
+        <div class="chips">
+          <span class="chip" id="chipDate"></span>
+          <span class="chip" id="chipTime"></span>
+          <span class="chip">45 min</span>
+        </div>
+        <p class="streams">Streaming live and on-demand on conga.com<span id="localTz"></span></p>
+        <div class="cd" id="cd">
+          <div><b id="cdD">00</b><span>DAYS</span></div>
+          <div><b id="cdH">00</b><span>HRS</span></div>
+          <div><b id="cdM">00</b><span>MIN</span></div>
+          <div><b id="cdS">00</b><span>SEC</span></div>
+        </div>
+        <div class="live-now" id="liveNow" hidden></div>
+        <div class="actions">
+          <a class="btn primary" href="#sequel_root" id="mainCta">Save your seat <svg width="16" height="16" viewBox="0 0 16 16" style="display:inline"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="cal" id="cal"><a id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a><a id="ics" download="conga-webinar.ics">Download .ics</a></div>
+      </div>
+      <div class="art reveal" aria-hidden="true"><svg class="arcs" viewBox="0 0 400 400"><circle cx="330" cy="330" r="300" /><circle cx="330" cy="330" r="240" class="b"/><circle cx="330" cy="330" r="180"/><circle cx="330" cy="330" r="120" class="b"/></svg></div>
+    </div>
+  </section>
+  <section class="embed-sec">
+    <div class="wrap reveal">
+      <div id="sequel_root"></div>
+    </div>
+  </section>
+</div>
+
+
+<section class="stat">
+  <div class="wrap reveal">
+    <div class="quote">Price. Quote. Contract. Sign.</div><p class="turn">Four steps every deal takes. Most companies still run them in four different systems, with a spreadsheet in the middle. That gap is where margin leaks and deals stall.</p>
+  </div>
+</section>
+
+<section class="lede">
+  <div class="wrap lede-grid">
+    <div class="side mono">Unified revenue lifecycle</div>
+    <div class="reveal"><p>Commerce gets complicated the moment a buyer asks for something non-standard. Pricing lives in one place, quotes in another, contracts in a third, and signatures somewhere else entirely.</p><p>This session shows how revenue operations, legal, and finance teams are connecting the whole lifecycle so a single change flows from price to signature without a handoff.</p><p>Expect a live walkthrough of the Conga platform and a customer story on scaling CPQ and CLM together.</p></div>
+  </div>
+</section>
+
+<section class="mech">
+  
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="mono" style="opacity:.6">One platform, four moments</div>
+    <h2 class="reveal">From list price to signed contract without a single re-key</h2>
+    <div class="flow stagger"><div class="node"><span class="mono">Price</span><b>Pricing</b></div><span class="dashes"></span><div class="node"><span class="mono">Quote</span><b>CPQ</b></div><span class="dashes"></span><div class="node"><span class="mono">Contract</span><b>CLM</b></div><span class="dashes"></span><div class="node hot"><span class="mono">Sign</span><b>Document automation</b></div></div>
+  </div>
+</section>
+
+<section class="learn">
+  <div class="wrap">
+    <div class="mono" style="opacity:.6">What you'll learn</div>
+    <h2 class="reveal">Four things revenue teams will take away</h2>
+    <div class="stagger"><div class="row"><span class="n">01</span><h3>Where margin quietly leaks</h3><p>The pricing and approval patterns that cost the most and how to spot them.</p></div><div class="row"><span class="n">02</span><h3>CPQ and CLM as one motion</h3><p>Why connecting quoting and contracting shortens cycles more than optimizing either alone.</p></div><div class="row"><span class="n">03</span><h3>Purpose-built AI, not bolt-on</h3><p>Where AI helps in the revenue lifecycle today and where it still needs a human.</p></div><div class="row"><span class="n">04</span><h3>Documents that match your brand</h3><p>Automating proposals and agreements that look and read like your team wrote them.</p></div></div>
+  </div>
+</section>
+
+<section class="spk">
+  <div class="wrap">
+    <div class="mono" style="opacity:.6">Speakers</div>
+    <h2 class="reveal">Who you'll hear from</h2>
+    <div class="spk-grid stagger"><div class="sp"><div class="av">TBA</div><b>Speaker to be announced</b><span>Executive host, Conga</span></div><div class="sp"><div class="av">TBA</div><b>Speaker to be announced</b><span>Product leader, Conga</span></div><div class="sp"><div class="av">TBA</div><b>Speaker to be announced</b><span>Customer guest</span></div></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap reveal">
+    <h2>Every deal, from price to signature.</h2>
+    <a class="btn" href="#sequel_root">Save your seat <svg width="16" height="16" viewBox="0 0 16 16" style="display:inline"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="https://conga.com/" target="_blank" rel="noopener" style="opacity:1"><svg style="height:26px;width:auto;color:#fff;" aria-hidden="true" viewBox="0 19.5 77 21" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10.762 31.2605C9.98865 31.5653 9.1072 31.7173 8.11676 31.7173C6.81238 31.7173 5.77955 31.358 5.01864 30.6393C4.25755 29.9211 3.877 28.9284 3.877 27.6614V26.931C3.877 25.5672 4.16066 24.5135 4.72855 23.7706C5.29587 23.0276 6.08743 22.6561 7.1019 22.6561C8.11638 22.6561 8.78078 22.8999 9.23985 23.3868C9.69837 23.8742 9.92828 24.6171 9.92828 25.6154V26.3462H13.8057V25.6154C13.8057 23.6916 13.2378 22.2237 12.1026 21.2128C10.9668 20.2025 9.33617 19.6965 7.21052 19.6965C2.40345 19.6965 0 22.2665 0 27.4057C0 29.9148 0.693916 31.8268 2.08345 33.1421C3.47223 34.4576 5.42303 35.1153 7.93566 35.1153C9.31271 35.1153 10.5929 34.9198 11.7769 34.5305C12.9602 34.1409 13.9387 33.6414 14.7119 33.0323L13.3712 29.9268C12.4048 30.5116 11.5351 30.956 10.762 31.2605Z" fill="currentColor"/><path d="M22.7187 19.6965C20.1576 19.6965 18.2916 20.3422 17.1201 21.633C15.9482 22.9241 15.3627 24.848 15.3627 27.4057C15.3627 32.5454 17.8144 35.1153 22.7189 35.1153C27.6234 35.1153 30.3285 32.5454 30.3285 27.4057C30.3285 24.7997 29.7061 22.8633 28.4621 21.5965C27.2177 20.33 25.3034 19.6967 22.7187 19.6967V19.6965ZM26.2699 27.7713C26.2699 29.1842 26.0218 30.2682 25.5269 31.0228C25.0315 31.778 24.0956 32.1554 22.7187 32.1554C21.5103 32.1554 20.6406 31.7902 20.1096 31.0594C19.578 30.3287 19.3123 29.2325 19.3123 27.7713V27.0039C19.3123 24.1054 20.4477 22.6559 22.7187 22.6559C23.9745 22.6559 24.8805 23.0092 25.4365 23.7154C25.9919 24.4223 26.2699 25.5183 26.2699 27.0039V27.7713Z" fill="currentColor"/><path d="M76.0948 32.1554C75.8048 32.1554 75.5749 32.0707 75.4061 31.8997C75.237 31.7297 75.1524 31.4859 75.1524 31.169V24.4462C75.1524 22.8144 74.6089 21.6145 73.5219 20.8471C72.4348 20.0802 70.9609 19.6965 69.1011 19.6965C67.3374 19.6965 65.8399 20.0499 64.6078 20.7561C63.3757 21.463 62.7597 22.5464 62.7597 24.0075V24.4826H66.5283V24.1905C66.5283 23.5818 66.7514 23.1554 67.1987 22.9114C67.6455 22.6683 68.2794 22.5462 69.1011 22.5462C69.9227 22.5462 70.52 22.7166 70.8948 23.0575C71.2691 23.3993 71.4565 23.947 71.4565 24.7019V25.802C69.7835 25.8232 68.3214 25.9316 67.0719 26.127C65.6707 26.346 64.4929 26.8213 63.5388 27.5517C62.5841 28.2825 62.1074 29.3668 62.1074 30.8038C62.1074 32.2407 62.536 33.2583 63.3938 34.0007C64.251 34.744 65.3806 35.1152 66.7818 35.1152C68.7625 35.1152 70.3811 34.4575 71.6376 33.1419H71.8187C72.0599 33.7757 72.4346 34.2626 72.9421 34.6036C73.4495 34.9444 74.041 35.1153 74.7177 35.1153C75.2006 35.1153 75.5872 35.0842 75.8771 35.0238C76.167 34.9625 76.5413 34.8227 77.0006 34.6036V32.1554H76.0948ZM70.4418 31.3151C69.7653 31.8999 68.9436 32.192 67.9778 32.192C66.6488 32.192 65.9846 31.6687 65.9846 30.6212C65.9846 29.8904 66.2984 29.3483 66.9268 28.9949C67.5549 28.6423 68.2794 28.4286 69.1011 28.3556C69.7668 28.2964 70.5519 28.2611 71.4565 28.2499V29.0133C71.4565 29.9633 71.1179 30.7305 70.4418 31.3149V31.3151Z" fill="currentColor"/><path d="M40.2221 19.6967C39.2557 19.6967 38.386 19.8974 37.6132 20.2995C36.8396 20.7011 36.2119 21.2922 35.7288 22.0713H35.5477L35.2939 20.1714H32.0688V34.7864H35.9101V26.8215C35.9101 25.628 36.1875 24.6719 36.7435 23.9532C37.2989 23.235 38.0236 22.8751 38.9176 22.8751C39.7385 22.8751 40.361 23.1005 40.784 23.5509C41.2063 24.0022 41.4181 24.6654 41.4181 25.5424V34.7862H45.1866V24.8845C45.1866 23.1306 44.7577 21.828 43.9002 20.9751C43.0426 20.123 41.8168 19.6965 40.2223 19.6965L40.2221 19.6967Z" fill="currentColor"/><path d="M60.6418 32.8316C59.8809 32.0886 58.8964 31.7171 57.6887 31.7171H52.217C51.8546 31.7171 51.5524 31.6441 51.3111 31.4981C51.0693 31.3516 50.9488 31.1207 50.9488 30.8038C50.9488 30.4868 51.0814 30.2438 51.3475 30.073C51.6132 29.903 51.9273 29.8173 52.2897 29.8173H54.464C56.179 29.8173 57.5134 29.4336 58.4681 28.6662C59.422 27.8988 60.1042 26.8091 60.5154 25.3962C61.1679 23.1306 61.7475 21.3895 62.2549 20.1712H58.6312L58.2849 21.3773H58.1065C57.7664 20.9224 57.2712 20.5387 56.6203 20.2262C55.883 19.8732 54.9715 19.6965 53.8843 19.6965C52.0724 19.6965 50.5442 20.1108 49.3002 20.9386C48.0558 21.7669 47.434 23.0337 47.434 24.7385C47.434 25.6154 47.6334 26.3954 48.0319 27.077C48.4303 27.7591 48.9921 28.3073 49.7169 28.7213C48.8954 28.9648 48.2312 29.3367 47.7239 29.8354C47.2165 30.335 46.9628 30.9499 46.9628 31.6807C46.9628 33.7515 48.3879 34.7862 51.2389 34.7862H56.3481C56.8791 34.7862 57.2903 34.9142 57.5802 35.1699C57.87 35.4256 58.0151 35.7484 58.0151 36.1384C58.0151 36.5284 57.8637 36.8444 57.5621 37.0884C57.2597 37.3315 56.8067 37.4536 56.2032 37.4536H53.5218V40.3035H56.3481C57.9182 40.3035 59.2163 39.8892 60.2437 39.0614C61.2701 38.2331 61.7837 37.1249 61.7837 35.7362C61.7837 34.5431 61.4031 33.5748 60.642 32.8318L60.6418 32.8316ZM52.0539 22.857C52.5251 22.4065 53.1955 22.1808 54.0651 22.1808C54.9346 22.1808 55.6109 22.413 56.0942 22.8751C56.5773 23.3382 56.819 23.9594 56.819 24.7385C56.819 26.4683 55.9006 27.3327 54.0651 27.3327C53.1709 27.3327 52.4944 27.1316 52.0357 26.7299C51.5766 26.3277 51.3473 25.6645 51.3473 24.7385C51.3473 23.9346 51.5827 23.3079 52.0537 22.857H52.0539Z" fill="currentColor"/></svg></a><p style="opacity:.7;margin-top:16px;max-width:30ch">Drive commerce excellence with the Conga platform.</p></div>
+      <div><h4>Platform</h4><a href="https://conga.com/" target="_blank" rel="noopener">Pricing</a><a href="https://conga.com/" target="_blank" rel="noopener">CPQ</a><a href="https://conga.com/" target="_blank" rel="noopener">CLM</a><a href="https://conga.com/" target="_blank" rel="noopener">Document Automation</a></div><div><h4>Resources</h4><a href="https://conga.com/" target="_blank" rel="noopener">On-demand webinars</a><a href="https://conga.com/" target="_blank" rel="noopener">Events & live webinars</a><a href="https://conga.com/" target="_blank" rel="noopener">Resource Center</a></div><div><h4>Company</h4><a href="https://conga.com/" target="_blank" rel="noopener">About</a><a href="https://conga.com/" target="_blank" rel="noopener">Careers</a><a href="https://conga.com/" target="_blank" rel="noopener">Contact</a></div><div><h4>Legal</h4><a href="https://conga.com/" target="_blank" rel="noopener">Privacy</a><a href="https://conga.com/" target="_blank" rel="noopener">Terms</a><a href="https://conga.com/" target="_blank" rel="noopener">Cookies</a></div>
+    </div>
+    <div class="legal"><span>© 2026 All Rights Reserved</span><span>Privacy · Terms · Cookie Preferences</span></div>
+  </div>
+</footer>
+
+<script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+<script>document.addEventListener("DOMContentLoaded",(e)=>{Sequel.renderEvent({eventId:"a49d8688-11b4-4e4f-af4a-7be67c8dce7a"})});</script>
+<script>
+(function stripBorder(){const r=document.getElementById("sequel_root");const c=r&&r.firstElementChild;if(c&&c.shadowRoot){const st=document.createElement("style");st.textContent="iframe.sequel-iframe{border:none !important}";c.shadowRoot.appendChild(st);}else{setTimeout(stripBorder,200);}})();
+const EVENT={title:"Price. Quote. Contract. Sign. The revenue lifecycle, rebuilt for AI",start:"2027-01-13T11:00:00-05:00",minutes:45,tzLabel:"ET",details:"Pricing, CPQ, CLM, and document automation have lived in separate tools for a decade. See how revenue teams are aligning all four with purpose-built AI to scale enterprise growth.",url:"https://sequel-demo.github.io/webinar-on/conga/"};
+(function(){
+  const s=new Date(EVENT.start),e=new Date(s.getTime()+EVENT.minutes*60000);
+  const fmtD=new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:EVENT.tz||undefined});
+  const tzName="America/New_York";
+  document.getElementById('chipDate').textContent=new Intl.DateTimeFormat('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric',timeZone:tzName}).format(s);
+  document.getElementById('chipTime').textContent=new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit',timeZone:tzName}).format(s)+' '+EVENT.tzLabel;
+  try{const vt=Intl.DateTimeFormat().resolvedOptions().timeZone;if(vt&&vt!==tzName){document.getElementById('localTz').textContent=' · '+new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(s)+' your time';}}catch(x){}
+  const z=d=>d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+  document.getElementById('gcal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(EVENT.title)+'&dates='+z(s)+'/'+z(e)+'&details='+encodeURIComponent(EVENT.details+'\n\n'+EVENT.url)+'&location='+encodeURIComponent(EVENT.url);
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//webinar//EN','BEGIN:VEVENT','UID:'+z(s)+'-conga@webinar','DTSTAMP:'+z(new Date()),'DTSTART:'+z(s),'DTEND:'+z(e),'SUMMARY:'+EVENT.title,'DESCRIPTION:'+EVENT.details.replace(/\n/g,'\\n')+'\\n'+EVENT.url,'URL:'+EVENT.url,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  document.getElementById('ics').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(ics);
+  const pad=n=>String(n).padStart(2,'0');
+  function tick(){
+    const now=Date.now(),d=s-now;
+    if(now>=e.getTime()){
+      document.getElementById('badgeTxt').textContent='On Demand';
+      document.querySelector('.badge .dot').style.animation='none';
+      document.getElementById('cd').hidden=true;document.getElementById('cal').hidden=true;
+      const ln=document.getElementById('liveNow');ln.hidden=false;ln.textContent='Watch the recording below.';
+      document.getElementById('mainCta').firstChild.textContent='Watch on demand ';
+      document.querySelectorAll('.band .btn').forEach(b=>b.firstChild.textContent='Watch on demand ');
+      return;
+    }
+    if(d<=0){document.getElementById('cd').hidden=true;const ln=document.getElementById('liveNow');ln.hidden=false;ln.textContent="We're live now. Join below.";document.getElementById('mainCta').firstChild.textContent='Join now ';setTimeout(tick,30000);return;}
+    document.getElementById('cdD').textContent=pad(Math.floor(d/864e5));
+    document.getElementById('cdH').textContent=pad(Math.floor(d%864e5/36e5));
+    document.getElementById('cdM').textContent=pad(Math.floor(d%36e5/6e4));
+    document.getElementById('cdS').textContent=pad(Math.floor(d%6e4/1e3));
+    setTimeout(tick,1000);
+  }
+  tick();
+  const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>8),{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal,.stagger').forEach(el=>io.observe(el));
+  requestAnimationFrame(()=>document.querySelectorAll('.hero .reveal').forEach(el=>el.classList.add('in')));
+})();
+</script>
+</body>
+</html>
