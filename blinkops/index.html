@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Security work keeps growing. Security teams don&#x27;t. | BlinkOps</title>
+<meta name="description" content="Meet your superintelligent security workforce. A live session from BlinkOps.">
+<meta property="og:title" content="Security work keeps growing. Security teams don&#x27;t.">
+<meta property="og:description" content="Meet your superintelligent security workforce. A live session from BlinkOps.">
+<meta property="og:image" content="https://cdn.prod.website-files.com/62000f475eba4d3330543f5b/6852bd1a247cbe886a497489_0a87c53792a3111e19d964ad6895d248_OG.jpg">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/blinkops/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://cdn.prod.website-files.com/62000f475eba4d3330543f5b/6227525f0957f93e8b13d001_Blink%20favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B0E14;--paper:#fff;--paper2:#E8F7FF;--line:rgba(11,14,20,.14);
+  --wrap:#0B0E14;--wrap-ink:#fff;--glow1:rgba(10,114,201,.40);--glow2:rgba(59,117,232,.18);
+  --accent:#ffffff;--accent-ink:#0A72C9;--deep:#0B2545;--deep-ink:#fff;
+  --band:#0A72C9;--band-ink:#fff;--foot:#0B0E14;--foot-ink:#fff;
+  --hdr:#0B0E14;--hdr-ink:#fff;--bar:#0A72C9;--bar-ink:#fff;
+  --display:Inter,sans-serif;--body:Inter,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+  --dw:400;--r:999px;--hs:clamp(44px,6vw,74px);--ls:-0.035em;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --sh-sm:0 1px 2px rgba(10,14,30,.06),0 2px 6px rgba(10,14,30,.05);
+  --sh-md:0 6px 18px rgba(10,14,30,.10),0 2px 6px rgba(10,14,30,.06);
+  --sh-lg:0 24px 60px rgba(10,14,30,.22),0 8px 20px rgba(10,14,30,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+/* announce */
+.bar{background:var(--bar);color:var(--bar-ink);font-size:14px;text-align:center;padding:10px 20px;position:relative;z-index:60}
+.bar a{font-weight:600;text-decoration:underline;text-underline-offset:3px;margin-left:8px;white-space:nowrap}
+/* utility */
+.util{background:var(--util,transparent);color:var(--util-ink,var(--hdr-ink));font-size:12.5px}
+.util .wrap{display:flex;justify-content:flex-end;gap:22px;height:34px;align-items:center}
+.util a{opacity:.85}.util a:hover{opacity:1}
+/* header */
+header.nav{position:sticky;top:0;z-index:50;background:var(--hdr);color:var(--hdr-ink);transition:box-shadow .35s var(--ease),height .35s var(--ease);border-bottom:1px solid var(--hdr-line,transparent)}
+header.nav.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header.nav .wrap{display:flex;align-items:center;gap:30px;height:72px;transition:height .35s var(--ease)}
+header.nav.scrolled .wrap{height:62px}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:1;min-width:0}
+.logo img{max-width:44vw;object-fit:contain;object-position:left}
+.nav-links{display:flex;gap:24px;font-size:14.5px;font-weight:500;align-items:center}
+.nav-links a{display:flex;align-items:center;gap:5px;opacity:.92}
+.nav-links a:hover{opacity:1}
+.caret{width:9px;height:9px;opacity:.7}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:14px}
+.nav-right a.pill{font-weight:600;padding:10px 18px;border-radius:var(--hcta-r,var(--r));background:var(--hcta-bg,var(--accent));color:var(--hcta-ink,var(--accent-ink));border:var(--hcta-border,0);transition:transform .3s var(--ease),box-shadow .3s var(--ease);white-space:nowrap}
+.nav-right a.pill:hover{transform:translateY(-2px);box-shadow:var(--sh-md)}
+.burger{display:none;width:22px;height:16px;flex-direction:column;justify-content:space-between}
+.burger i{height:2px;background:currentColor;border-radius:2px}
+/* dark-wrap */
+.dark-wrap{position:relative;overflow:hidden;background:var(--wrap);color:var(--wrap-ink)}
+.dark-wrap::before{content:"";position:absolute;inset:-20% -10% auto -10%;height:80%;background:radial-gradient(ellipse closest-side at 70% 50%,var(--glow1),transparent);pointer-events:none;z-index:0}
+.dark-wrap::after{content:"";position:absolute;inset:auto -10% -20% -10%;height:70%;background:radial-gradient(ellipse closest-side at 30% 50%,var(--glow2),transparent);pointer-events:none;z-index:0}
+.hero{padding:72px 0 44px;position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.06)}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--live,#ff4d4d);box-shadow:0 0 0 0 var(--live,#ff4d4d);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,77,77,.6)}70%{box-shadow:0 0 0 10px rgba(255,77,77,0)}100%{box-shadow:0 0 0 0 rgba(255,77,77,0)}}
+.eyebrow{margin:22px 0 14px;opacity:.8}
+h1.ht{font-family:var(--display);font-weight:var(--dw);font-size:var(--hs);line-height:1.04;letter-spacing:var(--ls);max-width:14ch}
+h1.ht em{font-style:normal;color:var(--hl,var(--accent))}
+.sub{font-size:18px;opacity:.86;max-width:56ch;margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{font-size:13.5px;padding:7px 12px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.streams{font-size:13.5px;opacity:.7;margin-top:12px}
+.cd{display:flex;gap:10px;margin-top:28px;align-items:flex-end}
+.cd div{min-width:62px;text-align:center;padding:10px 6px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.cd b{display:block;font-family:var(--display);font-size:28px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.cd span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;opacity:.65}
+.live-now{margin-top:28px;font-weight:600;font-size:18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:13px 22px;border-radius:var(--r);transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh-lg)}
+.btn.primary{background:var(--btn-bg,var(--accent));color:var(--btn-ink,var(--accent-ink));background-image:var(--btn-img,none)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid rgba(255,255,255,.4)}
+.cal{display:flex;gap:14px;font-size:13.5px;opacity:.8;margin-top:14px}
+.cal a{text-decoration:underline;text-underline-offset:3px}
+.art{position:relative;min-height:360px}
+.embed-sec{padding:8px 0 80px;position:relative;z-index:2}
+#sequel_root{min-height:520px;border-radius:14px;overflow:hidden}
+/* stat */
+.stat{padding:110px 0 70px;background:var(--paper)}
+.stat .big{font-family:var(--display);font-weight:var(--dw);font-size:clamp(72px,12vw,160px);line-height:.95;letter-spacing:-.035em;color:var(--stat,var(--ink))}
+.stat .quote{font-family:var(--display);font-weight:var(--dw);font-size:clamp(40px,6.2vw,84px);line-height:1.02;letter-spacing:-.03em;max-width:18ch}
+.stat .turn{font-size:21px;max-width:52ch;margin-top:26px;opacity:.82}
+.stat .src{margin-top:16px;opacity:.55}
+/* lede */
+.lede{padding:30px 0 110px;background:var(--paper)}
+.lede-grid{display:grid;grid-template-columns:220px 1fr;gap:56px}
+.side{position:sticky;top:110px;align-self:start;opacity:.6;border-top:1px solid var(--line);padding-top:14px}
+.lede p{font-size:19px;max-width:65ch;margin-bottom:22px}
+.lede p:first-child{font-size:23px;line-height:1.5;font-weight:500}
+/* mechanism */
+.mech{background:var(--deep);color:var(--deep-ink);padding:100px 0;position:relative;overflow:hidden}
+.mech h2{font-family:var(--display);font-weight:var(--dw);font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;line-height:1.1;max-width:22ch;margin:14px 0 54px}
+.flow{display:flex;align-items:center;gap:0;flex-wrap:nowrap}
+.node{flex:0 0 auto;padding:16px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);min-width:150px}
+.node .mono{opacity:.6;font-size:10.5px}
+.node b{display:block;font-size:16px;margin-top:6px;font-weight:600}
+.node.hot{border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent)}
+.dashes{flex:1 1 30px;min-width:24px;height:2px;background-image:linear-gradient(90deg,var(--accent) 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march 900ms linear infinite}
+@keyframes march{to{background-position:12px 0}}
+/* learn */
+.learn{padding:110px 0;background:var(--paper2)}
+.learn h2,.spk h2{font-family:var(--display);font-weight:var(--dw);font-size:clamp(30px,4vw,46px);letter-spacing:-.02em;line-height:1.1;margin:12px 0 44px;max-width:20ch}
+.row{display:grid;grid-template-columns:64px 1fr 1.15fr;gap:28px;padding:34px 18px 34px 10px;border-top:1px solid var(--line);position:relative;transition:background .35s var(--ease)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--rowline,var(--ink));transition:width .5s var(--ease)}
+.row:hover::before{width:100%}
+.row:hover{background:rgba(127,127,127,.04)}
+.row .n{font-family:var(--mono);font-size:13px;opacity:.55;padding-top:6px}
+.row h3{font-family:var(--display);font-weight:var(--dw);font-size:23px;line-height:1.25;letter-spacing:-.01em}
+.row p{opacity:.78;font-size:16.5px}
+/* speakers */
+.spk{padding:100px 0;background:var(--paper)}
+.spk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.sp{border-top:1px solid var(--line);padding-top:22px}
+.av{width:72px;height:72px;border-radius:50%;background:var(--paper2);border:1px dashed var(--line);display:grid;place-items:center;font-family:var(--mono);font-size:11px;opacity:.8;margin-bottom:16px}
+.sp b{display:block;font-size:18px}
+.sp span{opacity:.65;font-size:15px}
+/* cta band */
+.band{background:var(--band);color:var(--band-ink);padding:96px 0;text-align:left}
+.band h2{font-family:var(--display);font-weight:var(--dw);font-size:clamp(34px,5vw,62px);letter-spacing:-.025em;line-height:1.05;max-width:18ch}
+.band .btn{margin-top:30px;background:var(--band-btn,var(--band-ink));color:var(--band-btn-ink,var(--band))}
+/* footer */
+footer{background:var(--foot);color:var(--foot-ink);padding:72px 0 34px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:32px}
+.fgrid h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:14px;font-weight:600}
+.fgrid a{display:block;opacity:.85;margin-bottom:9px}
+.fgrid a:hover{opacity:1}
+.legal{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;border-top:1px solid rgba(127,127,127,.25);margin-top:50px;padding-top:22px;opacity:.65;font-size:13px}
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}.stagger.in>*:nth-child(3){transition-delay:.16s}.stagger.in>*:nth-child(4){transition-delay:.24s}.stagger.in>*:nth-child(5){transition-delay:.32s}
+.soc{position:absolute;inset:0;background:url(https://cdn.prod.website-files.com/62000f475eba4d3330543f5b/6852bd1a247cbe886a497489_0a87c53792a3111e19d964ad6895d248_OG.jpg) center/cover;opacity:.16;z-index:0;filter:grayscale(.4)}
+h1.ht em{font-family:Lora,serif;font-style:italic;color:#9fd6ff}
+.ops{position:absolute;inset:30px 0;display:grid;gap:12px;align-content:center}
+.op{padding:16px 18px;border-radius:14px;background:rgba(11,14,20,.7);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px)}
+.op .mono{opacity:.55;font-size:10px}.op b{display:block;font-weight:500;margin:4px 0 10px}
+.op i{display:block;height:3px;border-radius:3px;background:rgba(255,255,255,.12);position:relative;overflow:hidden}
+.op i::after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--w);background:linear-gradient(90deg,#0A72C9,#9fd6ff);border-radius:3px}
+.nav-right a.pill{background:#fff;color:#0A72C9}
+@media (max-width:960px){
+  .nav-links,.util{display:none}.burger{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .art{min-height:260px}
+  .lede-grid{grid-template-columns:1fr;gap:18px}.side{position:static}
+  .row{grid-template-columns:44px 1fr;gap:12px 18px}.row p{grid-column:2}
+  .spk-grid{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .flow{flex-direction:column;align-items:stretch}
+  .dashes{flex:0 0 26px;width:2px;height:26px;min-width:0;margin-left:30px;background-image:linear-gradient(180deg,var(--accent) 55%,transparent 0);background-size:2px 12px;background-repeat:repeat-y}
+}
+@media (max-width:560px){
+  .wrap{padding:0 20px}
+  .nav-right .hide-sm{display:none}
+  .nav-right a.pill{padding:9px 13px;font-size:13px}
+  .sub{font-size:16.5px}
+  .cd div{min-width:0;flex:1}
+  .cd b{font-size:22px}
+  .stat{padding:80px 0 50px}
+  .lede p{font-size:17px}.lede p:first-child{font-size:19px}
+  .bar{font-size:12.5px}
+  #sequel_root{min-height:480px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal,.stagger>*{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="bar">Live webinar: meet your superintelligent security workforce.<a href="#sequel_root">Save your seat</a></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="https://www.blinkops.com/" target="_blank" rel="noopener" aria-label="BlinkOps"><svg style="height:24px;width:auto;color:#fff;" aria-hidden="true" viewBox="0 0 476 103" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.2546 42.4327C21.1443 40.7421 23.2397 40.092 24.937 40.9752L38.0543 47.8026C39.2013 48.4 39.922 49.5822 39.9185 50.8725C39.9144 52.1633 39.1868 53.3472 38.035 53.9376L24.6949 60.7747C22.9916 61.6475 20.8959 60.98 20.0174 59.2833C19.1388 57.5862 19.8108 55.5038 21.5136 54.63L28.9075 50.8387L21.7218 47.0957C20.0232 46.2116 19.3648 44.1249 20.2546 42.4327Z" fill="currentColor"/><path d="M72.3027 46.9068C74.6745 46.9456 76.4698 48.9534 76.4331 51.2696C76.395 53.5865 74.5349 55.5352 72.1623 55.4968L57.021 55.2498C54.649 55.2103 52.8574 53.2035 52.8955 50.8871C52.9339 48.5713 54.7901 46.6227 57.1614 46.6599L72.3027 46.9068Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M59.6793 0.800049C92.6389 0.800175 119.358 23.5587 119.359 51.6328C119.359 79.7069 92.639 102.465 59.6793 102.465C26.7195 102.465 0 79.707 0 51.6328C0.000150014 23.5586 26.7196 0.800049 59.6793 0.800049ZM65.456 25.0979L52.0045 26.1631C50.0058 26.3212 47.9982 26.3171 46.0003 26.1535L34.1128 25.1802C18.7215 23.9189 5.53098 36.0692 5.52972 51.5117C5.52972 66.1044 17.3608 77.935 31.9532 77.9352H67.5478C82.1598 77.9342 94.0041 66.0899 94.0052 51.4778C94.0052 36.0408 80.8444 23.8798 65.456 25.0979Z" fill="currentColor"/><path d="M425.139 80.9398C418.675 84.8305 410.056 85.3315 401.603 79.6206V100.427H389.919V60.8516C389.919 52.1517 393.681 44.4704 402.117 40.7133C406.327 38.843 411.465 38.0916 416.404 38.7095C421.343 39.3273 426.117 41.3478 429.514 45.0549C433.625 49.53 435.663 55.0071 435.663 61.436C436.094 69.4179 431.752 76.9489 425.139 80.9398ZM420.763 53.02C418.675 50.8826 416.006 49.8139 412.758 49.8139C409.509 49.8139 406.857 50.8826 404.752 53.02C402.664 55.2075 401.603 58.0128 401.603 61.4527C401.603 64.8926 402.664 67.6645 404.752 69.8019C406.841 71.9894 409.509 73.0915 412.758 73.0915C416.006 73.0915 418.658 71.9894 420.763 69.8019C422.901 67.6645 423.995 64.8926 423.995 61.4527C423.995 58.0128 422.918 55.2075 420.763 53.02Z" fill="currentColor"/><path d="M363.115 84.2713C358.641 84.2713 354.554 83.2808 350.853 81.3C347.208 79.3191 344.28 76.6155 342.071 73.1892C339.917 69.7093 338.84 65.7743 338.84 61.3843C338.84 56.9407 339.917 53.0058 342.071 49.5794C344.28 46.1531 347.208 43.4495 350.853 41.4686C354.554 39.4877 358.641 38.4973 363.115 38.4973C367.588 38.4973 371.648 39.4877 375.293 41.4686C378.939 43.4495 381.838 46.1531 383.992 49.5794C386.202 53.0058 387.306 56.9407 387.306 61.3843C387.306 65.7743 386.202 69.7093 383.992 73.1892C381.838 76.6155 378.939 79.3191 375.293 81.3C371.648 83.2808 367.588 84.2713 363.115 84.2713ZM363.115 73.4301C365.379 73.4301 367.34 72.9215 368.997 71.9043C370.709 70.8871 372.035 69.4683 372.974 67.6481C373.968 65.8278 374.465 63.7399 374.465 61.3843C374.465 59.0287 373.968 56.9675 372.974 55.2008C372.035 53.3805 370.709 51.9618 368.997 50.9446C367.34 49.8739 365.379 49.3385 363.115 49.3385C360.85 49.3385 358.862 49.8739 357.149 50.9446C355.437 51.9618 354.084 53.3805 353.09 55.2008C352.151 56.9675 351.681 59.0287 351.681 61.3843C351.681 63.7399 352.151 65.8278 353.09 67.6481C354.084 69.4683 355.437 70.8871 357.149 71.9043C358.862 72.9215 360.85 73.4301 363.115 73.4301Z" fill="currentColor"/><path d="M458.546 84.2713C453.629 84.2713 449.341 83.147 445.68 80.8985C442.075 78.5964 439.616 75.518 438.305 71.6633L447.319 67.4875C448.467 69.8431 450.024 71.6901 451.99 73.0285C453.957 74.367 456.142 75.0362 458.546 75.0362C460.295 75.0362 461.633 74.6882 462.562 73.9922C463.491 73.2962 463.955 72.3326 463.955 71.1012C463.955 70.4588 463.791 69.9234 463.463 69.4951C463.135 69.0133 462.644 68.585 461.988 68.2102C461.333 67.8355 460.513 67.5142 459.53 67.2466L451.909 65.1586C448.248 64.1414 445.435 62.5086 443.468 60.26C441.501 57.9579 440.518 55.2543 440.518 52.1492C440.518 49.4188 441.228 47.0364 442.648 45.002C444.069 42.9676 446.063 41.3883 448.631 40.264C451.198 39.0862 454.148 38.4973 457.481 38.4973C461.852 38.4973 465.676 39.5145 468.954 41.5489C472.286 43.5298 474.635 46.3405 476.001 49.981L466.905 54.1568C466.249 52.3366 465.048 50.8911 463.299 49.8203C461.606 48.6961 459.666 48.1339 457.481 48.1339C455.897 48.1339 454.64 48.4552 453.711 49.0976C452.837 49.74 452.4 50.6234 452.4 51.7477C452.4 52.3366 452.564 52.8719 452.892 53.3538C453.22 53.8356 453.739 54.2639 454.449 54.6386C455.214 55.0134 456.142 55.3614 457.235 55.6826L464.365 57.7706C468.08 58.8413 470.921 60.4742 472.887 62.6692C474.854 64.8106 475.837 67.4607 475.837 70.6194C475.837 73.3498 475.1 75.7321 473.625 77.7665C472.204 79.8009 470.21 81.4071 467.643 82.5849C465.075 83.7091 462.043 84.2713 458.546 84.2713Z" fill="currentColor"/><path d="M186.489 41.8441C179.936 37.9294 171.199 37.4253 162.63 43.1715V22.2366H150.785V62.0566C150.785 70.8102 154.599 78.539 163.151 82.3194C167.419 84.2012 172.627 84.9573 177.634 84.3356C182.641 83.7139 187.48 81.6809 190.924 77.951C195.091 73.4481 197.158 67.9371 197.158 61.4685C197.595 53.4373 193.193 45.8597 186.489 41.8441ZM182.053 69.9366C179.936 72.0872 177.231 73.1625 173.938 73.1625C170.645 73.1625 167.956 72.0872 165.823 69.9366C163.706 67.7355 162.63 64.9128 162.63 61.4517C162.63 57.9906 163.706 55.2015 165.823 53.0509C167.94 50.8498 170.645 49.7409 173.938 49.7409C177.231 49.7409 179.919 50.8498 182.053 53.0509C184.221 55.2015 185.329 57.9906 185.329 61.4517C185.329 64.9128 184.237 67.7355 182.053 69.9366Z" fill="currentColor"/><path d="M204.047 83.4452H215.892V19.6492H204.047V83.4452Z" fill="currentColor"/><path d="M225.87 33.0584C227.315 34.4697 229.012 35.1754 230.944 35.1754C232.927 35.1754 234.624 34.4697 236.018 33.0584C237.463 31.5966 238.186 29.8828 238.186 27.9338C238.186 25.9681 237.463 24.2543 236.018 22.8093C234.641 21.3308 232.944 20.5915 230.944 20.5915C229.012 20.5915 227.315 21.3308 225.87 22.7925C224.492 24.2543 223.787 25.9681 223.787 27.917C223.787 29.8828 224.492 31.5966 225.87 33.0584Z" fill="currentColor"/><path d="M225.065 83.4458H236.91V39.4758H225.065V83.4458Z" fill="currentColor"/><path d="M286.693 83.4445V56.545C286.693 50.8828 285.13 46.3968 281.971 43.1372C278.88 39.8777 274.931 38.2648 270.176 38.2648C264.817 38.2648 260.717 39.9617 257.928 43.4061V39.4745H246.083V83.4445H257.928V59.7373C257.928 56.2426 258.768 53.6887 260.364 52.0253C261.977 50.3452 264.111 49.4883 266.85 49.4883C269.303 49.4883 271.235 50.2276 272.663 51.6893C274.091 53.0838 274.831 55.1336 274.831 57.9227V83.4445H286.693Z" fill="currentColor"/><path d="M335.755 83.444L335.183 82.7215L317.794 61.1985L334.679 40.1796L335.251 39.474H321.02L320.885 39.642L307.041 57.5862V22.2354H295.195V83.444H307.041V64.6933L321.742 83.2759L321.876 83.444H335.755Z" fill="currentColor"/></svg></a>
+    <nav class="nav-links"><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Platform<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Solutions<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Resources<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Company<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></nav>
+    <div class="nav-right"><a class="pill" href="https://www.blinkops.com/" target="_blank" rel="noopener">Get in touch</a><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span></div>
+  </div>
+</header>
+
+<div class="dark-wrap">
+  <div class="soc"></div>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="badge mono"><span class="dot"></span><span id="badgeTxt">Live Webinar</span></span>
+        <div class="eyebrow mono">Agentic Security Operations</div>
+        <h1 class="ht">Transform how security work <em>gets done</em></h1>
+        <p class="sub">Meet Agentic Superintelligent Operators: your digital teammates that extend your workforce, execute security operations, and run with trust and control on BlinkOS.</p>
+        <div class="chips">
+          <span class="chip" id="chipDate"></span>
+          <span class="chip" id="chipTime"></span>
+          <span class="chip">45 min</span>
+        </div>
+        <p class="streams">Streaming live and on-demand on blinkops.com<span id="localTz"></span></p>
+        <div class="cd" id="cd">
+          <div><b id="cdD">00</b><span>DAYS</span></div>
+          <div><b id="cdH">00</b><span>HRS</span></div>
+          <div><b id="cdM">00</b><span>MIN</span></div>
+          <div><b id="cdS">00</b><span>SEC</span></div>
+        </div>
+        <div class="live-now" id="liveNow" hidden></div>
+        <div class="actions">
+          <a class="btn primary" href="#sequel_root" id="mainCta">Save your seat <svg width="16" height="16" viewBox="0 0 16 16" style="display:inline"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="cal" id="cal"><a id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a><a id="ics" download="blinkops-webinar.ics">Download .ics</a></div>
+      </div>
+      <div class="art reveal" aria-hidden="true"><div class="ops"><div class="op"><span class="mono">SOC</span><b>Alert triage</b><i style="--w:92%"></i></div><div class="op"><span class="mono">VM</span><b>Vulnerability management</b><i style="--w:74%"></i></div><div class="op"><span class="mono">IAM</span><b>Access reviews</b><i style="--w:63%"></i></div><div class="op"><span class="mono">GRC</span><b>Evidence collection</b><i style="--w:81%"></i></div></div></div>
+    </div>
+  </section>
+  <section class="embed-sec">
+    <div class="wrap reveal">
+      <div id="sequel_root"></div>
+    </div>
+  </section>
+</div>
+
+
+<section class="stat">
+  <div class="wrap reveal">
+    <div class="quote">Security work keeps growing. Security teams don't.</div><p class="turn">More alerts, more vulnerabilities, more access requests, more audits. Fortune 100 security teams are not hiring their way out of it. They are extending the team.</p>
+  </div>
+</section>
+
+<section class="lede">
+  <div class="wrap lede-grid">
+    <div class="side mono">Your digital teammates</div>
+    <div class="reveal"><p>Security operations scaled with the business. Headcount did not. Every new tool added work for the same people who were already behind.</p><p>This session shows how teams build and run AI agents for SOC, vulnerability management, IAM, and GRC with human approvals and auditable workflows, deterministic first, so trust and control never get traded for speed.</p><p>Expect a live build of an Agentic Superintelligent Operator on BlinkOS.</p></div>
+  </div>
+</section>
+
+<section class="mech">
+  
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="mono" style="opacity:.6">Meet your superintelligent security workforce</div>
+    <h2 class="reveal">Agents that execute. Humans who approve. Everything audited.</h2>
+    <div class="flow stagger"><div class="node"><span class="mono">Trigger</span><b>Alert or request</b></div><span class="dashes"></span><div class="node"><span class="mono">Operator</span><b>Agent executes</b></div><span class="dashes"></span><div class="node"><span class="mono">Approve</span><b>Human in the loop</b></div><span class="dashes"></span><div class="node hot"><span class="mono">Audit</span><b>Every step logged</b></div></div>
+  </div>
+</section>
+
+<section class="learn">
+  <div class="wrap">
+    <div class="mono" style="opacity:.6">What you'll learn</div>
+    <h2 class="reveal">What you will take away</h2>
+    <div class="stagger"><div class="row"><span class="n">01</span><h3>Unlimited scale</h3><p>How agents absorb the volume your team cannot.</p></div><div class="row"><span class="n">02</span><h3>Fully customizable</h3><p>Building operators around your own playbooks and tools.</p></div><div class="row"><span class="n">03</span><h3>Deterministic first</h3><p>Where agents should reason, and where they should simply follow the runbook.</p></div><div class="row"><span class="n">04</span><h3>Built for regulated, mission-critical industries</h3><p>Approvals and audit trails that hold up in financial services and beyond.</p></div></div>
+  </div>
+</section>
+
+<section class="spk">
+  <div class="wrap">
+    <div class="mono" style="opacity:.6">Speakers</div>
+    <h2 class="reveal">Who you'll hear from</h2>
+    <div class="spk-grid stagger"><div class="sp"><div class="av">TBA</div><b>Speaker to be announced</b><span>Executive host, BlinkOps</span></div><div class="sp"><div class="av">TBA</div><b>Speaker to be announced</b><span>Product leader, BlinkOps</span></div><div class="sp"><div class="av">TBA</div><b>Speaker to be announced</b><span>Customer guest</span></div></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap reveal">
+    <h2>Extend your security workforce.</h2>
+    <a class="btn" href="#sequel_root">Save your seat <svg width="16" height="16" viewBox="0 0 16 16" style="display:inline"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="https://www.blinkops.com/" target="_blank" rel="noopener" style="opacity:1"><svg style="height:24px;width:auto;color:#fff;" aria-hidden="true" viewBox="0 0 476 103" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.2546 42.4327C21.1443 40.7421 23.2397 40.092 24.937 40.9752L38.0543 47.8026C39.2013 48.4 39.922 49.5822 39.9185 50.8725C39.9144 52.1633 39.1868 53.3472 38.035 53.9376L24.6949 60.7747C22.9916 61.6475 20.8959 60.98 20.0174 59.2833C19.1388 57.5862 19.8108 55.5038 21.5136 54.63L28.9075 50.8387L21.7218 47.0957C20.0232 46.2116 19.3648 44.1249 20.2546 42.4327Z" fill="currentColor"/><path d="M72.3027 46.9068C74.6745 46.9456 76.4698 48.9534 76.4331 51.2696C76.395 53.5865 74.5349 55.5352 72.1623 55.4968L57.021 55.2498C54.649 55.2103 52.8574 53.2035 52.8955 50.8871C52.9339 48.5713 54.7901 46.6227 57.1614 46.6599L72.3027 46.9068Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M59.6793 0.800049C92.6389 0.800175 119.358 23.5587 119.359 51.6328C119.359 79.7069 92.639 102.465 59.6793 102.465C26.7195 102.465 0 79.707 0 51.6328C0.000150014 23.5586 26.7196 0.800049 59.6793 0.800049ZM65.456 25.0979L52.0045 26.1631C50.0058 26.3212 47.9982 26.3171 46.0003 26.1535L34.1128 25.1802C18.7215 23.9189 5.53098 36.0692 5.52972 51.5117C5.52972 66.1044 17.3608 77.935 31.9532 77.9352H67.5478C82.1598 77.9342 94.0041 66.0899 94.0052 51.4778C94.0052 36.0408 80.8444 23.8798 65.456 25.0979Z" fill="currentColor"/><path d="M425.139 80.9398C418.675 84.8305 410.056 85.3315 401.603 79.6206V100.427H389.919V60.8516C389.919 52.1517 393.681 44.4704 402.117 40.7133C406.327 38.843 411.465 38.0916 416.404 38.7095C421.343 39.3273 426.117 41.3478 429.514 45.0549C433.625 49.53 435.663 55.0071 435.663 61.436C436.094 69.4179 431.752 76.9489 425.139 80.9398ZM420.763 53.02C418.675 50.8826 416.006 49.8139 412.758 49.8139C409.509 49.8139 406.857 50.8826 404.752 53.02C402.664 55.2075 401.603 58.0128 401.603 61.4527C401.603 64.8926 402.664 67.6645 404.752 69.8019C406.841 71.9894 409.509 73.0915 412.758 73.0915C416.006 73.0915 418.658 71.9894 420.763 69.8019C422.901 67.6645 423.995 64.8926 423.995 61.4527C423.995 58.0128 422.918 55.2075 420.763 53.02Z" fill="currentColor"/><path d="M363.115 84.2713C358.641 84.2713 354.554 83.2808 350.853 81.3C347.208 79.3191 344.28 76.6155 342.071 73.1892C339.917 69.7093 338.84 65.7743 338.84 61.3843C338.84 56.9407 339.917 53.0058 342.071 49.5794C344.28 46.1531 347.208 43.4495 350.853 41.4686C354.554 39.4877 358.641 38.4973 363.115 38.4973C367.588 38.4973 371.648 39.4877 375.293 41.4686C378.939 43.4495 381.838 46.1531 383.992 49.5794C386.202 53.0058 387.306 56.9407 387.306 61.3843C387.306 65.7743 386.202 69.7093 383.992 73.1892C381.838 76.6155 378.939 79.3191 375.293 81.3C371.648 83.2808 367.588 84.2713 363.115 84.2713ZM363.115 73.4301C365.379 73.4301 367.34 72.9215 368.997 71.9043C370.709 70.8871 372.035 69.4683 372.974 67.6481C373.968 65.8278 374.465 63.7399 374.465 61.3843C374.465 59.0287 373.968 56.9675 372.974 55.2008C372.035 53.3805 370.709 51.9618 368.997 50.9446C367.34 49.8739 365.379 49.3385 363.115 49.3385C360.85 49.3385 358.862 49.8739 357.149 50.9446C355.437 51.9618 354.084 53.3805 353.09 55.2008C352.151 56.9675 351.681 59.0287 351.681 61.3843C351.681 63.7399 352.151 65.8278 353.09 67.6481C354.084 69.4683 355.437 70.8871 357.149 71.9043C358.862 72.9215 360.85 73.4301 363.115 73.4301Z" fill="currentColor"/><path d="M458.546 84.2713C453.629 84.2713 449.341 83.147 445.68 80.8985C442.075 78.5964 439.616 75.518 438.305 71.6633L447.319 67.4875C448.467 69.8431 450.024 71.6901 451.99 73.0285C453.957 74.367 456.142 75.0362 458.546 75.0362C460.295 75.0362 461.633 74.6882 462.562 73.9922C463.491 73.2962 463.955 72.3326 463.955 71.1012C463.955 70.4588 463.791 69.9234 463.463 69.4951C463.135 69.0133 462.644 68.585 461.988 68.2102C461.333 67.8355 460.513 67.5142 459.53 67.2466L451.909 65.1586C448.248 64.1414 445.435 62.5086 443.468 60.26C441.501 57.9579 440.518 55.2543 440.518 52.1492C440.518 49.4188 441.228 47.0364 442.648 45.002C444.069 42.9676 446.063 41.3883 448.631 40.264C451.198 39.0862 454.148 38.4973 457.481 38.4973C461.852 38.4973 465.676 39.5145 468.954 41.5489C472.286 43.5298 474.635 46.3405 476.001 49.981L466.905 54.1568C466.249 52.3366 465.048 50.8911 463.299 49.8203C461.606 48.6961 459.666 48.1339 457.481 48.1339C455.897 48.1339 454.64 48.4552 453.711 49.0976C452.837 49.74 452.4 50.6234 452.4 51.7477C452.4 52.3366 452.564 52.8719 452.892 53.3538C453.22 53.8356 453.739 54.2639 454.449 54.6386C455.214 55.0134 456.142 55.3614 457.235 55.6826L464.365 57.7706C468.08 58.8413 470.921 60.4742 472.887 62.6692C474.854 64.8106 475.837 67.4607 475.837 70.6194C475.837 73.3498 475.1 75.7321 473.625 77.7665C472.204 79.8009 470.21 81.4071 467.643 82.5849C465.075 83.7091 462.043 84.2713 458.546 84.2713Z" fill="currentColor"/><path d="M186.489 41.8441C179.936 37.9294 171.199 37.4253 162.63 43.1715V22.2366H150.785V62.0566C150.785 70.8102 154.599 78.539 163.151 82.3194C167.419 84.2012 172.627 84.9573 177.634 84.3356C182.641 83.7139 187.48 81.6809 190.924 77.951C195.091 73.4481 197.158 67.9371 197.158 61.4685C197.595 53.4373 193.193 45.8597 186.489 41.8441ZM182.053 69.9366C179.936 72.0872 177.231 73.1625 173.938 73.1625C170.645 73.1625 167.956 72.0872 165.823 69.9366C163.706 67.7355 162.63 64.9128 162.63 61.4517C162.63 57.9906 163.706 55.2015 165.823 53.0509C167.94 50.8498 170.645 49.7409 173.938 49.7409C177.231 49.7409 179.919 50.8498 182.053 53.0509C184.221 55.2015 185.329 57.9906 185.329 61.4517C185.329 64.9128 184.237 67.7355 182.053 69.9366Z" fill="currentColor"/><path d="M204.047 83.4452H215.892V19.6492H204.047V83.4452Z" fill="currentColor"/><path d="M225.87 33.0584C227.315 34.4697 229.012 35.1754 230.944 35.1754C232.927 35.1754 234.624 34.4697 236.018 33.0584C237.463 31.5966 238.186 29.8828 238.186 27.9338C238.186 25.9681 237.463 24.2543 236.018 22.8093C234.641 21.3308 232.944 20.5915 230.944 20.5915C229.012 20.5915 227.315 21.3308 225.87 22.7925C224.492 24.2543 223.787 25.9681 223.787 27.917C223.787 29.8828 224.492 31.5966 225.87 33.0584Z" fill="currentColor"/><path d="M225.065 83.4458H236.91V39.4758H225.065V83.4458Z" fill="currentColor"/><path d="M286.693 83.4445V56.545C286.693 50.8828 285.13 46.3968 281.971 43.1372C278.88 39.8777 274.931 38.2648 270.176 38.2648C264.817 38.2648 260.717 39.9617 257.928 43.4061V39.4745H246.083V83.4445H257.928V59.7373C257.928 56.2426 258.768 53.6887 260.364 52.0253C261.977 50.3452 264.111 49.4883 266.85 49.4883C269.303 49.4883 271.235 50.2276 272.663 51.6893C274.091 53.0838 274.831 55.1336 274.831 57.9227V83.4445H286.693Z" fill="currentColor"/><path d="M335.755 83.444L335.183 82.7215L317.794 61.1985L334.679 40.1796L335.251 39.474H321.02L320.885 39.642L307.041 57.5862V22.2354H295.195V83.444H307.041V64.6933L321.742 83.2759L321.876 83.444H335.755Z" fill="currentColor"/></svg></a><p style="opacity:.7;margin-top:16px;max-width:30ch">Agentic Security Operations.</p></div>
+      <div><h4>Platform</h4><a href="https://www.blinkops.com/" target="_blank" rel="noopener">BlinkOS</a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Integrations</a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Security</a></div><div><h4>Solutions</h4><a href="https://www.blinkops.com/" target="_blank" rel="noopener">SOC</a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Vulnerability Management</a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">IAM</a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">GRC</a></div><div><h4>Company</h4><a href="https://www.blinkops.com/" target="_blank" rel="noopener">About</a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Careers</a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Trust Center</a></div><div><h4>Resources</h4><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Blog</a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Webinars</a><a href="https://www.blinkops.com/" target="_blank" rel="noopener">Docs</a></div>
+    </div>
+    <div class="legal"><span>© 2026 BlinkOps. All rights reserved.</span><span>Privacy · Terms · Cookie Preferences</span></div>
+  </div>
+</footer>
+
+<script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+<script>document.addEventListener("DOMContentLoaded",(e)=>{Sequel.renderEvent({eventId:"a49d8688-11b4-4e4f-af4a-7be67c8dce7a"})});</script>
+<script>
+(function stripBorder(){const r=document.getElementById("sequel_root");const c=r&&r.firstElementChild;if(c&&c.shadowRoot){const st=document.createElement("style");st.textContent="iframe.sequel-iframe{border:none !important}";c.shadowRoot.appendChild(st);}else{setTimeout(stripBorder,200);}})();
+const EVENT={title:"Security work keeps growing. Security teams don't.",start:"2027-01-21T11:00:00-08:00",minutes:45,tzLabel:"PT",details:"Meet Agentic Superintelligent Operators: your digital teammates that extend your workforce, execute security operations, and run with trust and control on BlinkOS.",url:"https://sequel-demo.github.io/webinar-on/blinkops/"};
+(function(){
+  const s=new Date(EVENT.start),e=new Date(s.getTime()+EVENT.minutes*60000);
+  const fmtD=new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:EVENT.tz||undefined});
+  const tzName="America/Los_Angeles";
+  document.getElementById('chipDate').textContent=new Intl.DateTimeFormat('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric',timeZone:tzName}).format(s);
+  document.getElementById('chipTime').textContent=new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit',timeZone:tzName}).format(s)+' '+EVENT.tzLabel;
+  try{const vt=Intl.DateTimeFormat().resolvedOptions().timeZone;if(vt&&vt!==tzName){document.getElementById('localTz').textContent=' · '+new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(s)+' your time';}}catch(x){}
+  const z=d=>d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+  document.getElementById('gcal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(EVENT.title)+'&dates='+z(s)+'/'+z(e)+'&details='+encodeURIComponent(EVENT.details+'\n\n'+EVENT.url)+'&location='+encodeURIComponent(EVENT.url);
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//webinar//EN','BEGIN:VEVENT','UID:'+z(s)+'-blinkops@webinar','DTSTAMP:'+z(new Date()),'DTSTART:'+z(s),'DTEND:'+z(e),'SUMMARY:'+EVENT.title,'DESCRIPTION:'+EVENT.details.replace(/\n/g,'\\n')+'\\n'+EVENT.url,'URL:'+EVENT.url,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  document.getElementById('ics').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(ics);
+  const pad=n=>String(n).padStart(2,'0');
+  function tick(){
+    const now=Date.now(),d=s-now;
+    if(now>=e.getTime()){
+      document.getElementById('badgeTxt').textContent='On Demand';
+      document.querySelector('.badge .dot').style.animation='none';
+      document.getElementById('cd').hidden=true;document.getElementById('cal').hidden=true;
+      const ln=document.getElementById('liveNow');ln.hidden=false;ln.textContent='Watch the recording below.';
+      document.getElementById('mainCta').firstChild.textContent='Watch on demand ';
+      document.querySelectorAll('.band .btn').forEach(b=>b.firstChild.textContent='Watch on demand ');
+      return;
+    }
+    if(d<=0){document.getElementById('cd').hidden=true;const ln=document.getElementById('liveNow');ln.hidden=false;ln.textContent="We're live now. Join below.";document.getElementById('mainCta').firstChild.textContent='Join now ';setTimeout(tick,30000);return;}
+    document.getElementById('cdD').textContent=pad(Math.floor(d/864e5));
+    document.getElementById('cdH').textContent=pad(Math.floor(d%864e5/36e5));
+    document.getElementById('cdM').textContent=pad(Math.floor(d%36e5/6e4));
+    document.getElementById('cdS').textContent=pad(Math.floor(d%6e4/1e3));
+    setTimeout(tick,1000);
+  }
+  tick();
+  const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>8),{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal,.stagger').forEach(el=>io.observe(el));
+  requestAnimationFrame(()=>document.querySelectorAll('.hero .reveal').forEach(el=>el.classList.add('in')));
+})();
+</script>
+</body>
+</html>
