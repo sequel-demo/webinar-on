@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Secure the Work: a first look at Citrix Platform Flex | Citrix</title>
+<meta name="description" content="Discover Citrix Platform Flex. Built for modern work. A live session from Citrix.">
+<meta property="og:title" content="Secure the Work: a first look at Citrix Platform Flex">
+<meta property="og:description" content="Discover Citrix Platform Flex. Built for modern work. A live session from Citrix.">
+<meta property="og:image" content="https://www.citrix.com/media_17decc35bcf5dde769cf78baed2ceada1fc8bef7e.svg?width=1200&format=pjpg&optimize=medium">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/citrix/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://www.citrix.com/icons/fav/favicon-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#172B29;--paper:#F8F7F6;--paper2:#F3EEE8;--line:rgba(23,43,41,.14);
+  --wrap:#0045DB;--wrap-ink:#fff;--glow1:rgba(120,190,255,.40);--glow2:rgba(194,255,208,.18);
+  --accent:#ffffff;--accent-ink:#172B29;--deep:#0d1a3a;--deep-ink:#fff;
+  --band:#C2FFD0;--band-ink:#172B29;--foot:#000;--foot-ink:#fff;
+  --hdr:#fff;--hdr-ink:#111;--bar:#C2FFD0;--bar-ink:#172B29;
+  --display:'Funnel Display',sans-serif;--body:'Public Sans',sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+  --dw:500;--r:40px;--hs:clamp(44px,6vw,76px);--ls:-0.02em;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --sh-sm:0 1px 2px rgba(10,14,30,.06),0 2px 6px rgba(10,14,30,.05);
+  --sh-md:0 6px 18px rgba(10,14,30,.10),0 2px 6px rgba(10,14,30,.06);
+  --sh-lg:0 24px 60px rgba(10,14,30,.22),0 8px 20px rgba(10,14,30,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+/* announce */
+.bar{background:var(--bar);color:var(--bar-ink);font-size:14px;text-align:center;padding:10px 20px;position:relative;z-index:60}
+.bar a{font-weight:600;text-decoration:underline;text-underline-offset:3px;margin-left:8px;white-space:nowrap}
+/* utility */
+.util{background:var(--util,transparent);color:var(--util-ink,var(--hdr-ink));font-size:12.5px}
+.util .wrap{display:flex;justify-content:flex-end;gap:22px;height:34px;align-items:center}
+.util a{opacity:.85}.util a:hover{opacity:1}
+/* header */
+header.nav{position:sticky;top:0;z-index:50;background:var(--hdr);color:var(--hdr-ink);transition:box-shadow .35s var(--ease),height .35s var(--ease);border-bottom:1px solid var(--hdr-line,transparent)}
+header.nav.scrolled{box-shadow:0 8px 30px rgba(0,0,0,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header.nav .wrap{display:flex;align-items:center;gap:30px;height:72px;transition:height .35s var(--ease)}
+header.nav.scrolled .wrap{height:62px}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:1;min-width:0}
+.logo img{max-width:44vw;object-fit:contain;object-position:left}
+.nav-links{display:flex;gap:24px;font-size:14.5px;font-weight:500;align-items:center}
+.nav-links a{display:flex;align-items:center;gap:5px;opacity:.92}
+.nav-links a:hover{opacity:1}
+.caret{width:9px;height:9px;opacity:.7}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:18px;font-size:14px}
+.nav-right a.pill{font-weight:600;padding:10px 18px;border-radius:var(--hcta-r,var(--r));background:var(--hcta-bg,var(--accent));color:var(--hcta-ink,var(--accent-ink));border:var(--hcta-border,0);transition:transform .3s var(--ease),box-shadow .3s var(--ease);white-space:nowrap}
+.nav-right a.pill:hover{transform:translateY(-2px);box-shadow:var(--sh-md)}
+.burger{display:none;width:22px;height:16px;flex-direction:column;justify-content:space-between}
+.burger i{height:2px;background:currentColor;border-radius:2px}
+/* dark-wrap */
+.dark-wrap{position:relative;overflow:hidden;background:var(--wrap);color:var(--wrap-ink)}
+.dark-wrap::before{content:"";position:absolute;inset:-20% -10% auto -10%;height:80%;background:radial-gradient(ellipse closest-side at 70% 50%,var(--glow1),transparent);pointer-events:none;z-index:0}
+.dark-wrap::after{content:"";position:absolute;inset:auto -10% -20% -10%;height:70%;background:radial-gradient(ellipse closest-side at 30% 50%,var(--glow2),transparent);pointer-events:none;z-index:0}
+.hero{padding:72px 0 44px;position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.06)}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--live,#ff4d4d);box-shadow:0 0 0 0 var(--live,#ff4d4d);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,77,77,.6)}70%{box-shadow:0 0 0 10px rgba(255,77,77,0)}100%{box-shadow:0 0 0 0 rgba(255,77,77,0)}}
+.eyebrow{margin:22px 0 14px;opacity:.8}
+h1.ht{font-family:var(--display);font-weight:var(--dw);font-size:var(--hs);line-height:1.04;letter-spacing:var(--ls);max-width:14ch}
+h1.ht em{font-style:normal;color:var(--hl,var(--accent))}
+.sub{font-size:18px;opacity:.86;max-width:56ch;margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{font-size:13.5px;padding:7px 12px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.streams{font-size:13.5px;opacity:.7;margin-top:12px}
+.cd{display:flex;gap:10px;margin-top:28px;align-items:flex-end}
+.cd div{min-width:62px;text-align:center;padding:10px 6px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.cd b{display:block;font-family:var(--display);font-size:28px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.cd span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;opacity:.65}
+.live-now{margin-top:28px;font-weight:600;font-size:18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:13px 22px;border-radius:var(--r);transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh-lg)}
+.btn.primary{background:var(--btn-bg,var(--accent));color:var(--btn-ink,var(--accent-ink));background-image:var(--btn-img,none)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid rgba(255,255,255,.4)}
+.cal{display:flex;gap:14px;font-size:13.5px;opacity:.8;margin-top:14px}
+.cal a{text-decoration:underline;text-underline-offset:3px}
+.art{position:relative;min-height:360px}
+.embed-sec{padding:8px 0 80px;position:relative;z-index:2}
+#sequel_root{min-height:520px;border-radius:14px;overflow:hidden}
+/* stat */
+.stat{padding:110px 0 70px;background:var(--paper)}
+.stat .big{font-family:var(--display);font-weight:var(--dw);font-size:clamp(72px,12vw,160px);line-height:.95;letter-spacing:-.035em;color:var(--stat,var(--ink))}
+.stat .quote{font-family:var(--display);font-weight:var(--dw);font-size:clamp(40px,6.2vw,84px);line-height:1.02;letter-spacing:-.03em;max-width:18ch}
+.stat .turn{font-size:21px;max-width:52ch;margin-top:26px;opacity:.82}
+.stat .src{margin-top:16px;opacity:.55}
+/* lede */
+.lede{padding:30px 0 110px;background:var(--paper)}
+.lede-grid{display:grid;grid-template-columns:220px 1fr;gap:56px}
+.side{position:sticky;top:110px;align-self:start;opacity:.6;border-top:1px solid var(--line);padding-top:14px}
+.lede p{font-size:19px;max-width:65ch;margin-bottom:22px}
+.lede p:first-child{font-size:23px;line-height:1.5;font-weight:500}
+/* mechanism */
+.mech{background:var(--deep);color:var(--deep-ink);padding:100px 0;position:relative;overflow:hidden}
+.mech h2{font-family:var(--display);font-weight:var(--dw);font-size:clamp(30px,4vw,48px);letter-spacing:-.02em;line-height:1.1;max-width:22ch;margin:14px 0 54px}
+.flow{display:flex;align-items:center;gap:0;flex-wrap:nowrap}
+.node{flex:0 0 auto;padding:16px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);min-width:150px}
+.node .mono{opacity:.6;font-size:10.5px}
+.node b{display:block;font-size:16px;margin-top:6px;font-weight:600}
+.node.hot{border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent)}
+.dashes{flex:1 1 30px;min-width:24px;height:2px;background-image:linear-gradient(90deg,var(--accent) 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march 900ms linear infinite}
+@keyframes march{to{background-position:12px 0}}
+/* learn */
+.learn{padding:110px 0;background:var(--paper2)}
+.learn h2,.spk h2{font-family:var(--display);font-weight:var(--dw);font-size:clamp(30px,4vw,46px);letter-spacing:-.02em;line-height:1.1;margin:12px 0 44px;max-width:20ch}
+.row{display:grid;grid-template-columns:64px 1fr 1.15fr;gap:28px;padding:34px 18px 34px 10px;border-top:1px solid var(--line);position:relative;transition:background .35s var(--ease)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--rowline,var(--ink));transition:width .5s var(--ease)}
+.row:hover::before{width:100%}
+.row:hover{background:rgba(127,127,127,.04)}
+.row .n{font-family:var(--mono);font-size:13px;opacity:.55;padding-top:6px}
+.row h3{font-family:var(--display);font-weight:var(--dw);font-size:23px;line-height:1.25;letter-spacing:-.01em}
+.row p{opacity:.78;font-size:16.5px}
+/* speakers */
+.spk{padding:100px 0;background:var(--paper)}
+.spk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.sp{border-top:1px solid var(--line);padding-top:22px}
+.av{width:72px;height:72px;border-radius:50%;background:var(--paper2);border:1px dashed var(--line);display:grid;place-items:center;font-family:var(--mono);font-size:11px;opacity:.8;margin-bottom:16px}
+.sp b{display:block;font-size:18px}
+.sp span{opacity:.65;font-size:15px}
+/* cta band */
+.band{background:var(--band);color:var(--band-ink);padding:96px 0;text-align:left}
+.band h2{font-family:var(--display);font-weight:var(--dw);font-size:clamp(34px,5vw,62px);letter-spacing:-.025em;line-height:1.05;max-width:18ch}
+.band .btn{margin-top:30px;background:var(--band-btn,var(--band-ink));color:var(--band-btn-ink,var(--band))}
+/* footer */
+footer{background:var(--foot);color:var(--foot-ink);padding:72px 0 34px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:32px}
+.fgrid h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-bottom:14px;font-weight:600}
+.fgrid a{display:block;opacity:.85;margin-bottom:9px}
+.fgrid a:hover{opacity:1}
+.legal{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;border-top:1px solid rgba(127,127,127,.25);margin-top:50px;padding-top:22px;opacity:.65;font-size:13px}
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}.stagger.in>*:nth-child(3){transition-delay:.16s}.stagger.in>*:nth-child(4){transition-delay:.24s}.stagger.in>*:nth-child(5){transition-delay:.32s}
+.flexcard{position:absolute;inset:30px 0 30px 20px;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:30px;display:grid;grid-template-columns:auto 1fr;gap:16px 18px;align-content:center;box-shadow:var(--sh-lg)}
+.flexcard .mono{opacity:.6;align-self:center}.flexcard b{font-family:'Funnel Display';font-size:24px;font-weight:500;padding:12px 18px;border-radius:999px;background:#fff;color:#0045DB}
+.hatch{height:64px;background:repeating-linear-gradient(-45deg,#0045DB 0 10px,#fff 10px 20px)}
+.nav-right a.pill{--hcta-bg:#0045DB;--hcta-ink:#fff}
+.bar a{color:#0045DB}
+@media (max-width:960px){
+  .nav-links,.util{display:none}.burger{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .art{min-height:260px}
+  .lede-grid{grid-template-columns:1fr;gap:18px}.side{position:static}
+  .row{grid-template-columns:44px 1fr;gap:12px 18px}.row p{grid-column:2}
+  .spk-grid{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .flow{flex-direction:column;align-items:stretch}
+  .dashes{flex:0 0 26px;width:2px;height:26px;min-width:0;margin-left:30px;background-image:linear-gradient(180deg,var(--accent) 55%,transparent 0);background-size:2px 12px;background-repeat:repeat-y}
+}
+@media (max-width:560px){
+  .wrap{padding:0 20px}
+  .nav-right .hide-sm{display:none}
+  .nav-right a.pill{padding:9px 13px;font-size:13px}
+  .sub{font-size:16.5px}
+  .cd div{min-width:0;flex:1}
+  .cd b{font-size:22px}
+  .stat{padding:80px 0 50px}
+  .lede p{font-size:17px}.lede p:first-child{font-size:19px}
+  .bar{font-size:12.5px}
+  #sequel_root{min-height:480px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal,.stagger>*{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="bar">Discover Citrix Platform Flex, live. Built for modern work.<a href="#sequel_root">Save your seat</a></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="https://www.citrix.com/" target="_blank" rel="noopener" aria-label="Citrix"><img src="https://www.citrix.com/media_12d9d91fc002ebe65e3ab1d2a204574aab507b2ff.svg" alt="Citrix" style="height:30px;width:auto;"></a>
+    <nav class="nav-links"><a href="https://www.citrix.com/" target="_blank" rel="noopener">Products<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Solutions<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Resources<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Partners<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Support<svg class="caret" viewBox="0 0 10 10"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></nav>
+    <div class="nav-right"><a href="https://www.citrix.com/" target="_blank" rel="noopener" class="hide-sm" aria-label="Search"><svg width="17" height="17" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m13 13 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a href="https://www.citrix.com/" target="_blank" rel="noopener" class="hide-sm">Sign in</a><a class="pill" href="https://www.citrix.com/" target="_blank" rel="noopener">Contact sales</a><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span></div>
+  </div>
+</header>
+
+<div class="dark-wrap">
+  
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="badge mono"><span class="dot"></span><span id="badgeTxt">Live Webinar</span></span>
+        <div class="eyebrow mono">Citrix Platform Flex</div>
+        <h1 class="ht">Secure the Work.</h1>
+        <p class="sub">Trust Citrix to deliver improved user experiences, more productivity, and tailored security at an optimized cost. See the persona-based platform for secure application access, managed services, and observability, live.</p>
+        <div class="chips">
+          <span class="chip" id="chipDate"></span>
+          <span class="chip" id="chipTime"></span>
+          <span class="chip">45 min</span>
+        </div>
+        <p class="streams">Streaming live and on-demand on citrix.com<span id="localTz"></span></p>
+        <div class="cd" id="cd">
+          <div><b id="cdD">00</b><span>DAYS</span></div>
+          <div><b id="cdH">00</b><span>HRS</span></div>
+          <div><b id="cdM">00</b><span>MIN</span></div>
+          <div><b id="cdS">00</b><span>SEC</span></div>
+        </div>
+        <div class="live-now" id="liveNow" hidden></div>
+        <div class="actions">
+          <a class="btn primary" href="#sequel_root" id="mainCta">Save your seat <svg width="16" height="16" viewBox="0 0 16 16" style="display:inline"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="cal" id="cal"><a id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a><a id="ics" download="citrix-webinar.ics">Download .ics</a></div>
+      </div>
+      <div class="art reveal" aria-hidden="true"><div class="flexcard"><span class="mono">Persona</span><b>Clinician</b><span class="mono">Persona</span><b>Trader</b><span class="mono">Persona</span><b>Contractor</b></div></div>
+    </div>
+  </section>
+  <section class="embed-sec">
+    <div class="wrap reveal">
+      <div id="sequel_root"></div>
+    </div>
+  </section>
+</div>
+<div class="hatch"></div>
+
+<section class="stat">
+  <div class="wrap reveal">
+    <div class="quote">Secure the Work.</div><p class="turn">Not the device, not the network, not the office. The work itself, wherever the clinician, the trader, or the contractor happens to be doing it.</p>
+  </div>
+</section>
+
+<section class="lede">
+  <div class="wrap lede-grid">
+    <div class="side mono">Built for modern work</div>
+    <div class="reveal"><p>Healthcare, financial services, and government teams all share the same problem: mission-critical applications have to reach people on devices IT does not fully control.</p><p>Citrix Platform Flex brings secure application access, managed services, and observability into one persona-based platform with a flexible license model and predictable cost.</p><p>This session walks through what changes for IT, what changes for end users, and how organizations are moving over without disruption.</p></div>
+  </div>
+</section>
+
+<section class="mech">
+  
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="mono" style="opacity:.6">One platform, many solutions</div>
+    <h2 class="reveal">Every persona gets the right apps, with the right security</h2>
+    <div class="flow stagger"><div class="node"><span class="mono">Persona</span><b>Who is working</b></div><span class="dashes"></span><div class="node"><span class="mono">Access</span><b>Secure app delivery</b></div><span class="dashes"></span><div class="node"><span class="mono">Observe</span><b>Experience + risk</b></div><span class="dashes"></span><div class="node hot"><span class="mono">Flex</span><b>Predictable cost</b></div></div>
+  </div>
+</section>
+
+<section class="learn">
+  <div class="wrap">
+    <div class="mono" style="opacity:.6">What you'll learn</div>
+    <h2 class="reveal">What you will take away</h2>
+    <div class="stagger"><div class="row"><span class="n">01</span><h3>Centralize app and desktop management</h3><p>How teams consolidate delivery for every workforce persona.</p></div><div class="row"><span class="n">02</span><h3>Deliver mission-critical applications</h3><p>Keeping performance high for the apps that cannot go down.</p></div><div class="row"><span class="n">03</span><h3>Zero Trust, applied to real work</h3><p>Tailored security policies by persona instead of one-size-fits-all.</p></div><div class="row"><span class="n">04</span><h3>Understanding the Flex license model</h3><p>What predictable cost looks like and how to plan the move.</p></div></div>
+  </div>
+</section>
+
+<section class="spk">
+  <div class="wrap">
+    <div class="mono" style="opacity:.6">Speakers</div>
+    <h2 class="reveal">Who you'll hear from</h2>
+    <div class="spk-grid stagger"><div class="sp"><div class="av">TBA</div><b>Speaker to be announced</b><span>Executive host, Citrix</span></div><div class="sp"><div class="av">TBA</div><b>Speaker to be announced</b><span>Product leader, Citrix</span></div><div class="sp"><div class="av">TBA</div><b>Speaker to be announced</b><span>Customer guest</span></div></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap reveal">
+    <h2>Discover Citrix Platform Flex.</h2>
+    <a class="btn" href="#sequel_root">Save your seat <svg width="16" height="16" viewBox="0 0 16 16" style="display:inline"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="https://www.citrix.com/" target="_blank" rel="noopener" style="opacity:1"><img src="https://www.citrix.com/media_12d9d91fc002ebe65e3ab1d2a204574aab507b2ff.svg" alt="Citrix" style="height:30px;width:auto;filter:brightness(0) invert(1)"></a><p style="opacity:.7;margin-top:16px;max-width:30ch">Secure the Work.</p></div>
+      <div><h4>Company</h4><a href="https://www.citrix.com/" target="_blank" rel="noopener">About Citrix</a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Careers</a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Newsroom</a></div><div><h4>Solutions</h4><a href="https://www.citrix.com/" target="_blank" rel="noopener">Healthcare</a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Financial services</a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Government</a></div><div><h4>Resources</h4><a href="https://www.citrix.com/" target="_blank" rel="noopener">Events and webinars</a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Blog</a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Customer stories</a></div><div><h4>Legal and policies</h4><a href="https://www.citrix.com/" target="_blank" rel="noopener">Privacy</a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Terms of use</a><a href="https://www.citrix.com/" target="_blank" rel="noopener">Cookie preferences</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Citrix Systems, Inc. All rights reserved.</span><span>Privacy · Terms · Cookie Preferences</span></div>
+  </div>
+</footer>
+
+<script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+<script>document.addEventListener("DOMContentLoaded",(e)=>{Sequel.renderEvent({eventId:"a49d8688-11b4-4e4f-af4a-7be67c8dce7a"})});</script>
+<script>
+(function stripBorder(){const r=document.getElementById("sequel_root");const c=r&&r.firstElementChild;if(c&&c.shadowRoot){const st=document.createElement("style");st.textContent="iframe.sequel-iframe{border:none !important}";c.shadowRoot.appendChild(st);}else{setTimeout(stripBorder,200);}})();
+const EVENT={title:"Secure the Work: a first look at Citrix Platform Flex",start:"2027-01-12T11:00:00-05:00",minutes:45,tzLabel:"ET",details:"Trust Citrix to deliver improved user experiences, more productivity, and tailored security at an optimized cost. See the persona-based platform for secure application access, managed services, and observability, live.",url:"https://sequel-demo.github.io/webinar-on/citrix/"};
+(function(){
+  const s=new Date(EVENT.start),e=new Date(s.getTime()+EVENT.minutes*60000);
+  const fmtD=new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:EVENT.tz||undefined});
+  const tzName="America/New_York";
+  document.getElementById('chipDate').textContent=new Intl.DateTimeFormat('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric',timeZone:tzName}).format(s);
+  document.getElementById('chipTime').textContent=new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit',timeZone:tzName}).format(s)+' '+EVENT.tzLabel;
+  try{const vt=Intl.DateTimeFormat().resolvedOptions().timeZone;if(vt&&vt!==tzName){document.getElementById('localTz').textContent=' · '+new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(s)+' your time';}}catch(x){}
+  const z=d=>d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+  document.getElementById('gcal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(EVENT.title)+'&dates='+z(s)+'/'+z(e)+'&details='+encodeURIComponent(EVENT.details+'\n\n'+EVENT.url)+'&location='+encodeURIComponent(EVENT.url);
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//webinar//EN','BEGIN:VEVENT','UID:'+z(s)+'-citrix@webinar','DTSTAMP:'+z(new Date()),'DTSTART:'+z(s),'DTEND:'+z(e),'SUMMARY:'+EVENT.title,'DESCRIPTION:'+EVENT.details.replace(/\n/g,'\\n')+'\\n'+EVENT.url,'URL:'+EVENT.url,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  document.getElementById('ics').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(ics);
+  const pad=n=>String(n).padStart(2,'0');
+  function tick(){
+    const now=Date.now(),d=s-now;
+    if(now>=e.getTime()){
+      document.getElementById('badgeTxt').textContent='On Demand';
+      document.querySelector('.badge .dot').style.animation='none';
+      document.getElementById('cd').hidden=true;document.getElementById('cal').hidden=true;
+      const ln=document.getElementById('liveNow');ln.hidden=false;ln.textContent='Watch the recording below.';
+      document.getElementById('mainCta').firstChild.textContent='Watch on demand ';
+      document.querySelectorAll('.band .btn').forEach(b=>b.firstChild.textContent='Watch on demand ');
+      return;
+    }
+    if(d<=0){document.getElementById('cd').hidden=true;const ln=document.getElementById('liveNow');ln.hidden=false;ln.textContent="We're live now. Join below.";document.getElementById('mainCta').firstChild.textContent='Join now ';setTimeout(tick,30000);return;}
+    document.getElementById('cdD').textContent=pad(Math.floor(d/864e5));
+    document.getElementById('cdH').textContent=pad(Math.floor(d%864e5/36e5));
+    document.getElementById('cdM').textContent=pad(Math.floor(d%36e5/6e4));
+    document.getElementById('cdS').textContent=pad(Math.floor(d%6e4/1e3));
+    setTimeout(tick,1000);
+  }
+  tick();
+  const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>8),{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal,.stagger').forEach(el=>io.observe(el));
+  requestAnimationFrame(()=>document.querySelectorAll('.hero .reveal').forEach(el=>el.classList.add('in')));
+})();
+</script>
+</body>
+</html>
