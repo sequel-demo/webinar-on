@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>How to Stop Threats When Patching Can't Keep Up | Hacker Valley Media</title>
+<meta name="description" content="Ron Eddings and Garrett Hamilton, CEO of Reach Security, live on hackervalley.com.">
+<meta property="og:title" content="How to Stop Threats When Patching Can't Keep Up">
+<meta property="og:description" content="Your patch backlog is growing. Attackers aren't slowing down. Join Ron Eddings and Garrett Hamilton live.">
+<meta property="og:image" content="https://hackervalley.com/hvm-og.png">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/hackervalley/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://hackervalley.com/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://hackervalley.com/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Raleway:wght@700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#020817;--blue:#0050e8;--blue2:#004ad5;--red:#e30000;--red2:#8e0000;--black:#000;--paper:#f8fafc;--line:#e2e8f0;--mute:#64748b;
+--ease:cubic-bezier(.16,1,.3,1);--sh-sm:0 2px 8px rgba(0,40,120,.08);--sh-md:0 10px 30px rgba(0,40,120,.14);--sh-lg:0 30px 70px rgba(0,20,80,.35);
+--disp:"Oswald","Balboa-ExtraCondensed",Impact,sans-serif;--body:"Montserrat",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+.label{font-family:var(--body);font-weight:600;font-size:12px;letter-spacing:2.4px;text-transform:uppercase;color:var(--blue)}
+.disp{font-family:var(--disp);text-transform:uppercase;letter-spacing:.01em;line-height:.98}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;font-weight:700;font-size:15px;letter-spacing:.8px;text-transform:uppercase;padding:14px 30px;border-radius:0;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh-md);background:#0a5cff}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.45)}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+
+/* announce */
+.announce{background:var(--blue);color:#fff;font-size:13px;font-weight:600;text-align:center;padding:9px 16px;letter-spacing:.3px}
+.announce a{text-decoration:underline;text-underline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:#000;transition:box-shadow .3s var(--ease),padding .3s var(--ease)}
+header.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;padding:0 30px;transition:height .3s var(--ease)}
+header.scrolled .nav{height:56px}
+.nav-l{display:flex;align-items:center}
+.nav-l a{font-family:"Raleway",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#fff;padding:6px 11px}
+.nav-l a:hover{color:#d1d5db}
+.nav-l .sep{width:1px;height:16px;background:rgba(255,255,255,.4)}
+.logo svg{width:72px;height:38px;display:block}
+.nav-r{display:flex;justify-content:flex-end;align-items:center;gap:22px}
+.nav-r .swag{font-family:"Raleway",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.nav-r a.pill{background:var(--blue);color:#fff;font-weight:600;font-size:13.5px;letter-spacing:.6px;text-transform:uppercase;padding:10px 20px}
+.burger{display:none;color:#fff;background:none;border:0}
+
+/* dark wrap: hero + embed one surface */
+.dark-wrap{position:relative;overflow:hidden;background:#000;color:#fff}
+.dark-wrap video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32;z-index:0}
+.dark-wrap .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.72) 45%,#000 78%);z-index:1}
+.dark-wrap::before{content:"";position:absolute;inset:-20% -10% auto 30%;height:70%;background:radial-gradient(circle,rgba(0,80,232,.38),transparent 62%);pointer-events:none;z-index:1}
+.dark-wrap::after{content:"";position:absolute;inset:auto 40% -15% -15%;height:60%;background:radial-gradient(circle,rgba(227,0,0,.22),transparent 62%);pointer-events:none;z-index:1}
+.watermark{position:absolute;right:-2%;top:40px;z-index:1;opacity:.09;pointer-events:none;text-align:right}
+.watermark svg{width:300px;height:auto;display:block;margin-left:auto;color:#fff}
+.watermark .wm{font-family:var(--disp);font-weight:700;font-size:170px;line-height:.86;text-transform:uppercase;color:#fff}
+.hero{position:relative;z-index:2;padding:76px 0 42px}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.28);padding:7px 14px;font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(227,0,0,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(227,0,0,.7)}70%{box-shadow:0 0 0 12px rgba(227,0,0,0)}100%{box-shadow:0 0 0 0 rgba(227,0,0,0)}}
+.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:56px;align-items:end;margin-top:26px}
+.hero h1{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(44px,6.6vw,92px);line-height:.95;letter-spacing:.005em}
+.hero h1 em{font-style:normal;color:#6f9bff}
+.hero .sub{font-size:19px;font-weight:500;max-width:58ch;margin-top:20px;color:#e5e7eb}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{border:1px solid rgba(255,255,255,.22);padding:7px 13px;font-size:13px;font-weight:600;background:rgba(255,255,255,.04)}
+.streaming{margin-top:16px;font-size:14px;color:#cbd5e1}
+.streaming b{color:#fff}
+.local{font-size:12.5px;color:#94a3b8;margin-top:6px}
+.side{border-left:3px solid var(--blue);padding-left:26px}
+.cd{display:flex;gap:10px}
+.cd div{min-width:68px;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);padding:12px 6px}
+.cd b{display:block;font-family:var(--disp);font-size:38px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+.cd span{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#94a3b8}
+.live-now{font-family:var(--disp);font-size:30px;text-transform:uppercase;display:none}
+.cal{display:flex;gap:16px;margin-top:16px;font-size:13px;font-weight:600}
+.cal a{border-bottom:1px solid rgba(255,255,255,.4);padding-bottom:2px}
+.cal a:hover{border-color:#fff}
+.side .btn{margin-top:22px}
+.embed-sec{position:relative;z-index:2;padding:6px 0 84px}
+#sequel_root{min-height:520px;box-shadow:var(--sh-lg)}
+
+/* stat band */
+.stat{background:var(--paper);padding:110px 0 100px}
+.stat .big{font-family:var(--disp);font-weight:700;font-size:clamp(96px,15vw,190px);line-height:.85;color:var(--ink);letter-spacing:-.01em}
+.stat .big span{color:var(--blue)}
+.stat .turn{font-size:clamp(20px,2.3vw,28px);font-weight:600;max-width:30ch;margin-top:26px;line-height:1.3}
+.stat .src{margin-top:18px;color:var(--mute)}
+.stat-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:end}
+
+/* lede */
+.lede{padding:110px 0;background:#fff}
+.lede-grid{display:grid;grid-template-columns:220px 1fr;gap:56px}
+.sticky{position:sticky;top:100px;align-self:start}
+.lede h2{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(34px,4vw,52px);line-height:1;max-width:20ch}
+.lede p{max-width:64ch;font-size:17.5px;margin-top:22px;color:#1e293b}
+.lede p.q{font-weight:700;color:var(--ink)}
+
+/* mechanism */
+.mech{background:#000;color:#fff;padding:110px 0;position:relative;overflow:hidden}
+.mech::before{content:"";position:absolute;right:-10%;top:-30%;width:60%;height:120%;background:radial-gradient(circle,rgba(0,80,232,.25),transparent 60%)}
+.mech h2{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(34px,4.2vw,56px);line-height:1;max-width:22ch;position:relative}
+.flow{display:grid;grid-template-columns:1fr 60px 1fr 60px 1fr 60px 1fr;align-items:center;margin-top:60px;position:relative}
+.node{border:1px solid rgba(255,255,255,.2);padding:22px 20px;background:rgba(255,255,255,.03);min-height:150px}
+.node .mono{color:#7aa2ff}
+.node h3{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:24px;margin-top:10px;line-height:1.05}
+.node p{font-size:13.5px;color:#cbd5e1;margin-top:8px}
+.node.hot{border-color:var(--blue);background:rgba(0,80,232,.14)}
+.dashes{height:2px;background-image:linear-gradient(90deg,var(--red) 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march .9s linear infinite}
+@keyframes march{to{background-position:12px 0}}
+
+/* learn rows */
+.learn{padding:110px 0;background:var(--paper)}
+.learn h2{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(34px,4vw,52px);line-height:1;margin:12px 0 44px}
+.row{display:grid;grid-template-columns:70px 1fr 1.15fr;gap:28px;padding:34px 18px 34px 10px;border-top:1px solid var(--line);position:relative;transition:background .35s var(--ease)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--blue);transition:width .5s var(--ease)}
+.row:hover::before{width:100%}
+.row:hover{background:#fff}
+.row .n{font-family:var(--mono);color:var(--blue);font-size:14px;padding-top:6px}
+.row h3{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:28px;line-height:1.05}
+.row p{color:#334155;font-size:16px;max-width:52ch}
+
+/* speakers */
+.speakers{padding:110px 0;background:#fff}
+.speakers h2{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(34px,4vw,52px);margin:12px 0 40px}
+.sp-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+.sp{display:flex;gap:24px;align-items:center;padding:34px 24px 34px 0;border-bottom:1px solid var(--line)}
+.sp+.sp{padding-left:24px;border-left:1px solid var(--line)}
+.av{width:96px;height:96px;flex:none;display:grid;place-items:center;font-family:var(--disp);font-size:38px;font-weight:600;color:#fff}
+.av.b{background:var(--blue)}.av.r{background:var(--red)}
+.sp h3{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:28px;line-height:1}
+.sp .t{color:var(--mute);font-size:14.5px;margin-top:6px}
+
+/* cta */
+.cta{background:var(--blue);color:#fff;padding:96px 0}
+.cta-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:center}
+.cta h2{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(40px,5.4vw,76px);line-height:.95}
+.cta p{font-size:18px;margin-top:16px;color:#e0e9ff;max-width:52ch}
+.cta .btn{background:#000;justify-self:end}
+.cta .btn:hover{background:#111}
+
+/* footer */
+footer{background:var(--blue);color:#fff;border-top:1px solid rgba(255,255,255,.18);padding:64px 0 34px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+.f-grid h4{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.f-grid a{display:block;font-size:14.5px;margin-bottom:8px;color:#e0e9ff}
+.f-grid a:hover{color:#fff}
+.f-tag{font-family:var(--disp);font-size:34px;text-transform:uppercase;line-height:1;font-weight:600}
+.soc{display:flex;gap:12px;margin-top:14px}
+.soc a{width:36px;height:36px;border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;margin:0}
+.soc svg{width:16px;height:16px;fill:#fff}
+.legal{margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.2);font-size:13px;color:#c7d6ff;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}.stagger.in>*:nth-child(3){transition-delay:.16s}.stagger.in>*:nth-child(4){transition-delay:.24s}.stagger.in>*:nth-child(5){transition-delay:.32s}.stagger.in>*:nth-child(6){transition-delay:.40s}.stagger.in>*:nth-child(7){transition-delay:.48s}
+
+@media (max-width:980px){
+ .nav{grid-template-columns:auto 1fr auto;padding:0 16px}
+ .nav-l{display:none}.burger{display:block;order:-1}
+ .logo{justify-self:center}
+ .nav-r .swag{display:none}
+ .nav-r a.pill{padding:8px 12px;font-size:12px}
+ .hero-grid,.stat-grid,.lede-grid,.cta-grid{grid-template-columns:1fr;gap:34px}
+ .side{border-left:0;padding-left:0;border-top:3px solid var(--blue);padding-top:24px}
+ .sticky{position:static}
+ .flow{grid-template-columns:1fr;gap:0}
+ .flow .dashes{width:2px;height:34px;margin-left:24px;background-image:linear-gradient(180deg,var(--red) 55%,transparent 0);background-size:2px 12px;background-repeat:repeat-y;animation:none}
+ .row{grid-template-columns:44px 1fr;gap:14px}.row p{grid-column:2}
+ .sp-grid{grid-template-columns:1fr}.sp+.sp{padding-left:0;border-left:0}
+ .f-grid{grid-template-columns:1fr 1fr}
+ .watermark{display:none}
+ .cta .btn{justify-self:start}
+}
+@media (max-width:520px){
+ .wrap{padding:0 18px}
+ .cd div{min-width:0;flex:1}.cd b{font-size:30px}
+ .f-grid{grid-template-columns:1fr}
+ .hero{padding-top:52px}
+ #sequel_root{min-height:300px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.stagger>*{opacity:1;transform:none}.dark-wrap video{display:none}}
+</style>
+</head>
+<body>
+
+<div class="announce">LIVE Dec 10: Ron Eddings x Reach Security on patching, defenses and drift. <a href="#watch">Save your seat</a></div>
+
+<header id="hdr">
+ <div class="nav">
+  <button class="burger" aria-label="Menu"><svg width="28" height="28" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"/></svg></button>
+  <nav class="nav-l">
+   <a href="https://hackervalley.com/" target="_blank">Home</a><span class="sep"></span>
+   <a href="https://hackervalley.com/podcast" target="_blank">Podcast</a><span class="sep"></span>
+   <a href="https://hackervalley.com/about" target="_blank">About</a><span class="sep"></span>
+   <a href="https://hackervalley.com/work-with-us" target="_blank">Work With Us</a>
+  </nav>
+  <a class="logo" href="https://hackervalley.com/" target="_blank" aria-label="Hacker Valley Media">
+   <svg viewBox="0 0 98.4 51.89" xmlns="http://www.w3.org/2000/svg"><path fill="#e30000" d="M52.39 11.62 61.92 0H41.89L0 51.89h20.03l22.31-27.75-9.84-12.52h19.89zM37.56 51.89h19.22l3.81-4.77-9.58-12.06-13.45 16.83z"/><path fill="#004ad5" d="M79.18 0 61.19 22.31 52.7 11.62H32.5l9.84 12.52 8.67 10.92 9.58 12.06 10.18-12.74L98.4 0H79.18z"/><path fill="#8e0000" d="m60.59 47.12-3.81 4.77-9.62-12.02 3.85-4.81 9.58 12.06zM42.33 24.12l-3.82 4.77-9.87-12.48 3.86-4.79 9.83 12.5z"/></svg>
+  </a>
+  <div class="nav-r">
+   <a class="swag" href="https://store.hackervalley.com/" target="_blank">Swag</a>
+   <a class="pill" href="https://hackervalley.com/work-with-us" target="_blank">Partner With Us</a>
+  </div>
+ </div>
+</header>
+
+<div class="dark-wrap" id="watch">
+ <video autoplay muted loop playsinline preload="metadata" src="https://hackervalley.com/api/media/file/HVM1.mp4"></video>
+ <div class="shade"></div>
+ <div class="watermark" aria-hidden="true">
+  <svg viewBox="0 0 98.4 51.89"><path fill="currentColor" d="M52.39 11.62 61.92 0H41.89L0 51.89h20.03l22.31-27.75-9.84-12.52h19.89zM37.56 51.89h19.22l3.81-4.77-9.58-12.06-13.45 16.83zM79.18 0 61.19 22.31 52.7 11.62H32.5l9.84 12.52 8.67 10.92 9.58 12.06 10.18-12.74L98.4 0H79.18z"/></svg>
+  <div class="wm">Hacker<br>Valley</div>
+ </div>
+ <section class="hero wrap">
+  <span class="badge reveal" id="badge"><span class="dot"></span><span id="badgeTxt">Live Webinar</span></span>
+  <div class="hero-grid">
+   <div class="reveal">
+    <h1>How to Stop Threats When <em>Patching</em> Can't Keep Up</h1>
+    <p class="sub">Your patch backlog is growing. Attackers aren't slowing down. Ron Eddings and Garrett Hamilton break down how to stay ahead when the defenses you rely on quietly stop working.</p>
+    <div class="chips"><span class="chip">Thu, Dec 10, 2026</span><span class="chip">1 PM ET / 10 AM PT</span><span class="chip">60 min</span><span class="chip">Live Q&amp;A</span></div>
+    <p class="streaming">Streaming live and on-demand on <b>hackervalley.com</b></p>
+    <p class="local" id="localTime"></p>
+   </div>
+   <div class="side reveal">
+    <div class="mono" style="color:#94a3b8;margin-bottom:12px" id="cdLabel">Starts in</div>
+    <div class="cd" id="cd"><div><b id="d">00</b><span>Days</span></div><div><b id="h">00</b><span>Hrs</span></div><div><b id="m">00</b><span>Min</span></div><div><b id="s">00</b><span>Sec</span></div></div>
+    <div class="live-now" id="liveNow">We're live now. Join below</div>
+    <div class="cal" id="cal"><a id="gcal" target="_blank" rel="noopener">+ Google Calendar</a><a id="ics" download="hacker-valley-live.ics">+ iCal / Outlook</a></div>
+    <a class="btn" href="#sequel_root">Save my seat <span aria-hidden="true">&rarr;</span></a>
+   </div>
+  </div>
+ </section>
+ <section class="embed-sec wrap">
+  <div id="sequel_root"></div>
+ </section>
+</div>
+
+<section class="stat">
+ <div class="wrap stat-grid reveal">
+  <div>
+   <div class="label">Hacker Valley Media · By the numbers</div>
+   <div class="big" style="margin-top:18px">50K<span>+</span></div>
+   <p class="turn">monthly listeners across 150 countries. The audience already trusts the show. Now the live session lives where the show lives.</p>
+  </div>
+  <div>
+   <div class="big" style="font-size:clamp(70px,9vw,120px)">450</div>
+   <p class="src mono">Hacker Valley Studio episodes since June 2019</p>
+  </div>
+ </div>
+</section>
+
+<section class="lede">
+ <div class="wrap lede-grid">
+  <div class="sticky mono" style="color:var(--blue)">About this session</div>
+  <div class="reveal">
+   <h2>Patch now, or rely on the defenses you already have?</h2>
+   <p>Your patch backlog is growing. Attackers aren't slowing down. Every new vulnerability raises the same question: patch now, or rely on the defenses you already have?</p>
+   <p class="q">But here's the catch: what happens when those defenses quietly stop working?</p>
+   <p>Join Ron Eddings, Founder &amp; Executive Producer of Hacker Valley Media, and Garrett Hamilton, CEO &amp; Co-Founder of Reach Security, live as they break down how to stay ahead of threats when patching can't keep up. Bring your questions. Ron's in the chat the whole hour.</p>
+  </div>
+ </div>
+</section>
+
+<section class="mech">
+ <div class="wrap">
+  <div class="mono" style="color:#7aa2ff">From the show to the sponsor</div>
+  <h2 class="reveal" style="margin-top:14px">One session. Every signal stays on hackervalley.com.</h2>
+  <div class="flow stagger">
+   <div class="node"><div class="mono">01 · Promote</div><h3>The Hacker Valley audience</h3><p>Podcast, socials and the community register on one page of hackervalley.com.</p></div>
+   <div class="dashes"></div>
+   <div class="node hot"><div class="mono">02 · Go live</div><h3>Live on hackervalley.com</h3><p>Chat, polls and Q&amp;A with Ron, right inside the brand.</p></div>
+   <div class="dashes"></div>
+   <div class="node"><div class="mono">03 · Replay</div><h3>On-demand, same URL</h3><p>The recording is ready the moment it ends. Clips and recap follow.</p></div>
+   <div class="dashes"></div>
+   <div class="node"><div class="mono">04 · Deliver</div><h3>Engagement for the sponsor</h3><p>Who registered, who showed, how long they watched, what they asked.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="learn">
+ <div class="wrap">
+  <div class="label">What you'll learn</div>
+  <h2>Four things to take back to your team</h2>
+  <div class="stagger">
+   <div class="row"><div class="n">01</div><h3>When to patch now vs. lean on your defenses</h3><p>How to make the call on each new vulnerability when the backlog only grows.</p></div>
+   <div class="row"><div class="n">02</div><h3>How defenses quietly stop working</h3><p>Why controls you already paid for can drift out of protection without anyone noticing.</p></div>
+   <div class="row"><div class="n">03</div><h3>Staying ahead when patching can't keep up</h3><p>Practical ways to close the gap between attacker speed and your patch cycle.</p></div>
+   <div class="row"><div class="n">04</div><h3>Live Q&amp;A with Ron and Garrett</h3><p>Bring the questions from your own environment. Answered live, in the chat.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="speakers">
+ <div class="wrap">
+  <div class="label">Speakers</div>
+  <h2>On the mic</h2>
+  <div class="sp-grid stagger">
+   <div class="sp"><div class="av b">RE</div><div><h3>Ron Eddings</h3><div class="t">Founder &amp; Executive Producer, Hacker Valley Media</div></div></div>
+   <div class="sp"><div class="av r">GH</div><div><h3>Garrett Hamilton</h3><div class="t">CEO &amp; Co-Founder, Reach Security</div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap cta-grid reveal">
+  <div><h2>Influence the future of cybersecurity</h2><p>Join live on Dec 10, or catch the replay here on hackervalley.com the moment it ends.</p></div>
+  <a class="btn" href="#watch">Register now <span aria-hidden="true">&rarr;</span></a>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="f-grid">
+   <div><div class="f-tag">Influence the future of cybersecurity</div></div>
+   <div><h4>Home</h4><a href="https://store.hackervalley.com/" target="_blank">Shop</a><a href="https://hackervalley.com/podcast" target="_blank">Podcast</a><a href="https://hackervalley.com/work-with-us" target="_blank">Work With Us</a><a href="https://hackervalley.com/sponsorship" target="_blank">Sponsorship</a></div>
+   <div><h4>Contact Us</h4><a href="mailto:partnerships@hackervalley.com">Partnerships@hackervalley.com</a><a href="https://hackervalley.com/privacy-policy" target="_blank">Privacy Policy</a></div>
+   <div><h4>Stay Updated</h4><p style="font-size:14px;color:#e0e9ff">Get exclusive content and behind the scenes access to Hacker Valley Media by following our socials</p>
+    <div class="soc">
+     <a href="https://www.youtube.com/channel/UC-JXhtTw4scg74yWwkuX-ow" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+     <a href="https://x.com/TheHackerValley" target="_blank" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 1.2h3.7l-8 9.2 9.4 12.4h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.2H4.3l13.3 17.4z"/></svg></a>
+     <a href="https://www.linkedin.com/company/hackervalleymedia/" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
+     <a href="https://www.instagram.com/hackervalleymedia/" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+    </div>
+   </div>
+  </div>
+  <div class="legal"><span>&copy; 2026 Hacker Valley Media. All rights reserved.</span><span>Austin, Texas</span></div>
+ </div>
+</footer>
+
+<script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{Sequel.renderEvent({eventId:"a49d8688-11b4-4e4f-af4a-7be67c8dce7a"})});
+(function stripBorder(){const r=document.getElementById("sequel_root");const c=r&&r.firstElementChild;if(c&&c.shadowRoot){const st=document.createElement("style");st.textContent="iframe.sequel-iframe{border:none !important}";c.shadowRoot.appendChild(st);}else{setTimeout(stripBorder,200);}})();
+
+const EVENT={title:"How to Stop Threats When Patching Can't Keep Up | Hacker Valley Media",start:new Date("2026-12-10T13:00:00-05:00"),end:new Date("2026-12-10T14:00:00-05:00"),details:"Ron Eddings and Garrett Hamilton (Reach Security), live on hackervalley.com.",url:"https://sequel-demo.github.io/webinar-on/hackervalley/"};
+const z=d=>d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+document.getElementById("gcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(EVENT.title)+"&dates="+z(EVENT.start)+"/"+z(EVENT.end)+"&details="+encodeURIComponent(EVENT.details+" "+EVENT.url)+"&location="+encodeURIComponent(EVENT.url);
+const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Hacker Valley Media//Live//EN","BEGIN:VEVENT","UID:hv-dec10-2026@hackervalley","DTSTAMP:"+z(new Date()),"DTSTART:"+z(EVENT.start),"DTEND:"+z(EVENT.end),"SUMMARY:"+EVENT.title,"DESCRIPTION:"+EVENT.details+" "+EVENT.url,"URL:"+EVENT.url,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+document.getElementById("ics").href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+try{const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;const t=EVENT.start.toLocaleString([], {weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"});document.getElementById("localTime").textContent="Your time: "+t+(tz?" ("+tz.replace(/_/g," ")+")":"");}catch(e){}
+const pad=n=>String(n).padStart(2,"0");
+function tick(){const now=new Date();const diff=EVENT.start-now;
+ if(now>EVENT.end){document.getElementById("badgeTxt").textContent="On Demand";document.getElementById("cd").style.display="none";document.getElementById("cal").style.display="none";document.getElementById("cdLabel").textContent="Missed it live?";const l=document.getElementById("liveNow");l.textContent="Watch the recording below";l.style.display="block";return;}
+ if(diff<=0){document.getElementById("cd").style.display="none";document.getElementById("cdLabel").style.display="none";document.getElementById("liveNow").style.display="block";return;}
+ const s=Math.floor(diff/1000);document.getElementById("d").textContent=pad(Math.floor(s/86400));document.getElementById("h").textContent=pad(Math.floor(s%86400/3600));document.getElementById("m").textContent=pad(Math.floor(s%3600/60));document.getElementById("s").textContent=pad(s%60);}
+tick();setInterval(tick,1000);
+const hdr=document.getElementById("hdr");addEventListener("scroll",()=>hdr.classList.toggle("scrolled",scrollY>8),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".reveal,.stagger").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
