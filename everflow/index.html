@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Missing 30-70%: Measuring the Revenue Your Partners Really Drive | Everflow</title>
+<meta name="description" content="A live Everflow masterclass on attributing the repeat purchases, upsells and subscriptions your partners drive.">
+<meta property="og:title" content="The Missing 30-70%: Measuring the Revenue Your Partners Really Drive">
+<meta property="og:description" content="Affiliates deliver far more value than a single paid action. Start measuring the missing 30-70% of revenue.">
+<meta property="og:image" content="https://cdn.prod.website-files.com/657c8f6f3ca9b1f45c4ccf3e/65f1b1e7d7f0e0e236cf3994_OG_image%20(1).png">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/everflow/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://cdn.prod.website-files.com/657c8f6f3ca9b1f45c4ccf3e/65ef1eba8eabf50855045623_Frame%206.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --violet:#4501B4; --violet-2:#5B16D6; --lilac:#E1D9ED; --ink:#1E3557; --body:#4A5568;
+  --line:#E3E1EA; --off:#F8F8FB; --gray:#F5F5F5; --night:#14063A; --night-2:#1D0A52;
+  --mono:"JetBrains Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --sh-sm:0 1px 2px rgba(30,10,80,.06),0 1px 3px rgba(30,10,80,.08);
+  --sh-md:0 6px 18px rgba(45,10,120,.10),0 2px 6px rgba(45,10,120,.06);
+  --sh-lg:0 24px 60px rgba(30,6,90,.22),0 8px 20px rgba(30,6,90,.12);
+  --bolt:url("https://cdn.prod.website-files.com/657c8f6f3ca9b1f45c4ccf3e/6801508c4e7ce3886ecf857f_background_bolt_3d%20(1).avif");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--body);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+
+/* announce */
+.announce{background:var(--violet);color:#fff;font-size:14px;text-align:center;padding:9px 16px}
+.announce a{font-weight:600;border-bottom:1px solid rgba(255,255,255,.5);margin-left:6px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:all .35s var(--ease)}
+.nav.scrolled{box-shadow:var(--sh-md);border-bottom-color:var(--line)}
+.nav-in{display:flex;align-items:center;height:80px;gap:36px;transition:height .35s var(--ease)}
+.nav.scrolled .nav-in{height:68px}
+.logo img{height:26px;width:auto}
+.nav-links{display:flex;gap:30px;flex:1}
+.nav-links a{font-size:15px;font-weight:500;color:var(--ink);display:flex;align-items:center;gap:6px}
+.nav-links a:hover{color:var(--violet)}
+.caret{width:9px;height:9px;opacity:.7}
+.nav-right{display:flex;align-items:center;gap:14px}
+.search{width:36px;height:36px;display:grid;place-items:center;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:500;font-size:15px;border-radius:8px;padding:10px 18px;transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh-md)}
+.btn-ghost{background:#fff;color:var(--violet);border:1px solid #B1B9C4}
+.btn-violet{background:var(--violet);color:#fff;border:1px solid rgba(69,1,180,.3)}
+.btn-violet:hover{background:var(--violet-2)}
+.btn-white{background:#fff;color:var(--violet);border:1px solid #fff}
+.btn-outline-w{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+
+/* dark wrap: hero + embed as one surface */
+.dark-wrap{position:relative;overflow:hidden;background:var(--night);color:#fff}
+.dark-wrap::before{content:"";position:absolute;inset:-25% -10% auto -10%;height:85%;background:radial-gradient(closest-side,rgba(91,22,214,.55),transparent 70%);pointer-events:none}
+.dark-wrap::after{content:"";position:absolute;inset:auto -15% -15% 30%;height:70%;background:radial-gradient(closest-side,rgba(140,90,255,.22),transparent 70%);pointer-events:none}
+.dark-wrap .bolts{position:absolute;inset:0;background:var(--bolt) center/cover no-repeat;opacity:.18;mix-blend-mode:screen;pointer-events:none}
+.hero{position:relative;z-index:2;padding:72px 0 44px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end}
+.badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:7px 14px 7px 12px;border-radius:999px;font-size:13px;font-weight:500}
+.dot{width:8px;height:8px;border-radius:50%;background:#FF4D6D;box-shadow:0 0 0 0 rgba(255,77,109,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,77,109,0)}100%{box-shadow:0 0 0 0 rgba(255,77,109,0)}}
+.eyebrow{display:flex;align-items:center;gap:10px;margin:26px 0 18px;color:#C9B8F5}
+.eyebrow img{height:14px;width:auto;filter:brightness(0) invert(1);opacity:.9}
+h1{font-size:clamp(40px,5.6vw,76px);line-height:1.02;font-weight:500;letter-spacing:-.04em;color:#fff}
+h1 em{font-style:normal;color:#B597FF}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:14px;padding:8px 14px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.chip svg{width:15px;height:15px;opacity:.8}
+.local{font-size:13px;color:#BFB3E0;margin-top:12px}
+.sub{margin-top:16px;font-size:16px;color:#D9D0F2}
+.sub b{color:#fff;font-weight:600}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.cal{display:flex;gap:16px;margin-top:16px;font-size:13.5px;color:#C9B8F5}
+.cal a{border-bottom:1px solid rgba(201,184,245,.4)}
+.cal a:hover{color:#fff}
+.count-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:26px 26px 22px;backdrop-filter:blur(6px)}
+.count-card .mono{color:#C9B8F5}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.count div{background:rgba(10,2,40,.45);border-radius:10px;padding:14px 6px;text-align:center}
+.count b{display:block;font-size:34px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:#fff}
+.count span{font-size:11px;color:#BFB3E0;letter-spacing:.08em;text-transform:uppercase}
+.live-now{display:none;font-size:22px;font-weight:600;margin-top:14px}
+.stat-mini{display:flex;gap:22px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12)}
+.stat-mini b{display:block;font-size:22px;color:#fff;font-weight:600;letter-spacing:-.02em}
+.stat-mini span{font-size:12px;color:#BFB3E0;line-height:1.35;display:block}
+.embed-sec{position:relative;z-index:2;padding:8px 0 84px}
+#sequel_root{min-height:520px;border-radius:14px;overflow:hidden}
+
+/* stat pull quote */
+.pull{padding:120px 0 110px;background:#fff}
+.pull-grid{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:center}
+.big{font-size:clamp(110px,15vw,210px);line-height:.85;font-weight:600;letter-spacing:-.06em;color:var(--violet)}
+.pull h2{font-size:clamp(26px,2.6vw,36px);line-height:1.2;color:var(--ink);font-weight:500;letter-spacing:-.025em;max-width:22ch}
+.pull p{margin-top:18px;max-width:52ch;font-size:17px}
+.src{margin-top:18px;color:#8A93A6}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);margin-top:80px;border-top:1px solid var(--line)}
+.proof div{padding:28px 24px 0 0}
+.proof b{font-size:40px;font-weight:600;color:var(--ink);letter-spacing:-.03em}
+.proof span{display:block;font-size:14.5px;margin-top:4px}
+
+/* lede */
+.lede{background:var(--gray);padding:110px 0}
+.lede-grid{display:grid;grid-template-columns:260px 1fr;gap:56px}
+.side{position:sticky;top:110px;align-self:start;color:var(--violet)}
+.side small{display:block;margin-top:10px;font-family:var(--sans);text-transform:none;letter-spacing:0;color:#8A93A6;font-size:13px}
+.lede-body{max-width:66ch}
+.lede-body h2{font-size:clamp(30px,3.4vw,46px);line-height:1.1;letter-spacing:-.03em;color:var(--ink);font-weight:500;margin-bottom:28px}
+.lede-body h2 em{font-style:normal;color:var(--violet)}
+.lede-body p{font-size:18px;line-height:1.7;margin-bottom:20px}
+.lede-body p strong{color:var(--ink);font-weight:600}
+
+/* mechanism band: Everflow's violet bolt banner */
+.mech{position:relative;overflow:hidden;background:var(--violet) var(--bolt) center/cover no-repeat;color:#fff;padding:110px 0}
+.mech::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(69,1,180,.15),rgba(40,0,110,.35));pointer-events:none}
+.mech .wrap{position:relative}
+.mech h2{font-size:clamp(28px,3vw,42px);font-weight:600;letter-spacing:-.025em;text-align:center;line-height:1.15}
+.mech .lead{max-width:60ch;margin:16px auto 0;text-align:center;color:#E3D8FF;font-size:17px}
+.flow{display:flex;align-items:center;justify-content:center;margin-top:64px;flex-wrap:nowrap}
+.node{flex:0 0 auto;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:16px 18px;min-width:150px;text-align:center;backdrop-filter:blur(4px)}
+.node .mono{color:#D8C8FF;font-size:10.5px}
+.node b{display:block;font-size:17px;font-weight:600;margin-top:6px}
+.node.first{background:#fff;color:var(--violet)}
+.node.first .mono{color:#7A5BC8}
+.dashes{flex:1 1 40px;min-width:28px;height:2px;background-image:linear-gradient(90deg,#fff 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march 900ms linear infinite;opacity:.8}
+@keyframes march{to{background-position:12px 0}}
+.mech-foot{display:flex;justify-content:center;gap:40px;margin-top:40px;color:#E3D8FF;font-size:14px}
+.mech-foot span b{color:#fff}
+
+/* learn rows */
+.learn{padding:120px 0;background:#fff}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,3.4vw,46px);letter-spacing:-.03em;color:var(--ink);font-weight:500;line-height:1.08}
+.sec-head .mono{color:var(--violet)}
+.row{display:grid;grid-template-columns:72px 1fr 1.15fr;gap:28px;padding:34px 18px 34px 8px;border-top:1px solid var(--line);position:relative;transition:background .35s var(--ease)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:0;background:var(--violet);transition:width .6s var(--ease)}
+.row:hover{background:var(--off)}
+.row:hover::before{width:100%}
+.row .n{color:var(--violet);padding-top:6px}
+.row h3{font-size:24px;font-weight:500;color:var(--ink);letter-spacing:-.02em;line-height:1.25}
+.row p{font-size:16.5px;max-width:58ch}
+
+/* speakers */
+.speakers{padding:110px 0;background:var(--off);border-top:1px solid var(--line)}
+.sp-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.sp{display:flex;gap:26px;align-items:center;background:#fff;border-radius:16px;padding:28px;box-shadow:var(--sh-sm);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.sp:hover{transform:translateY(-6px);box-shadow:var(--sh-lg)}
+.sp img{width:120px;height:120px;border-radius:14px;object-fit:cover;flex:0 0 auto}
+.sp .mono{color:var(--violet)}
+.sp h3{font-size:26px;color:var(--ink);font-weight:600;letter-spacing:-.02em;margin-top:6px}
+.sp p{font-size:15.5px;margin-top:2px}
+.sp .co{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:13.5px;color:#8A93A6}
+.sp .co img{width:auto;height:13px;border-radius:0}
+
+/* CTA band */
+.cta{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff,var(--lilac));padding:110px 0;text-align:center}
+.cta h2{font-size:clamp(32px,4vw,56px);font-weight:500;letter-spacing:-.035em;color:var(--ink);line-height:1.06;max-width:20ch;margin:0 auto}
+.cta h2 em{font-style:normal;color:var(--violet)}
+.cta p{max-width:56ch;margin:18px auto 0;font-size:17px}
+.cta .cta-row{justify-content:center}
+
+/* footer */
+footer{background:var(--off);border-top:1px solid var(--line);padding:72px 0 32px;color:var(--ink)}
+.f-grid{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:32px}
+.f-grid h4{font-size:15px;font-weight:600;margin-bottom:16px}
+.f-grid a{display:block;font-size:14px;color:#5A6478;margin-bottom:10px}
+.f-grid a:hover{color:var(--violet)}
+.f-brand img{height:24px;width:auto}
+.f-brand p{font-size:14px;color:#5A6478;margin-top:16px;max-width:30ch}
+.social{display:flex;gap:12px;margin-top:20px}
+.social a{width:34px;height:34px;border-radius:8px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--ink)}
+.social svg{width:16px;height:16px}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:#7A8396}
+.legal div{display:flex;flex-wrap:wrap;gap:18px}
+
+/* motion */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}.stagger.in>*:nth-child(3){transition-delay:.16s}
+.stagger.in>*:nth-child(4){transition-delay:.24s}.stagger.in>*:nth-child(5){transition-delay:.32s}
+
+body.ondemand .dot{background:#9F7BFF;animation:none}
+body.ondemand .cal,body.ondemand .count{display:none}
+
+@media (max-width:1080px){
+  .nav-links{display:none}
+  .hero-grid,.pull-grid,.lede-grid,.sp-grid{grid-template-columns:1fr}
+  .side{position:static}
+  .flow{flex-wrap:wrap;gap:14px}.dashes{display:none}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .announce{font-size:13px}
+  .nav-in{height:64px;gap:12px}.search,.btn-ghost.hdr{display:none}
+  .nav-right .btn{padding:9px 14px;font-size:14px}
+  .hero{padding:48px 0 32px}
+  .count b{font-size:26px}
+  .pull{padding:80px 0}.proof{grid-template-columns:1fr}.proof div{padding:22px 0 0}
+  .lede,.learn,.speakers,.cta,.mech{padding:76px 0}
+  .row{grid-template-columns:1fr;gap:10px}
+  .sp{flex-direction:column;align-items:flex-start}
+  .mech-foot{flex-direction:column;gap:8px;align-items:center}
+  .sec-head{flex-direction:column;align-items:flex-start}
+  .stat-mini{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal,.stagger>*{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="announce">Everflow Masterclass: The Missing 30-70%, live <span id="annDate">Jan 21</span>.<a href="#watch">Save your seat</a></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="https://www.everflow.io/" target="_blank" rel="noopener"><img src="https://cdn.prod.website-files.com/657c8f6f3ca9b1f45c4ccf3e/6876720bd3922a45c3177e59_everflow_R_colored.png" alt="Everflow"></a>
+    <nav class="nav-links">
+      <a href="https://www.everflow.io/platform/track-everything" target="_blank" rel="noopener">Platform <svg class="caret" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      <a href="https://www.everflow.io/action-plan/e-commerce" target="_blank" rel="noopener">Use Cases <svg class="caret" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      <a href="https://www.everflow.io/pricing" target="_blank" rel="noopener">Pricing</a>
+      <a href="https://www.everflow.io/partner/marketplace" target="_blank" rel="noopener">Partners <svg class="caret" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      <a href="https://www.everflow.io/resource-hub" target="_blank" rel="noopener">Resources <svg class="caret" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    </nav>
+    <div class="nav-right">
+      <a class="search" href="https://www.everflow.io/find" target="_blank" rel="noopener" aria-label="Search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <a class="btn btn-ghost hdr" href="https://demo.everflow.io/preview.html?id=06e81384-814a-4c48-ae3f-d5fa795c6562&affid=64480&sub1=navbar-live-demo" target="_blank" rel="noopener">Live Demo</a>
+      <a class="btn btn-violet" href="https://www.everflow.io/demo" target="_blank" rel="noopener">Request Demo</a>
+    </div>
+  </div>
+</header>
+
+<div class="dark-wrap" id="watch">
+  <div class="bolts"></div>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="stagger" id="heroL">
+        <div><span class="badge"><span class="dot"></span><span id="badgeTxt">Live Masterclass</span></span></div>
+        <div class="eyebrow mono"><img src="https://cdn.prod.website-files.com/657c8f6f3ca9b1f45c4ccf3e/65ef1eba8eabf50855045623_Frame%206.svg" alt="">Partner Marketing Platform</div>
+        <h1>The Missing <em>30-70%</em>: Measuring the Revenue Your Partners Really Drive</h1>
+        <div>
+          <div class="meta">
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span id="dateTxt">Thursday, January 21, 2027</span></span>
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10:00 AM PT</span>
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>45 minutes</span>
+          </div>
+          <div class="local" id="localTime"></div>
+          <p class="sub">Streaming live and on-demand on <b>everflow.io</b></p>
+          <div class="cta-row">
+            <a class="btn btn-white" href="#sequel_root" id="primaryCta">Save your seat</a>
+            <a class="btn btn-outline-w" href="#learn">What you'll learn</a>
+          </div>
+          <div class="cal"><a id="gcal" href="#" target="_blank" rel="noopener">Add to Google Calendar</a><a id="ics" href="#" download="everflow-masterclass.ics">Download .ics</a></div>
+        </div>
+      </div>
+      <div class="count-card reveal" id="countCard">
+        <div class="mono" id="countLabel">Starts in</div>
+        <div class="count" id="count">
+          <div><b id="cd-d">00</b><span>Days</span></div>
+          <div><b id="cd-h">00</b><span>Hours</span></div>
+          <div><b id="cd-m">00</b><span>Min</span></div>
+          <div><b id="cd-s">00</b><span>Sec</span></div>
+        </div>
+        <div class="live-now" id="liveNow">We're live now. Join below.</div>
+        <div class="stat-mini">
+          <div><b>740%</b><span>YoY growth with a fully tracked events funnel</span></div>
+          <div><b>$431K</b><span>Launch month from 1 anchor affiliate</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="embed-sec">
+    <div class="wrap">
+      <div id="sequel_root"></div>
+    </div>
+  </section>
+</div>
+
+<section class="pull">
+  <div class="wrap">
+    <div class="pull-grid reveal">
+      <div class="big">#1</div>
+      <div>
+        <h2>Ranked the top partner marketing platform for the second year running.</h2>
+        <p>Blue Book's 2026 ranking drew on input from 20,000+ performance marketers. The teams voting for Everflow share one habit: they refuse to judge a partner on a single paid action.</p>
+        <div class="src mono">Source: Blue Book Top Partner Marketing Platforms, 2026</div>
+      </div>
+    </div>
+    <div class="proof stagger">
+      <div><b>740%</b><span>YoY growth using a fully tracked events funnel</span></div>
+      <div><b>$431K</b><span>Launch month from one anchor affiliate</span></div>
+      <div><b>1,110%</b><span>Reignited 3-month growth with an agency</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="lede">
+  <div class="wrap lede-grid">
+    <div class="side mono">About the session<small>45 min live, then on-demand</small></div>
+    <div class="lede-body reveal">
+      <h2>Affiliates deliver far more value than <em>a single paid action.</em></h2>
+      <p>Most programs still pay, rank and prune partners on the first conversion. Everything that happens after it, the repeat customers, upsells, subscriptions and upgrades, quietly gets credited somewhere else. That is <strong>the missing 30-70% of revenue</strong> partner teams never see on a report.</p>
+      <p>In this masterclass, Everflow's marketing leaders walk through how the best programs measure performance the same way across affiliates, partnerships, organic traffic and paid ads, then use that full picture to scale the placements that bring in high-value customers and pause the ones that cost everyone time and money.</p>
+      <p>You'll leave with a working model for tying later-stage revenue events back to the partner who earned them, and a clear way to reward partners for it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mech">
+  <div class="wrap">
+    <h2 class="reveal">One click. A whole customer lifetime.</h2>
+    <p class="lead reveal">Partners provide trust and context with each click, leading to users who buy more often, subscribe and upgrade. Here is what a fully tracked events funnel captures.</p>
+    <div class="flow stagger">
+      <div class="node first"><div class="mono">Event 01</div><b>Partner click</b></div>
+      <div class="dashes"></div>
+      <div class="node"><div class="mono">Event 02</div><b>First purchase</b></div>
+      <div class="dashes"></div>
+      <div class="node"><div class="mono">Event 03</div><b>Repeat order</b></div>
+      <div class="dashes"></div>
+      <div class="node"><div class="mono">Event 04</div><b>Upsell</b></div>
+      <div class="dashes"></div>
+      <div class="node"><div class="mono">Event 05</div><b>Subscription</b></div>
+    </div>
+    <div class="mech-foot reveal"><span>Most programs report: <b>Event 02</b></span><span>The missing 30-70% lives in: <b>Events 03 to 05</b></span></div>
+  </div>
+</section>
+
+<section class="learn" id="learn">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>What you'll learn</h2><span class="mono">Four takeaways</span></div>
+    <div class="stagger">
+      <div class="row"><div class="n mono">01</div><h3>Attribute recurring revenue</h3><p>Track repeat purchases, upsells and subscriptions back to the partner who started the relationship, so ongoing revenue stops disappearing from partner reports.</p></div>
+      <div class="row"><div class="n mono">02</div><h3>Measure every channel the same way</h3><p>Put affiliates, partnerships, organic traffic and paid ads on one measurement standard, so budget conversations start from comparable numbers.</p></div>
+      <div class="row"><div class="n mono">03</div><h3>Scale your best placements</h3><p>Use transparent reporting to find the exact placements that deliver your highest-value customers, and work with partners to prune the ones that don't.</p></div>
+      <div class="row"><div class="n mono">04</div><h3>Amplify with aligned payments</h3><p>Pay partners extra for later-stage revenue events and high-quality placements, and turn attribution into a reason for your best affiliates to do more.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="speakers">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>Your hosts</h2><span class="mono">From the Everflow team</span></div>
+    <div class="sp-grid stagger">
+      <div class="sp">
+        <img src="data:image/webp;base64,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" alt="Oana Manolache">
+        <div><div class="mono">Speaker</div><h3>Oana Manolache</h3><p>Head of Marketing</p><div class="co"><img src="https://cdn.prod.website-files.com/657c8f6f3ca9b1f45c4ccf3e/6876720bd3922a45c3177e59_everflow_R_colored.png" alt="Everflow"></div></div>
+      </div>
+      <div class="sp">
+        <img src="data:image/webp;base64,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" alt="Michael Cole">
+        <div><div class="mono">Speaker</div><h3>Michael Cole</h3><p>VP of Demand Generation</p><div class="co"><img src="https://cdn.prod.website-files.com/657c8f6f3ca9b1f45c4ccf3e/6876720bd3922a45c3177e59_everflow_R_colored.png" alt="Everflow"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap reveal">
+    <h2>Take your growth to the next level with <em>performance-driven insights</em></h2>
+    <p>Join live on everflow.io, or catch the recording on-demand right here whenever it suits you.</p>
+    <div class="cta-row"><a class="btn btn-violet" href="#watch">Save your seat</a><a class="btn btn-ghost" href="https://www.everflow.io/demo" target="_blank" rel="noopener">Book Demo</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <img src="https://cdn.prod.website-files.com/657c8f6f3ca9b1f45c4ccf3e/6876720bd3922a45c3177e59_everflow_R_colored.png" alt="Everflow">
+        <p>The partner marketing platform for revenue growth.</p>
+        <div class="social">
+          <a href="https://www.linkedin.com/company/everflowio" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+          <a href="https://x.com/everflowio_" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+          <a href="https://www.youtube.com/channel/UCYtzmnZXVEg4p5pVs9vFE0w" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 00-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 001 7.2 31 31 0 00.5 12 31 31 0 001 16.8a3 3 0 002.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 002.1-2.1 31 31 0 00.5-4.8 31 31 0 00-.5-4.8zM9.75 15.02V8.98L15.5 12z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Platform</h4><a href="https://www.everflow.io/platform/track-everything" target="_blank" rel="noopener">Track Everything</a><a href="https://www.everflow.io/platform/understand-deeper" target="_blank" rel="noopener">Understand Deeper</a><a href="https://www.everflow.io/platform/simplify-tasks" target="_blank" rel="noopener">Simplify Tasks</a><a href="https://www.everflow.io/pricing" target="_blank" rel="noopener">Pricing</a><a href="https://www.everflow.io/partner/integrations" target="_blank" rel="noopener">Integrations</a><a href="https://www.everflow.io/partner/marketplace" target="_blank" rel="noopener">Explore Marketplace</a></div>
+      <div><h4>Solutions</h4><a href="https://www.everflow.io/action-plan/e-commerce" target="_blank" rel="noopener">eCommerce</a><a href="https://www.everflow.io/action-plan/agency" target="_blank" rel="noopener">Agency</a><a href="https://www.everflow.io/action-plan/b2b-partnerships" target="_blank" rel="noopener">B2B Partnerships</a><a href="https://www.everflow.io/action-plan/ad-network" target="_blank" rel="noopener">Ad Networks</a><a href="https://www.everflow.io/platform/lead-generation" target="_blank" rel="noopener">Lead Generation</a><a href="https://www.everflow.io/platform/everflow-pay" target="_blank" rel="noopener">Everflow Pay</a></div>
+      <div><h4>Resources</h4><a href="https://www.everflow.io/resource-hub" target="_blank" rel="noopener">Resource Hub</a><a href="https://www.everflow.io/learn" target="_blank" rel="noopener">Learn By Topic</a><a href="https://www.everflow.io/masterclass" target="_blank" rel="noopener">Masterclass</a><a href="https://helpdesk.everflow.io/en/" target="_blank" rel="noopener">Helpdesk/Support</a><a href="https://www.everflow.io/partner/everflow-certification-program" target="_blank" rel="noopener">Everflow Certification</a><a href="https://www.everflow.io/ai-playbook" target="_blank" rel="noopener">AI Playbook</a></div>
+      <div><h4>Company</h4><a href="https://www.everflow.io/about-us" target="_blank" rel="noopener">About Us</a><a href="https://www.everflow.io/careers" target="_blank" rel="noopener">Careers</a><a href="https://www.everflow.io/partner/become-a-partner" target="_blank" rel="noopener">Become A Partner</a><a href="https://www.everflow.io/partner/agencies" target="_blank" rel="noopener">Find Agencies</a><a href="https://www.everflow.io/press-media" target="_blank" rel="noopener">Press &amp; Media</a></div>
+    </div>
+    <div class="legal">
+      <span>Copyright © 2026 Everflow®. All rights reserved.</span>
+      <div><a href="https://www.everflow.io/legal/privacy-policy" target="_blank" rel="noopener">Privacy Notice</a><a href="https://www.everflow.io/legal/terms" target="_blank" rel="noopener">Terms of Service</a><a href="https://www.everflow.io/legal/security-as-a-company-value" target="_blank" rel="noopener">Security &amp; SOC 2</a><a href="https://www.everflow.io/legal/gdpr-policy" target="_blank" rel="noopener">GDPR</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded",(event)=>{Sequel.renderEvent({eventId:"d1f804ad-a2cd-47cc-8e65-790d05887f13"})});
+(function stripBorder(){
+  const r=document.getElementById("sequel_root"); const c=r&&r.firstElementChild;
+  if(c&&c.shadowRoot){const st=document.createElement("style");st.textContent="iframe.sequel-iframe{border:none !important}";c.shadowRoot.appendChild(st);}
+  else{setTimeout(stripBorder,200);}
+})();
+
+const EVENT={title:"Everflow Masterclass: The Missing 30-70%",start:new Date("2027-01-21T10:00:00-08:00"),mins:45,
+  details:"Live on everflow.io: https://sequel-demo.github.io/webinar-on/everflow/",url:"https://sequel-demo.github.io/webinar-on/everflow/"};
+const end=new Date(EVENT.start.getTime()+EVENT.mins*60000);
+const z=d=>d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+document.getElementById("gcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(EVENT.title)+"&dates="+z(EVENT.start)+"/"+z(end)+"&details="+encodeURIComponent(EVENT.details);
+const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Everflow//Masterclass//EN","BEGIN:VEVENT","UID:everflow-masterclass-20270121","DTSTAMP:"+z(new Date()),"DTSTART:"+z(EVENT.start),"DTEND:"+z(end),"SUMMARY:"+EVENT.title,"DESCRIPTION:"+EVENT.details,"URL:"+EVENT.url,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+document.getElementById("ics").href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+
+try{
+  const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
+  if(!/Los_Angeles|Vancouver|Tijuana/.test(tz)){
+    const f=new Intl.DateTimeFormat(undefined,{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"});
+    document.getElementById("localTime").textContent="Your time: "+f.format(EVENT.start);
+  }
+}catch(e){}
+
+const pad=n=>String(n).padStart(2,"0");
+function tick(){
+  const now=Date.now(), diff=EVENT.start-now;
+  if(now>end.getTime()+3600000){
+    document.body.classList.add("ondemand");
+    document.getElementById("badgeTxt").textContent="On Demand";
+    document.getElementById("countLabel").textContent="Available now";
+    document.getElementById("liveNow").style.display="block";
+    document.getElementById("liveNow").textContent="Watch the recording below.";
+    document.getElementById("primaryCta").textContent="Watch the recording";
+    document.querySelector(".announce").innerHTML='Everflow Masterclass: The Missing 30-70%, now on-demand.<a href="#watch">Watch now</a>';
+    return;
+  }
+  if(diff<=0){
+    document.getElementById("count").style.display="none";
+    document.getElementById("liveNow").style.display="block";
+    document.getElementById("countLabel").textContent="Happening now";
+    setTimeout(tick,30000);return;
+  }
+  const s=Math.floor(diff/1000);
+  document.getElementById("cd-d").textContent=pad(Math.floor(s/86400));
+  document.getElementById("cd-h").textContent=pad(Math.floor(s%86400/3600));
+  document.getElementById("cd-m").textContent=pad(Math.floor(s%3600/60));
+  document.getElementById("cd-s").textContent=pad(s%60);
+  setTimeout(tick,1000);
+}
+tick();
+
+const nav=document.getElementById("nav");
+addEventListener("scroll",()=>nav.classList.toggle("scrolled",scrollY>8),{passive:true});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".reveal,.stagger").forEach(el=>io.observe(el));
+requestAnimationFrame(()=>{document.getElementById("heroL").classList.add("in");document.getElementById("countCard").classList.add("in")});
+</script>
+</body>
+</html>
