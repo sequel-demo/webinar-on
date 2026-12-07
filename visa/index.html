@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Powered by VisaNet: Payment Data and AI Applications That Move Commerce Forward | Visa</title>
+<meta property="og:title" content="Powered by VisaNet: Payment Data and AI Applications That Move Commerce Forward">
+<meta property="og:description" content="Visa doesn't just adapt to the future of money. We shape it. Join a live session on the data, AI and platform products powered by VisaNet.">
+<meta property="og:image" content="https://www.visa.com/vcom-assets/content/dam/visa/reimagine-visa/personal/images/consumer-driver-1200x6301.jpg">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/visa/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://www.visa.com/vcom-assets/content/dam/visa/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://prod-assets.sequelvideo.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#1434cb;
+    --navy:#02115a;
+    --ink:#1a1a1a;
+    --sub:#4a4f5c;
+    --mist:#f7f7f7;
+    --line:#d4d4d4;
+    --gold:#f7b600;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-weight:600;line-height:1.1;letter-spacing:-0.03em}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+  ::selection{background:var(--gold);color:#000}
+  .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  .stagger>*{opacity:0;transform:translateY(22px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+  .stagger.in>*{opacity:1;transform:none}
+  .stagger.in>*:nth-child(2){transition-delay:.1s}
+  .stagger.in>*:nth-child(3){transition-delay:.2s}
+
+  /* ---------- HEADER (their real chrome: logo, Personal / Business, search) ---------- */
+  .nav{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid #ececec;transition:box-shadow .25s,background .25s}
+  .nav.scrolled{box-shadow:0 8px 26px rgba(20,52,203,.12);background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .nav-in{max-width:1040px;margin:0 auto;padding:0 28px;height:76px;display:flex;align-items:center;transition:height .25s var(--ease)}
+  .nav.scrolled .nav-in{height:62px}
+  .vlogo{display:block;height:24px;width:74px;margin-right:38px;position:relative}
+  .vlogo img{height:24px;width:74px;display:block;filter:brightness(0) saturate(100%) invert(14%) sepia(93%) saturate(4300%) hue-rotate(228deg) brightness(88%) contrast(98%)}
+  .vlogo .wm{display:none;font-style:italic;font-weight:800;font-size:27px;letter-spacing:-.03em;color:var(--blue);line-height:24px}
+  .vlogo.nofb .wm{display:block}.vlogo.nofb img{display:none}
+  .tabs{display:flex;gap:26px;font-size:13.5px;color:var(--ink);flex:1}
+  .tabs a{padding:27px 0 24px;position:relative;opacity:.92}
+  .nav.scrolled .tabs a{padding:21px 0 18px}
+  .tabs a.on::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--blue)}
+  .tabs a:hover{opacity:1}
+  .srch{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.6;stroke-linecap:round}
+  @media(max-width:560px){.vlogo{margin-right:22px}.tabs{gap:18px}}
+
+  /* ---------- HERO + EMBED: one continuous navy surface ---------- */
+  .dark-wrap{position:relative;overflow:hidden;background:#fff;color:var(--ink)}
+  .dark-wrap::before{content:"";position:absolute;inset:-20% -10% auto -10%;height:80%;background:radial-gradient(55% 70% at 90% 0%,rgba(20,52,203,.16),transparent 65%),radial-gradient(40% 50% at 0% 20%,rgba(247,182,0,.12),transparent 65%);pointer-events:none}
+  .dark-wrap::after{content:"";position:absolute;inset:auto -10% -25% -10%;height:50%;background:radial-gradient(55% 80% at 50% 100%,rgba(20,52,203,.10),transparent 70%);pointer-events:none}
+  .hero{padding:72px 0 36px;position:relative;z-index:2}
+  .badge{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);color:var(--ink);padding:7px 16px 7px 12px;border-radius:1000px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:26px}
+  .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 1.7s infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(247,182,0,.65)}70%{box-shadow:0 0 0 8px rgba(247,182,0,0)}}
+  h1{font-size:clamp(36px,5.4vw,66px);letter-spacing:-0.04em;max-width:900px;line-height:1.04;margin-bottom:20px;color:var(--ink)}
+  .sub{font-size:19px;color:var(--sub);margin-bottom:26px;font-weight:400}
+  .metarow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-bottom:30px}
+  .chip{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:500;color:var(--ink)}
+  .chip svg{width:18px;height:18px;stroke:var(--blue);fill:none;stroke-width:1.8;flex-shrink:0;stroke-linecap:round;stroke-linejoin:round}
+  .hero-foot{display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:1000px;font-weight:500;font-size:15px;transition:transform .18s var(--ease),box-shadow .18s var(--ease);cursor:pointer;border:0}
+  .btn-white{background:#fff;color:var(--ink)}
+  .btn-white:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.25)}
+  .btn-blue{background:var(--blue);color:#fff}
+  .btn-blue:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(20,52,203,.35)}
+  .btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .hint{font-size:14.5px;color:var(--sub)}
+  .embed-sec{padding:8px 0 84px;position:relative;z-index:2}
+  #sequel_root{min-height:520px;border-radius:20px;overflow:hidden}
+  .poster{min-height:520px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 28px;border-radius:20px;background:linear-gradient(160deg,#fff 0%,#eef1fd 100%);border:1px solid var(--line)}
+  .poster .pl{height:42px;width:auto;margin-bottom:28px;filter:brightness(0) saturate(100%) invert(14%) sepia(93%) saturate(4300%) hue-rotate(228deg) brightness(88%) contrast(98%)}
+  .poster .play{width:76px;height:76px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+  .poster .play svg{width:28px;height:28px;fill:#fff;margin-left:4px}
+  .poster .ptitle{font-weight:600;font-size:clamp(22px,3vw,34px);letter-spacing:-.03em;line-height:1.12;max-width:720px;margin-bottom:12px}
+  .poster .pmeta{font-size:14.5px;color:var(--sub)}
+
+  /* ---------- SIGNATURE DEVICE: full-bleed Visa-blue band, cropped mark bleeding off the right edge ---------- */
+  .vband{position:relative;height:58px;background:var(--blue);overflow:hidden}
+  .vband img,.vband .wm2{position:absolute;right:34px;top:0;height:96px;width:auto}
+  .vband .wm2{display:none;font-style:italic;font-weight:800;font-size:110px;line-height:96px;color:#fff;letter-spacing:-.04em;right:20px}
+  .vband.nofb img{display:none}.vband.nofb .wm2{display:block}
+  .vband.tall{height:84px}
+  .vband.tall img{height:150px;right:28px}
+  .vband.tall .wm2{font-size:170px;line-height:150px}
+
+  /* ---------- QUOTE ---------- */
+  .quote{background:#fff;padding:118px 0 104px}
+  .quote .label{color:var(--blue);margin-bottom:26px}
+  .quote .big{font-weight:600;font-size:clamp(36px,6.2vw,84px);letter-spacing:-.045em;line-height:1.02;max-width:980px}
+  .quote .big em{font-style:normal;color:var(--blue)}
+  .quote .turn{max-width:600px;margin-top:28px;font-size:clamp(17px,1.8vw,21px);color:var(--sub)}
+
+  /* ---------- LEDE ---------- */
+  .lede{padding:8px 0 112px;background:#fff}
+  .ledgrid{display:grid;grid-template-columns:200px 1fr;gap:40px;max-width:980px}
+  .sidelabel{position:sticky;top:110px;align-self:start;color:var(--sub)}
+  .sidelabel::before{content:"";display:block;width:34px;height:3px;background:var(--blue);margin-bottom:14px}
+  .body-col{max-width:62ch;font-size:20px;line-height:1.6;color:#1f2230}
+  .body-col p{margin-bottom:22px}
+  .body-col strong{font-weight:600}
+  @media(max-width:760px){.ledgrid{grid-template-columns:1fr;gap:14px}.sidelabel{position:static}}
+
+  /* ---------- MECHANISM BAND ---------- */
+  .mech{background:var(--navy);color:#fff;padding:108px 0 116px;position:relative;overflow:hidden}
+  .mech::before{content:"";position:absolute;inset:-30% -10% auto auto;width:70%;height:110%;background:radial-gradient(50% 60% at 70% 30%,rgba(20,52,203,.75),transparent 70%);pointer-events:none}
+  .mech .wrap{position:relative;z-index:2}
+  .mech .label{color:#9db1ff;margin-bottom:20px}
+  .mech h2{font-size:clamp(32px,4.4vw,56px);color:#fff;max-width:820px;margin-bottom:18px}
+  .mech .lead{color:rgba(255,255,255,.82);max-width:600px;font-size:18px;margin-bottom:56px}
+  .flow{display:grid;grid-template-columns:1fr 70px 1fr 70px 1fr;align-items:center;max-width:980px}
+  .node{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.26);border-radius:20px;padding:26px 24px;min-height:200px}
+  .node .ni{width:46px;height:46px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .node .ni svg{width:24px;height:24px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .node h3{color:#fff;font-size:21px;margin-bottom:10px}
+  .node p{font-size:15px;color:rgba(255,255,255,.82);line-height:1.5}
+  .node.hub{background:#fff;border-color:#fff}
+  .node.hub h3{color:var(--ink)}.node.hub p{color:var(--sub)}
+  .node.hub .ni{background:var(--blue)}.node.hub .ni svg{stroke:#fff}
+  .link{height:2px;background-image:linear-gradient(90deg,var(--gold) 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march 900ms linear infinite}
+  @keyframes march{to{background-position:12px 0}}
+  @media(max-width:860px){.flow{grid-template-columns:1fr;gap:0}.link{width:2px;height:44px;margin:0 auto;background-image:linear-gradient(180deg,var(--gold) 55%,transparent 0);background-size:2px 12px;background-repeat:repeat-y;animation:marchv 900ms linear infinite}@keyframes marchv{to{background-position:0 12px}}.node{min-height:0}}
+
+  /* ---------- LEARN ---------- */
+  .learn{padding:108px 0 60px;background:#fff}
+  .learn h2{font-size:clamp(32px,4.2vw,54px);margin-bottom:48px}
+  .row{display:grid;grid-template-columns:64px 1fr 1.25fr;gap:28px;padding:32px 4px;border-top:1px solid var(--line);position:relative}
+  .row:last-child{border-bottom:1px solid var(--line)}
+  .row::before{content:"";position:absolute;left:0;top:-1px;height:3px;width:0;background:var(--blue);transition:width .5s var(--ease)}
+  .row:hover::before{width:100%}
+  .row .num{font-size:20px;font-weight:600;color:var(--blue)}
+  .row h3{font-size:25px}
+  .row p{font-size:17px;color:var(--sub)}
+  @media(max-width:700px){.row{grid-template-columns:40px 1fr;row-gap:8px}.row p{grid-column:2}}
+
+  /* ---------- SPEAKERS (placeholders) ---------- */
+  .speakers{background:#fff;padding:52px 0 108px}
+  .speakers h2{font-size:clamp(30px,3.8vw,48px);margin-bottom:34px}
+  .spgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:900px}
+  .sp{display:flex;align-items:center;gap:22px;background:var(--mist);border-radius:20px;padding:26px 28px}
+  .sp .av{width:88px;height:88px;border-radius:50%;flex-shrink:0;background:var(--blue);display:flex;align-items:center;justify-content:center}
+  .sp .av svg{width:40px;height:40px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .sp b{display:block;font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+  .sp span{font-size:15.5px;color:var(--sub)}
+  @media(max-width:760px){.spgrid{grid-template-columns:1fr}}
+
+  /* ---------- CTA ---------- */
+  .cta{background:var(--blue);color:#fff;padding:100px 0;text-align:center}
+  .cta h2{font-size:clamp(32px,4.6vw,60px);color:#fff;max-width:860px;margin:0 auto 18px}
+  .cta p{font-size:19px;max-width:580px;margin:0 auto 32px;color:#fff}
+  .cta .btn-white{padding:16px 34px;font-size:16px}
+
+  /* ---------- FOOTER (their real columns) ---------- */
+  footer{background:var(--navy);color:#fff;padding:52px 0 0;font-size:13.5px}
+  .f-in{max-width:1040px;margin:0 auto;padding:0 28px}
+  .fcols{display:grid;grid-template-columns:repeat(5,1fr);gap:26px}
+  .fcols h4{font-size:12px;font-weight:400;color:rgba(255,255,255,.72);margin-bottom:20px}
+  .fcols a{display:block;margin-bottom:14px;color:#fff;line-height:1.35}
+  .fcols a:hover{text-decoration:underline}
+  .fcols a.ext::after{content:"\2197";margin-left:8px;font-size:12px;opacity:.9}
+  .lang{display:flex;align-items:center;gap:8px;font-size:12px}
+  .lang svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:1.5}
+  .fbot{display:flex;justify-content:space-between;align-items:center;padding:34px 0 40px;font-size:11.5px;color:rgba(255,255,255,.75)}
+  .soc{display:flex;gap:22px}
+  .soc svg{width:20px;height:20px;fill:#fff;display:block}
+  @media(max-width:900px){.fcols{grid-template-columns:repeat(2,1fr)}.fbot{flex-direction:column;align-items:flex-start;gap:20px}}
+
+  @media(prefers-reduced-motion:reduce){
+    *{scroll-behavior:auto!important}
+    .reveal,.stagger>*{opacity:1!important;transform:none!important;transition:none!important}
+    .badge .dot,.link{animation:none}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-in">
+    <a class="vlogo" id="vlogo" href="https://www.visa.com/en-us" target="_blank" rel="noopener" aria-label="Visa"><img src="https://www.visa.com/vcom-assets/content/dam/visa/header/Vector.png" alt="Visa logo" onerror="this.parentNode.classList.add('nofb')"><span class="wm">VISA</span></a>
+    <div class="tabs"><a class="on" href="https://www.visa.com/en-us" target="_blank" rel="noopener">Personal</a><a href="https://www.visa.com/en-us" target="_blank" rel="noopener">Business</a></div>
+    <svg class="srch" viewBox="0 0 24 24" aria-label="Search"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500L21 21"/></svg>
+  </div>
+</nav>
+
+<div class="dark-wrap">
+  <section class="hero">
+    <div class="wrap">
+      <div class="badge reveal in"><span class="dot"></span> Live webinar</div>
+      <h1 class="reveal in">Powered by VisaNet: Payment Data and AI Applications That Move Commerce Forward</h1>
+      <p class="sub reveal in">Streaming live and on-demand on visa.com</p>
+      <div class="metarow reveal in">
+        <div class="chip"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>Wednesday, January 27, 2027</div>
+        <div class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>12:00 PM ET &middot; 45 min</div>
+        <div class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg><span id="localTz">Local time shown below</span></div>
+      </div>
+      <div class="hero-foot reveal in">
+        <a href="#embed" class="btn btn-blue" id="heroCta">Register below <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+        <span class="hint">Live Q&amp;A included. Recording sent to every registrant.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="embed-sec" id="embed">
+    <div class="wrap">
+      <div id="sequel_root"><div class="poster" id="poster" aria-hidden="true">
+        <img class="pl" src="https://www.visa.com/vcom-assets/content/dam/visa/header/Vector.png" alt="" onerror="this.style.display='none'">
+        <div class="play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg></div>
+        <div class="ptitle">Powered by VisaNet: Payment Data and AI Applications That Move Commerce Forward</div>
+        <div class="pmeta">January 27, 2027 &nbsp;&middot;&nbsp; 12:00 PM ET &nbsp;&middot;&nbsp; Live on visa.com</div>
+      </div></div>
+      <script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+      <script>document.addEventListener("DOMContentLoaded",(e)=>{Sequel.renderEvent({eventId:"3cb4efc0-e4fb-4f0e-8387-25149770f30b"})});</script>
+    </div>
+  </section>
+</div>
+
+<div class="vband" id="vb1"><img src="https://www.visa.com/vcom-assets/content/dam/visa/header/Vector.png" alt="" onerror="this.parentNode.classList.add('nofb')"><span class="wm2">VISA</span></div>
+
+<section class="quote">
+  <div class="wrap reveal">
+    <div class="label">The future of money</div>
+    <div class="big">Visa doesn&rsquo;t just adapt to the future of money. <em>We shape it.</em></div>
+    <p class="turn">The network is the starting point. What gets built on top of payment data and AI is what customers choose Visa for.</p>
+  </div>
+</section>
+
+<section class="lede">
+  <div class="wrap">
+    <div class="ledgrid">
+      <div class="sidelabel label reveal">The Session</div>
+      <div class="body-col reveal">
+        <p><strong>Every payment carries a signal.</strong> The question for any business is what it can build with it, and whether the people who buy it can tell the difference.</p>
+        <p>In this session, we look at how Visa&rsquo;s Data, AI and Platform products take what VisaNet and payment data make possible and turn it into applications that issuers, merchants and fintechs can use, from the first early-stage product to a global launch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mech">
+  <div class="wrap">
+    <div class="label reveal">How it works</div>
+    <h2 class="reveal">From the network to products that stand out.</h2>
+    <p class="lead reveal">Three layers. Each one builds on the one before it.</p>
+    <div class="flow stagger">
+      <div class="node"><div class="ni"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg></div><h3>VisaNet</h3><p>The global network where every payment moves, and where leadership in payments innovation starts.</p></div>
+      <div class="link"></div>
+      <div class="node"><div class="ni"><svg viewBox="0 0 24 24"><rect x="5" y="7" width="14" height="11" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 21h6"/></svg></div><h3>Payment data</h3><p>Signals from payments, turned into insight that clients can act on.</p></div>
+      <div class="link"></div>
+      <div class="node hub"><div class="ni"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.500-3.400 8-8 9-4.600-1-8-4.500-8-9V6l8-3z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg></div><h3>AI applications</h3><p>Products built on data and AI that are ready to launch and clearly different in the market.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="learn">
+  <div class="wrap">
+    <h2 class="reveal">What you&rsquo;ll learn</h2>
+    <div class="rows">
+      <div class="row reveal"><div class="num">01</div><h3>From payment data to product</h3><p>How data from VisaNet becomes AI applications that clients can put to work.</p></div>
+      <div class="row reveal"><div class="num">02</div><h3>What makes one stand out</h3><p>Where a Data, AI or Platform product is genuinely different, and how to say so clearly.</p></div>
+      <div class="row reveal"><div class="num">03</div><h3>From incubator to launch</h3><p>How early-stage products move from innovation teams to commercial availability.</p></div>
+      <div class="row reveal"><div class="num">04</div><h3>What clients can do next</h3><p>Practical steps for issuers, merchants and fintechs ready to build on Visa&rsquo;s platform.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="speakers">
+  <div class="wrap">
+    <h2 class="reveal">Meet your speakers</h2>
+    <div class="spgrid reveal">
+      <div class="sp"><div class="av"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg></div><div><b>Speaker name</b><span>Title, Visa</span></div></div>
+      <div class="sp"><div class="av"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg></div><div><b>Guest speaker</b><span>Title, Company</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap reveal">
+    <h2>See what&rsquo;s powered by VisaNet.</h2>
+    <p>Save your spot for January 27. Can&rsquo;t make it live? Register and we&rsquo;ll send the recording.</p>
+    <a class="btn btn-white" href="#embed">Register now <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<footer>
+  <div class="f-in">
+    <div class="fcols">
+      <div><h4>Company</h4>
+        <a href="https://corporate.visa.com/en/about-visa.html" target="_blank" rel="noopener">About</a><a class="ext" href="https://www.visa.com/en-us" target="_blank" rel="noopener">Careers</a><a class="ext" href="https://www.visa.com/en-us" target="_blank" rel="noopener">Corporate responsibility and sustainability</a><a class="ext" href="https://www.visa.com/en-us" target="_blank" rel="noopener">Visa Foundation</a></div>
+      <div><h4>News and Media</h4>
+        <a class="ext" href="https://www.visa.com/en-us" target="_blank" rel="noopener">Press Releases</a><a class="ext" href="https://www.visa.com/en-us" target="_blank" rel="noopener">Newsroom</a><a class="ext" href="https://www.visa.com/en-us" target="_blank" rel="noopener">Investor Relations</a></div>
+      <div><h4>Support</h4>
+        <a href="https://usa.visa.com/support.html" target="_blank" rel="noopener">Get Support</a><a href="https://usa.visa.com/support.html" target="_blank" rel="noopener">Report a lost or stolen card</a><a href="https://usa.visa.com/contact-us.html" target="_blank" rel="noopener">Contact us</a><a href="https://www.visa.com/en-us" target="_blank" rel="noopener">Visa rules and policy</a></div>
+      <div><h4>Legal and Privacy</h4>
+        <a href="https://www.visa.com/en-us/legal" target="_blank" rel="noopener">Legal</a><a href="https://www.visa.com/en-us" target="_blank" rel="noopener">Privacy notice</a><a class="ext" href="https://www.visa.com/en-us" target="_blank" rel="noopener">Cookie preferences</a><a href="https://www.visa.com/en-us" target="_blank" rel="noopener">Your Privacy Rights</a><a class="ext" href="https://www.visa.com/en-us" target="_blank" rel="noopener">Accessibility</a></div>
+      <div><div class="lang"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>United States | English</div></div>
+    </div>
+    <div class="fbot">
+      <div class="soc">
+        <a href="https://www.linkedin.com/company/visa" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 011 1v16a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1zm2.200 7.500V18h2.600v-7.500H6.200zM7.500 6.200a1.500 1.500 0 100 3 1.500 1.500 0 000-3zM10.500 10.500V18h2.600v-4c0-1.100.5-1.800 1.500-1.800s1.400.7 1.400 1.800v4h2.600v-4.500c0-2-1.100-3.200-2.900-3.200-1.100 0-1.900.5-2.300 1.200v-1h-2.900z"/></svg></a>
+        <a href="https://x.com/visa" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.800 3h3.100l-6.800 7.700L22 21h-6.200l-4.900-6.300L5.300 21H2.200l7.200-8.300L1.800 3h6.400l4.400 5.800L17.800 3zm-1.100 16.200h1.700L7.200 4.700H5.400l11.300 14.500z"/></svg></a>
+        <a href="https://www.instagram.com/visa/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.500 2h9A5.500 5.500 0 0122 7.500v9a5.500 5.500 0 01-5.500 5.500h-9A5.500 5.500 0 012 16.500v-9A5.500 5.500 0 017.500 2zm0 2A3.500 3.500 0 004 7.500v9A3.500 3.500 0 007.500 20h9a3.500 3.500 0 003.500-3.500v-9A3.500 3.500 0 0016.500 4h-9zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6zm5.300-3.300a1.200 1.200 0 110 2.400 1.200 1.200 0 010-2.400z"/></svg></a>
+      </div>
+      <div>&copy;Copyright 1996 - 2026. All Rights Reserved.</div>
+    </div>
+  </div>
+  <div class="vband tall" id="vb2"><img src="https://www.visa.com/vcom-assets/content/dam/visa/header/Vector.png" alt="" onerror="this.parentNode.classList.add('nofb')"><span class="wm2">VISA</span></div>
+</footer>
+
+<script>
+  /* event config: drives the on-demand degrade only; the live embed owns countdown/register/calendar */
+  const EVENT = { start: "2027-01-27T12:00:00-05:00" };
+  const startDate = new Date(EVENT.start);
+
+  function tick(){
+    if (startDate - new Date() <= 0){
+      document.querySelector('.badge').innerHTML = 'On demand';
+      const p = document.getElementById('heroCta');
+      if(p) p.firstChild.textContent = 'Watch the recording ';
+    }
+  }
+  tick(); setInterval(tick, 60000);
+
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const local = new Intl.DateTimeFormat(undefined,{dateStyle:'medium',timeStyle:'short'}).format(startDate);
+    const el = document.getElementById('localTz');
+    if (el) el.textContent = "That's " + local + " your time (" + tz + ")";
+  } catch(e){}
+
+  window.addEventListener('scroll',()=>{
+    document.getElementById('nav').classList.toggle('scrolled', window.scrollY>8);
+  });
+
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.15});
+  document.querySelectorAll('.reveal,.stagger').forEach(el=>io.observe(el));
+
+  /* logo images that already failed before the handler attached */
+  document.querySelectorAll('img[src*="Vector.png"]').forEach(i=>{ if(i.complete && i.naturalWidth===0) i.onerror && i.onerror(); });
+
+  /* kill Sequel's default iframe border inside its shadow DOM; drop the poster once the widget paints */
+  (function stripBorder(){
+    const root = document.getElementById("sequel_root");
+    const c = root && [...root.children].find(e => e.shadowRoot);
+    if (c){
+      const st = document.createElement("style");
+      st.textContent = "iframe.sequel-iframe{border:none !important}";
+      c.shadowRoot.appendChild(st);
+      const p = document.getElementById("poster"); if (p) p.remove();
+    } else { setTimeout(stripBorder, 200); }
+  })();
+</script>
+
+</body>
+</html>
