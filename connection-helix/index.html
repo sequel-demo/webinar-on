@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Monetization of AI: AI Revenue Recipes to Get Your Bottom-Line Cooking | Connection</title>
+<meta name="description" content="Join the AI experts from the CNXN Helix Center for Applied AI and Robotics. Live and on-demand on connection.com.">
+<meta property="og:title" content="Monetization of AI: AI Revenue Recipes to Get Your Bottom-Line Cooking">
+<meta property="og:description" content="AI is reshaping industries and driving tangible results. A CNXN Helix webinar, live and on-demand on connection.com.">
+<meta property="og:image" content="https://www.connection.com/media/0cxfdsop/connection-we-solve-it-logo.png">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/connection-helix/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://www.connection.com/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#212529; --navy:#071633; --navy2:#0c1019; --blue:#4886d1; --blue2:#30689d; --blueb:#2a5a88;
+  --sky:#3ba9e6; --link:#096aaf; --green:#95bf48; --gray:#f3f3f3; --line:#dfe3e8; --muted:#5b6470;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --sh-sm:0 1px 2px rgba(7,22,51,.08),0 2px 6px rgba(7,22,51,.06);
+  --sh-md:0 6px 18px rgba(7,22,51,.12);
+  --sh-lg:0 24px 60px rgba(7,22,51,.28);
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Encode Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1340px;margin:0 auto;padding:0 32px}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+
+/* announce */
+.announce{background:var(--navy);color:#fff;font-size:14px;text-align:center;padding:9px 16px}
+.announce b{color:var(--sky);font-weight:600}
+.announce a{text-decoration:underline;text-underline-offset:3px;margin-left:8px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:#fff;transition:box-shadow .3s var(--ease)}
+header.scrolled{box-shadow:var(--sh-md)}
+.top{display:flex;align-items:center;gap:36px;height:78px;transition:height .3s var(--ease)}
+header.scrolled .top{height:66px}
+.logo{display:flex;flex-direction:column;align-items:flex-end;line-height:1;flex:none}
+.logo img{height:46px;width:auto;display:block}
+.wm{display:none;flex-direction:column;align-items:flex-end}
+.wm .c{font-size:27px;font-weight:500;color:#4a4f55;letter-spacing:-.02em}
+.wm .t{font-size:12px;color:var(--link);margin-top:2px}
+.search{flex:1;display:flex;align-items:center;border:1px solid #cfd4da;border-radius:4px;height:38px;padding:0 10px 0 12px;color:#6c757d;font-size:16px;max-width:712px}
+.search span{flex:1}
+.utils{display:flex;gap:40px;margin-left:auto}
+.utils a{display:flex;flex-direction:column;align-items:center;font-size:11px;font-weight:700;letter-spacing:.02em;color:#000;gap:4px}
+.utils svg{width:28px;height:26px}
+.navbar{background:var(--gray);border-top:1px solid #e3e3e3}
+.navbar ul{list-style:none;display:flex;justify-content:space-between;height:46px;align-items:center}
+.navbar a{font-size:16px;color:var(--ink);text-transform:uppercase;letter-spacing:.01em}
+.navbar a:hover{color:var(--link)}
+
+/* dark wrap: hero + embed */
+.dark-wrap{position:relative;overflow:hidden;background:var(--navy);color:#fff}
+.bokeh{position:absolute;inset:0;pointer-events:none;filter:blur(38px);opacity:.9}
+.bokeh i{position:absolute;border-radius:50%}
+.dark-wrap::before{content:"";position:absolute;inset:-20% -10% auto -10%;height:85%;background:radial-gradient(ellipse at 70% 30%,rgba(124,92,214,.42),transparent 62%);pointer-events:none}
+.dark-wrap::after{content:"";position:absolute;inset:auto -10% -15% -10%;height:70%;background:radial-gradient(ellipse at 30% 70%,rgba(59,169,230,.18),transparent 65%);pointer-events:none}
+.hero{position:relative;z-index:2;padding:72px 0 44px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center}
+.glass{background:rgba(40,38,70,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:6px;padding:40px 44px 40px;box-shadow:var(--sh-lg);border:1px solid rgba(255,255,255,.06)}
+.eyebrow{font-size:19px;font-weight:600;margin-bottom:14px}
+.eyebrow b{color:var(--sky);font-weight:700}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 13px 5px 11px;margin-bottom:20px}
+.dot{width:8px;height:8px;border-radius:50%;background:#ff4d5e;box-shadow:0 0 0 0 rgba(255,77,94,.7);animation:pulse 1.8s infinite}
+.badge.od .dot{background:var(--green);animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,77,94,0)}100%{box-shadow:0 0 0 0 rgba(255,77,94,0)}}
+h1{font-size:clamp(32px,4.2vw,52px);line-height:1.08;font-weight:600;letter-spacing:-.02em;margin-bottom:18px}
+.lead{font-size:17px;color:rgba(255,255,255,.86);max-width:60ch;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{font-size:14px;border:1px solid rgba(255,255,255,.22);border-radius:4px;padding:5px 11px;background:rgba(255,255,255,.05)}
+.local{font-size:13.5px;color:rgba(255,255,255,.66);margin-bottom:6px}
+.sub{font-size:14px;color:var(--sky);margin-bottom:24px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:#fff;background:linear-gradient(#4886d1,#30689d);border:2px solid var(--blueb);border-radius:4px;padding:9px 16px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh-md)}
+.btn.ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.3)}
+.btn.green{background:var(--green);border-color:#7fa53a;color:#fff}
+.side{display:flex;flex-direction:column;gap:18px}
+.count{background:rgba(7,22,51,.55);border:1px solid rgba(255,255,255,.12);border-radius:6px;padding:24px}
+.count .mono{color:rgba(255,255,255,.6);margin-bottom:12px;display:block}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
+.cd div{background:rgba(255,255,255,.06);border-radius:4px;padding:12px 4px}
+.cd b{display:block;font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.cd small{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:rgba(255,255,255,.55)}
+.livemsg{display:none;font-size:22px;font-weight:600}
+.helix{display:flex;align-items:center;gap:14px;padding:18px 22px;border-left:3px solid var(--sky);background:rgba(255,255,255,.04)}
+.helix strong{font-size:22px;letter-spacing:.06em;font-weight:800}
+.helix span{font-size:13px;color:rgba(255,255,255,.7);line-height:1.4}
+.embed-sec{position:relative;z-index:2;padding:6px 0 84px}
+#sequel_root{min-height:520px;border-radius:6px;overflow:hidden}
+
+/* stat band */
+.stat{background:#fff;padding:110px 0 90px}
+.stat-grid{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:end}
+.big{font-size:clamp(96px,14vw,184px);line-height:.85;font-weight:800;letter-spacing:-.045em;color:var(--navy)}
+.big sup{font-size:.4em;color:var(--blue);vertical-align:top;position:relative;top:.15em}
+.turn{font-size:clamp(21px,2.2vw,28px);line-height:1.35;max-width:30ch;color:var(--navy);font-weight:500}
+.turn em{font-style:normal;color:var(--link)}
+.src{margin-top:14px;color:var(--muted)}
+
+/* lede */
+.lede{background:#f7f7f7;padding:96px 0}
+.lede-grid{display:grid;grid-template-columns:220px minmax(0,66ch);gap:56px}
+.side-label{position:sticky;top:150px;align-self:start;color:var(--link)}
+.lede h2{font-size:clamp(28px,3vw,40px);line-height:1.15;color:var(--navy);font-weight:700;letter-spacing:-.02em;margin-bottom:22px}
+.lede p{font-size:18px;color:#3a4048;margin-bottom:18px}
+
+/* mechanism: registration -> on-demand -> salesforce */
+.mech{background:var(--navy2);color:#fff;padding:100px 0 110px;position:relative;overflow:hidden}
+.mech h2{font-size:clamp(28px,3vw,42px);font-weight:700;letter-spacing:-.02em;max-width:22ch;line-height:1.15}
+.mech .intro{color:rgba(255,255,255,.72);max-width:62ch;margin:16px 0 56px;font-size:17px}
+.flow{display:grid;grid-template-columns:1fr 46px 1fr 46px 1fr 46px 1.25fr;align-items:center}
+.node{border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:20px;background:rgba(255,255,255,.03);min-height:150px}
+.node .mono{color:var(--sky);display:block;margin-bottom:10px}
+.node b{display:block;font-size:17px;margin-bottom:6px}
+.node p{font-size:14px;color:rgba(255,255,255,.66);line-height:1.5}
+.dashes{height:2px;margin:0 6px;background-image:linear-gradient(90deg,var(--sky) 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march 900ms linear infinite}
+@keyframes march{to{background-position:12px 0}}
+.sf{background:#fff;color:#181818;border-radius:6px;padding:0;overflow:hidden;box-shadow:var(--sh-lg);min-height:150px}
+.sf-h{background:#0176d3;color:#fff;font-size:13px;font-weight:600;padding:9px 14px;display:flex;justify-content:space-between}
+.sf-b{padding:12px 14px;font-size:13px}
+.sf-row{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid #eef0f3}
+.sf-row:last-child{border:0}
+.sf-row i{flex:none;width:8px;height:8px;border-radius:50%;margin-top:6px;background:#0176d3}
+.sf-row.hot i{background:#e8743b}
+.sf-row small{display:block;color:#706e6b;font-size:11.5px}
+.note{margin-top:22px;color:rgba(255,255,255,.45)}
+
+/* learn rows */
+.learn{padding:100px 0}
+.learn h2{font-size:clamp(28px,3vw,40px);color:var(--navy);font-weight:700;letter-spacing:-.02em;margin-bottom:36px}
+.row{display:grid;grid-template-columns:64px 1fr 1.15fr;gap:28px;padding:34px 18px 34px 10px;border-top:1px solid var(--line);position:relative;transition:background .35s var(--ease)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--navy);transition:width .5s var(--ease)}
+.row:hover{background:#fafbfc}.row:hover::before{width:100%}
+.row .mono{color:var(--link);padding-top:6px}
+.row h3{font-size:22px;color:var(--navy);font-weight:600;line-height:1.3}
+.row p{color:#4a525c;font-size:16.5px}
+
+/* library */
+.lib{background:#f7f7f7;padding:90px 0}
+.lib-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.lib h2{font-size:clamp(26px,2.6vw,36px);color:var(--navy);font-weight:700;letter-spacing:-.02em}
+.lib-list{border-top:2px solid var(--navy)}
+.lib-item{display:grid;grid-template-columns:130px 1fr auto;gap:24px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line);transition:padding .3s var(--ease)}
+.lib-item:hover{padding-left:12px}
+.lib-item .mono{color:var(--muted)}
+.lib-item b{font-weight:600;color:var(--navy);font-size:17px}
+.lib-item a{color:var(--link);font-weight:600;font-size:14px;white-space:nowrap}
+
+/* speakers */
+.spk{padding:96px 0}
+.spk h2{font-size:clamp(26px,2.6vw,36px);color:var(--navy);font-weight:700;letter-spacing:-.02em;margin-bottom:32px}
+.spk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;max-width:900px}
+.person{display:flex;gap:20px;align-items:center}
+.ph{width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--blue));display:grid;place-items:center;color:#fff;font-weight:700;font-size:26px;flex:none}
+.person b{display:block;font-size:19px;color:var(--navy)}
+.person span{color:var(--muted);font-size:15px}
+
+/* cta */
+.cta{background:linear-gradient(100deg,#30689d,#4886d1);color:#fff;padding:84px 0}
+.cta-in{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.cta h2{font-size:clamp(28px,3.2vw,44px);font-weight:700;letter-spacing:-.02em;line-height:1.1;max-width:20ch}
+.cta .btn{background:#fff;color:var(--navy);border-color:#fff;font-size:16px;padding:12px 22px}
+
+/* footer */
+footer{background:var(--navy);color:#fff}
+.news{text-align:center;padding:46px 0 34px}
+.news h3{font-size:28px;font-weight:500;margin-bottom:16px}
+.news form{display:flex;justify-content:center;gap:16px}
+.news input{width:210px;height:32px;border:1px solid #ccc;border-radius:2px;padding:0 10px;font:inherit;font-size:14px}
+.news button{background:var(--green);color:#fff;border:0;border-radius:3px;padding:0 30px;font:inherit;font-weight:600;font-size:14px;height:32px}
+.fcols{display:grid;grid-template-columns:repeat(5,1fr);gap:32px;padding:30px 0 50px}
+.fcols h4{font-size:19px;font-weight:600;text-transform:uppercase;margin-bottom:12px;line-height:1.3}
+.fcols ul{list-style:none}
+.fcols li{font-size:15px;line-height:1.9}
+.fcols li a:hover{text-decoration:underline}
+.fcols hr{width:100px;border:0;border-top:1px solid rgba(255,255,255,.35);margin:30px 0}
+.fbrand .fl{font-size:28px;font-weight:500;letter-spacing:-.02em;margin-bottom:4px}
+.fbrand .ct{font-size:14px;font-weight:700;margin-bottom:12px}
+.soc{display:flex;gap:12px;margin-bottom:40px}
+.soc svg{width:20px;height:20px;fill:var(--sky)}
+.fbrand .cc{font-size:18px;font-weight:500}
+.fbrand .em{color:var(--sky);font-size:18px}
+.legal{border-top:1px solid rgba(255,255,255,.12);padding:18px 0 26px;font-size:13px;color:rgba(255,255,255,.75);display:flex;gap:22px;flex-wrap:wrap}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}.stagger.in>*:nth-child(3){transition-delay:.16s}.stagger.in>*:nth-child(4){transition-delay:.24s}.stagger.in>*:nth-child(5){transition-delay:.32s}.stagger.in>*:nth-child(6){transition-delay:.4s}.stagger.in>*:nth-child(7){transition-delay:.48s}
+
+@media (max-width:1100px){.utils{gap:22px}.navbar ul{overflow-x:auto;gap:28px;justify-content:flex-start}.navbar a{white-space:nowrap;font-size:14px}
+ .hero-grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.dashes{height:28px;width:2px;margin:6px auto;background-image:linear-gradient(180deg,var(--sky) 55%,transparent 0);background-size:2px 12px;background-repeat:repeat-y}
+ .fcols{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.wrap{padding:0 18px}.search{display:none}.top{gap:14px;height:64px}.utils{gap:14px}.utils a{font-size:9px}.utils svg{width:22px;height:20px}.utils a:nth-child(3),.utils a:nth-child(4){display:none}
+ .logo img{height:36px}.glass{padding:26px 22px}.cd b{font-size:26px}.hero{padding:36px 0 28px}
+ .stat-grid,.lede-grid{grid-template-columns:1fr;gap:24px}.side-label{position:static}
+ .row{grid-template-columns:44px 1fr;gap:12px}.row p{grid-column:2}
+ .lib-item{grid-template-columns:1fr;gap:4px}.spk-grid{grid-template-columns:1fr}.fcols{grid-template-columns:1fr}.lib-head{flex-direction:column;align-items:start}
+ .announce{font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.stagger>*{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="announce" id="announce">CNXN Helix live webinar: <b>Monetization of AI</b> <span id="ann-date"></span><a href="#watch">Save your seat</a></div>
+
+<header id="hdr">
+  <div class="wrap top">
+    <a class="logo" href="https://www.connection.com/" target="_blank" rel="noopener" aria-label="Connection home">
+      <img src="https://www.connection.com/media/0cxfdsop/connection-we-solve-it-logo.png" alt="Connection, we solve IT" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <span class="wm"><span class="c">Connection<sup style="font-size:9px">&reg;</sup></span><span class="t">we solve IT&trade;</span></span>
+    </a>
+    <div class="search"><span>Search</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg></div>
+    <nav class="utils" aria-label="Account">
+      <a href="https://www.connection.com/" target="_blank" rel="noopener"><svg viewBox="0 0 28 26"><circle cx="12" cy="7" r="5.5" fill="#111"/><path d="M2 25c0-6 4.5-9.5 10-9.5S22 19 22 25z" fill="#111"/><path d="M22 14v8M18 18h8" stroke="#1d8fe0" stroke-width="2.6"/></svg>SIGN IN</a>
+      <a href="https://www.connection.com/" target="_blank" rel="noopener"><svg viewBox="0 0 28 26" fill="none" stroke="#1d6fb3" stroke-width="1.6"><rect x="3" y="7" width="22" height="15" rx="1"/><path d="m3 8 11 8 11-8"/><path d="M9 4h10" stroke="#111"/></svg>CONTACT</a>
+      <a href="https://www.connection.com/" target="_blank" rel="noopener"><svg viewBox="0 0 28 26" fill="none" stroke="#1d6fb3" stroke-width="1.6"><path d="M14 25s-8-8.5-8-14a8 8 0 0 1 16 0c0 5.5-8 14-8 14z"/><text x="14" y="15" font-size="10" text-anchor="middle" fill="#111" stroke="none" font-family="Arial">?</text></svg>HELP</a>
+      <a href="https://www.connection.com/" target="_blank" rel="noopener"><svg viewBox="0 0 28 26" fill="none" stroke="#111" stroke-width="1.8"><rect x="6" y="2" width="16" height="22" rx="2"/><circle cx="12" cy="14" r="3.5" stroke="#1d6fb3"/><path d="m9 17-3 3" stroke="#1d6fb3"/></svg>TRACK</a>
+      <a href="https://www.connection.com/" target="_blank" rel="noopener"><svg viewBox="0 0 28 26"><path d="M1 3h5l3 13h15l3-10H8" fill="none" stroke="#111" stroke-width="2.2"/><path d="M8 6h19l-3 10H10z" fill="#111"/><circle cx="11" cy="22" r="2.2" fill="#111"/><circle cx="22" cy="22" r="2.2" fill="#111"/></svg>CART</a>
+    </nav>
+  </div>
+  <div class="navbar">
+    <ul class="wrap">
+      <li><a href="https://www.connection.com/" target="_blank" rel="noopener">Products</a></li>
+      <li><a href="https://www.connection.com/" target="_blank" rel="noopener">Solutions &amp; Services</a></li>
+      <li><a href="https://www.connection.com/" target="_blank" rel="noopener">Industries</a></li>
+      <li><a href="https://www.connection.com/" target="_blank" rel="noopener">Resources</a></li>
+      <li><a href="https://www.connection.com/" target="_blank" rel="noopener">Account Benefits</a></li>
+      <li><a href="https://www.connection.com/" target="_blank" rel="noopener">Deals</a></li>
+      <li><a href="https://www.connection.com/" target="_blank" rel="noopener">Blog</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="dark-wrap">
+  <div class="bokeh" aria-hidden="true">
+    <i style="left:46%;top:8%;width:260px;height:260px;background:#6b4fc7;opacity:.55"></i>
+    <i style="left:72%;top:22%;width:180px;height:180px;background:#e0a23a;opacity:.28"></i>
+    <i style="left:86%;top:4%;width:220px;height:220px;background:#3ba9e6;opacity:.35"></i>
+    <i style="left:60%;top:46%;width:140px;height:140px;background:#d9577a;opacity:.25"></i>
+    <i style="left:4%;top:30%;width:240px;height:240px;background:#2a4fa8;opacity:.45"></i>
+    <i style="left:78%;top:58%;width:200px;height:200px;background:#7d68d6;opacity:.3"></i>
+  </div>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="glass reveal">
+        <div class="eyebrow">CNXN Helix Webinar Series. <b>WE SOLVE AI.&trade;</b></div>
+        <div class="badge" id="badge"><span class="dot"></span><span class="mono" id="badge-txt">Live Webinar</span></div>
+        <h1>Monetization of AI: AI Revenue Recipes to Get Your Bottom-Line Cooking</h1>
+        <p class="lead">AI is reshaping industries and driving tangible results. Gain some of the knowledge and strategies you need to monetize AI within your organization, straight from the AI experts at the CNXN Helix&reg; Center for Applied AI and Robotics.</p>
+        <div class="chips"><span class="chip" id="chip-date"></span><span class="chip" id="chip-time"></span><span class="chip">60 minutes</span></div>
+        <div class="local" id="local"></div>
+        <div class="sub">Streaming live and on-demand on connection.com</div>
+        <div class="actions" id="actions">
+          <a class="btn" href="#watch">Register Now</a>
+          <a class="btn ghost" id="gcal" target="_blank" rel="noopener">Google Calendar</a>
+          <a class="btn ghost" id="ics" download="cnxn-helix-monetization-of-ai.ics">Outlook / iCal</a>
+        </div>
+      </div>
+      <div class="side stagger">
+        <div class="count">
+          <span class="mono" id="count-label">Starts in</span>
+          <div class="cd" id="cd"><div><b id="d">00</b><small>DAYS</small></div><div><b id="h">00</b><small>HRS</small></div><div><b id="m">00</b><small>MIN</small></div><div><b id="s">00</b><small>SEC</small></div></div>
+          <div class="livemsg" id="livemsg">We're live now. Join below.</div>
+        </div>
+        <div class="helix"><strong>CNXN HELIX</strong><span>Center for Applied AI and Robotics<br>A Connection company</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="embed-sec" id="watch">
+    <div class="wrap reveal">
+      <div id="sequel_root"></div>
+    </div>
+  </section>
+</div>
+
+<section class="stat">
+  <div class="wrap stat-grid reveal">
+    <div class="big">40<sup>+</sup></div>
+    <div>
+      <p class="turn">Years of industry-leading hardware and software expertise behind every CNXN Helix engagement. <em>Revenue from AI is the next recipe on the menu.</em></p>
+      <p class="mono src">Source: cnxnhelix.com</p>
+    </div>
+  </div>
+</section>
+
+<section class="lede">
+  <div class="wrap lede-grid">
+    <div class="mono side-label">About this session</div>
+    <div class="reveal">
+      <h2>Your front-row seat to AI innovation</h2>
+      <p>Join the AI experts from the CNXN Helix&reg; Center for Applied AI and Robotics and learn more about the technologies redefining productivity and efficiency in your industry.</p>
+      <p>Most organizations have moved past asking whether AI can help. The harder question is where it pays off. This session walks through practical ways to turn AI investment into measurable revenue, with use cases across Manufacturing, Retail, Defense, Healthcare, Legal, and Business.</p>
+      <p>Can't make it live? Register anyway. The full session stays right here on connection.com as an on-demand recording.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mech">
+  <div class="wrap">
+    <div class="mono" style="color:var(--sky);margin-bottom:14px">Registration to pipeline</div>
+    <h2 class="reveal">Every touchpoint stays on connection.com</h2>
+    <p class="intro reveal">One continuous experience for your attendee, and one continuous record for your team. Here is what the journey looks like end to end.</p>
+    <div class="flow stagger">
+      <div class="node"><span class="mono">01 &middot; Register</span><b>On this page</b><p>One-click registration, right here on connection.com. No redirect, no new tab.</p></div>
+      <div class="dashes"></div>
+      <div class="node"><span class="mono">02 &middot; Attend live</span><b>Same page, same brand</b><p>The player, Q&amp;A, polls and resources all live inside the Connection experience.</p></div>
+      <div class="dashes"></div>
+      <div class="node"><span class="mono">03 &middot; On-demand</span><b>Recording replaces live</b><p>The page flips to on-demand automatically and keeps capturing viewers for months.</p></div>
+      <div class="dashes"></div>
+      <div class="sf">
+        <div class="sf-h"><span>Salesforce &middot; Campaign Member</span><span>Example</span></div>
+        <div class="sf-b">
+          <div class="sf-row"><i></i><div>Registered: Monetization of AI<small>Source: connection.com &middot; UTM: helix-newsletter</small></div></div>
+          <div class="sf-row"><i></i><div>Attended live, 47 of 60 min<small>Status: Attended &middot; Watch time synced</small></div></div>
+          <div class="sf-row hot"><i></i><div>Asked 2 questions, answered 1 poll<small>Clicked: Book a CNXN Helix Workshop</small></div></div>
+          <div class="sf-row"><i></i><div>Returned on-demand, 12 min<small>Engagement score: 86 / 100</small></div></div>
+        </div>
+      </div>
+    </div>
+    <p class="mono note">Illustrative attendee record. Activity syncs to the contact and campaign automatically.</p>
+  </div>
+</section>
+
+<section class="learn">
+  <div class="wrap">
+    <h2 class="reveal">What you'll learn</h2>
+    <div class="stagger">
+      <div class="row"><span class="mono">01</span><h3>Where AI revenue actually comes from</h3><p>Separate the use cases that move the bottom line from the ones that only make headlines.</p></div>
+      <div class="row"><span class="mono">02</span><h3>Strategy, governance, readiness</h3><p>How the CNXN Helix approach aligns AI with your vision, keeps it compliant, and prepares your workforce to use it.</p></div>
+      <div class="row"><span class="mono">03</span><h3>The stack behind the recipe</h3><p>From data orchestration to modeling, training and inference: what it takes to run AI that delivers consistent business value.</p></div>
+      <div class="row"><span class="mono">04</span><h3>Getting started with a CNXN Helix Workshop</h3><p>How strategic workshops bring your business leaders and our AI experts together to pick the first recipe worth cooking.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="lib">
+  <div class="wrap">
+    <div class="lib-head reveal"><h2>More from CNXN Helix, on-demand</h2><span class="mono" style="color:var(--muted)">Past webinars &middot; Watch anytime</span></div>
+    <div class="lib-list stagger">
+      <div class="lib-item"><span class="mono">Security</span><b>AI Security Frameworks: Adapting to New Threats</b><a href="#watch">Watch on-demand &rarr;</a></div>
+      <div class="lib-item"><span class="mono">Education</span><b>AI Adoption in K&ndash;12: Governance, Guardrails, and Getting It Right</b><a href="#watch">Watch on-demand &rarr;</a></div>
+      <div class="lib-item"><span class="mono">Vision AI</span><b>Unlock Cross-department Impact Using Vision AI</b><a href="#watch">Watch on-demand &rarr;</a></div>
+      <div class="lib-item"><span class="mono">Security</span><b>Securing AI: Navigating Shadow Data and Emerging Threats</b><a href="#watch">Watch on-demand &rarr;</a></div>
+      <div class="lib-item"><span class="mono">Manufacturing</span><b>The Evolution and Future of AI in Manufacturing</b><a href="#watch">Watch on-demand &rarr;</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="spk">
+  <div class="wrap">
+    <h2 class="reveal">Your hosts</h2>
+    <div class="spk-grid stagger">
+      <div class="person"><div class="ph">AI</div><div><b>CNXN Helix AI Expert</b><span>Center for Applied AI and Robotics</span></div></div>
+      <div class="person"><div class="ph">AI</div><div><b>CNXN Helix AI Expert</b><span>Center for Applied AI and Robotics</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta-in reveal">
+    <h2>Save your seat for Monetization of AI</h2>
+    <a class="btn" href="#watch">Register Now</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="news"><h3>Tech At Your Fingertips Weekly</h3><form onsubmit="return false"><input placeholder="Enter Your Email" aria-label="Email"><button>Submit</button></form></div>
+    <div class="fcols">
+      <div><h4>Connection</h4><ul><li><a href="https://www.connection.com/" target="_blank" rel="noopener">About Us</a></li><li>Awards</li><li>Careers</li><li>Connection Cares</li><li>Corporate Citizenship</li><li>Investor Relations</li></ul><hr><h4>Site Help</h4><ul><li>Customer Care</li><li>Order Tracking</li><li>Site Help</li><li>Site Map</li></ul></div>
+      <div><h4>Solutions and Services</h4><ul><li>Artificial Intelligence</li><li>Cybersecurity</li><li>Digital Workspace</li><li>Modern Infrastructure</li><li>Multicloud</li><li>Supply Chain and Lifecycle</li></ul><hr><h4>Sites</h4><ul><li>Cloud MarkITplace</li><li><a href="https://www.cnxnhelix.com/" target="_blank" rel="noopener">CNXN Helix</a></li><li>MarkITplace</li></ul></div>
+      <div><h4>Industry Verticals</h4><ul><li>Federal Government</li><li>Financial Services</li><li>Healthcare</li><li>Higher Education</li><li>K-12 Education</li><li>Manufacturing</li><li>Retail</li><li>State &amp; Local</li></ul><hr><h4>Product Sourcing</h4><ul><li>Contracts</li><li>Procurement</li></ul></div>
+      <div><h4>Knowledge Center</h4><ul><li>Connected Blog</li><li>Events</li><li>TechSperience Podcasts</li></ul><hr><h4>Accounts</h4><ul><li>Account Benefits</li><li>Account Help</li><li>Sign In</li></ul></div>
+      <div class="fbrand">
+        <div class="fl">Connection</div><div class="ct">CONNECT WITH US</div>
+        <div class="soc"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM7 10v7h2.3v-7zm1.1-3.6a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zM11 10v7h2.3v-3.6c0-1 .2-1.9 1.4-1.9s1.2 1.1 1.2 2V17h2.3v-4c0-2-.4-3.2-2.7-3.2-1.1 0-1.8.6-2.1 1.1V10z"/></svg><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM17.5 2h-11A4.5 4.5 0 0 0 2 6.5v11A4.5 4.5 0 0 0 6.5 22h11a4.5 4.5 0 0 0 4.5-4.5v-11A4.5 4.5 0 0 0 17.5 2zM20 17.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-11A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5z"/></svg><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-1.6 19.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15V9l5.7 3z"/></svg></div>
+        <div class="ct">CONTACT US</div>
+        <div class="cc">Connection Customer Care</div>
+        <div>1.800.800.0014</div>
+        <div style="font-size:13px">M-F: 8:30am - 5:30pm ET</div>
+        <div class="em">CustomerService@connection.com</div>
+        <div>Public Sector Solutions</div><div>Enterprise Solutions</div><div>Global Solutions</div>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; 2026 PC Connection, Inc.</span><span>Terms &amp; Conditions</span><span>Privacy Policy</span><span>Quality Policy &amp; ISO Cert</span><span>Accessibility</span><span>Legal Notices</span><span>Cookie Preferences</span></div>
+  </div>
+</footer>
+
+<script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{ if(window.Sequel) Sequel.renderEvent({eventId:"a49d8688-11b4-4e4f-af4a-7be67c8dce7a"}); stripBorder(); });
+function stripBorder(){
+  const r=document.getElementById("sequel_root"); const c=r&&r.firstElementChild;
+  if(c&&c.shadowRoot){const st=document.createElement("style");st.textContent="iframe.sequel-iframe{border:none !important}";c.shadowRoot.appendChild(st);}
+  else setTimeout(stripBorder,200);
+}
+
+const EVENT={title:"Monetization of AI: AI Revenue Recipes to Get Your Bottom-Line Cooking",
+  start:new Date("2027-01-21T13:00:00-05:00"), mins:60,
+  url:"https://sequel-demo.github.io/webinar-on/connection-helix/",
+  desc:"A CNXN Helix webinar, live and on-demand on connection.com."};
+const end=new Date(EVENT.start.getTime()+EVENT.mins*60000);
+const z=n=>String(n).padStart(2,"0");
+const utc=d=>d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+const optsD={weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"America/New_York"};
+const optsT={hour:"numeric",minute:"2-digit",timeZone:"America/New_York"};
+document.getElementById("chip-date").textContent=EVENT.start.toLocaleDateString("en-US",optsD);
+document.getElementById("chip-time").textContent=EVENT.start.toLocaleTimeString("en-US",optsT)+" ET";
+document.getElementById("ann-date").textContent="· "+EVENT.start.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"America/New_York"})+" ·";
+try{const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;
+  if(tz&&tz!=="America/New_York"){document.getElementById("local").textContent="Your time: "+EVENT.start.toLocaleString("en-US",{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"});}}catch(e){}
+document.getElementById("gcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(EVENT.title)+"&dates="+utc(EVENT.start)+"/"+utc(end)+"&details="+encodeURIComponent(EVENT.desc+" "+EVENT.url)+"&location="+encodeURIComponent(EVENT.url);
+const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Connection//CNXN Helix//EN","BEGIN:VEVENT","UID:cnxn-helix-monetization-of-ai","DTSTAMP:"+utc(new Date()),"DTSTART:"+utc(EVENT.start),"DTEND:"+utc(end),"SUMMARY:"+EVENT.title,"DESCRIPTION:"+EVENT.desc+" "+EVENT.url,"URL:"+EVENT.url,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+document.getElementById("ics").href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+
+function tick(){
+  const now=Date.now(), diff=EVENT.start-now;
+  if(now>end){ // on-demand
+    document.getElementById("badge").classList.add("od");document.getElementById("badge-txt").textContent="On Demand";
+    document.getElementById("count-label").textContent="Recording available";document.getElementById("cd").style.display="none";
+    const l=document.getElementById("livemsg");l.style.display="block";l.textContent="Watch the recording below.";
+    document.getElementById("gcal").style.display="none";document.getElementById("ics").style.display="none";
+    document.querySelector("#actions .btn").textContent="Watch the recording";
+    document.getElementById("announce").innerHTML="CNXN Helix webinar <b>Monetization of AI</b> is now on-demand <a href='#watch'>Watch now</a>";
+    document.querySelectorAll(".cta h2").forEach(h=>h.textContent="Watch Monetization of AI on-demand");
+    return;}
+  if(diff<=0){document.getElementById("cd").style.display="none";document.getElementById("livemsg").style.display="block";document.getElementById("count-label").textContent="Live";return;}
+  const s=Math.floor(diff/1000);
+  d.textContent=z(Math.floor(s/86400));h.textContent=z(Math.floor(s%86400/3600));m.textContent=z(Math.floor(s%3600/60));document.getElementById("s").textContent=z(s%60);
+}
+const d=document.getElementById("d"),h=document.getElementById("h"),m=document.getElementById("m");
+tick();setInterval(tick,1000);
+
+const hdr=document.getElementById("hdr");
+addEventListener("scroll",()=>hdr.classList.toggle("scrolled",scrollY>8),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".reveal,.stagger").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
