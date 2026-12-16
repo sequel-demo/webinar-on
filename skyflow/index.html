@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Agents Break Data Security: Securing PII in Agentic AI Workflows | Skyflow</title>
+<meta name="description" content="Securing the flow of data across datastores, models, and agents. A live Skyflow webinar.">
+<meta property="og:title" content="Agents Break Data Security: Securing PII in Agentic AI Workflows">
+<meta property="og:description" content="Securing the flow of data across datastores, models, and agents.">
+<meta property="og:image" content="https://sequel-demo.github.io/webinar-on/skyflow/cover.jpg">
+<meta property="og:url" content="https://sequel-demo.github.io/webinar-on/skyflow/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://www.skyflow.com/5ff8d8143c5ff18447c9ef9d/691b632b2e6fd3987dfa1586_Windows%20icon%20image.ico">
+<link rel="apple-touch-icon" href="https://www.skyflow.com/5ff8d8143c5ff18447c9ef9d/69157c01728fe99052468d4f_webclip-skyflow.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1B2E;--navy:#1B1B2E;--teal:#007364;--teal2:#2FB39B;--coral:#F7866D;--cream:#FAF9F1;--line:rgba(27,27,46,.14);--ease:cubic-bezier(.16,1,.3,1);
+--sh-sm:0 1px 2px rgba(27,27,46,.06),0 2px 8px rgba(27,27,46,.05);--sh-md:0 8px 24px rgba(27,27,46,.10);--sh-lg:0 24px 60px rgba(27,27,46,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Outfit,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.mono{font-family:"DM Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+/* announce */
+.announce{background:var(--navy);color:var(--cream);font-size:14px}
+.announce .wrap{display:flex;gap:14px;align-items:center;justify-content:center;height:40px}
+.announce b{font-weight:500}.announce .sep{width:1px;height:16px;background:rgba(250,249,241,.3)}
+.announce a{color:var(--coral);font-weight:500}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);transition:box-shadow .3s var(--ease),height .3s}
+header.scrolled{box-shadow:var(--sh-md);backdrop-filter:blur(10px)}
+header .wrap{display:flex;align-items:center;height:76px;gap:24px;transition:height .3s var(--ease)}
+header.scrolled .wrap{height:66px}
+.logo{display:block;width:112px;color:var(--ink)}
+.nav{display:flex;gap:34px;margin:0 auto;font-size:16px}
+.nav a{display:flex;align-items:center;gap:7px;color:#333}
+.nav a:hover{color:var(--teal)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--coral);color:var(--ink);font-family:"DM Mono",monospace;font-size:16px;padding:11px 22px;border-radius:80px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.pill:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(247,134,109,.35)}
+header a.pill{color:var(--ink)}
+/* dark wrap */
+.dark-wrap{position:relative;overflow:hidden;background:var(--navy);color:var(--cream)}
+.dark-wrap::before{content:"";position:absolute;inset:-25% -10% auto -15%;height:85%;background:radial-gradient(circle at 30% 40%,rgba(0,115,100,.55),transparent 62%);pointer-events:none}
+.dark-wrap::after{content:"";position:absolute;inset:auto -15% -20% 20%;height:70%;background:radial-gradient(circle at 70% 60%,rgba(247,134,109,.18),transparent 62%);pointer-events:none}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(250,249,241,.07) 1.4px,transparent 1.5px);background-size:40px 40px;pointer-events:none}
+.hero{position:relative;z-index:2;padding:72px 0 40px;text-align:center}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(250,249,241,.22);border-radius:80px;padding:7px 16px 7px 12px;color:var(--cream)}
+.live-dot{width:9px;height:9px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 0 rgba(247,134,109,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(247,134,109,0)}100%{box-shadow:0 0 0 0 rgba(247,134,109,0)}}
+h1{font-weight:400;font-size:clamp(44px,7vw,88px);line-height:1.04;letter-spacing:-.02em;margin:26px auto 10px;max-width:15ch}
+.strike{position:relative;display:inline-block}
+.strike::after{content:"";position:absolute;left:-3%;right:-3%;top:56%;height:.07em;background:var(--coral);border-radius:4px;transform:scaleX(0);transform-origin:left;animation:draw 1s .5s var(--ease) forwards}
+@keyframes draw{to{transform:scaleX(1)}}
+.kicker{font-size:clamp(19px,2.2vw,24px);font-weight:300;color:rgba(250,249,241,.86);margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:14px}
+.chip{border:1px solid rgba(250,249,241,.2);background:rgba(250,249,241,.05);border-radius:10px;padding:8px 14px;font-size:15px}
+.sub{color:rgba(250,249,241,.66);font-size:15px;margin-bottom:6px}
+.local{color:rgba(250,249,241,.5);font-size:13px;min-height:20px}
+.count{display:flex;gap:14px;justify-content:center;margin:26px 0 24px}
+.count div{min-width:78px;border:1px solid rgba(250,249,241,.16);border-radius:14px;padding:12px 8px;background:rgba(27,27,46,.4)}
+.count b{display:block;font-size:34px;font-weight:400;font-variant-numeric:tabular-nums;line-height:1.1}
+.count span{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.14em;color:rgba(250,249,241,.55)}
+.live-now{font-size:20px;margin:24px 0;color:var(--coral)}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ghost{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(250,249,241,.3);color:var(--cream);font-family:"DM Mono",monospace;font-size:14px;padding:11px 18px;border-radius:80px;transition:background .3s var(--ease),transform .3s var(--ease)}
+.ghost:hover{background:rgba(250,249,241,.08);transform:translateY(-2px)}
+.embed-sec{position:relative;z-index:2;padding:10px 0 84px}
+.embed-frame{max-width:1080px;margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+#sequel_root{min-height:520px}
+/* stat band */
+.stat{background:var(--cream);padding:110px 0}
+.stat .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:end}
+.big{font-size:clamp(96px,14vw,172px);line-height:.9;letter-spacing:-.04em;font-weight:300;color:var(--teal)}
+.stat p{font-size:22px;line-height:1.45;max-width:30ch}
+.src{display:block;margin-top:16px;color:rgba(27,27,46,.55)}
+/* lede */
+.lede{padding:110px 0;background:#fff}
+.lede .wrap{display:grid;grid-template-columns:220px 1fr;gap:48px}
+.side{position:sticky;top:110px;align-self:start;color:var(--teal)}
+.lede h2{font-weight:400;font-size:clamp(30px,3.6vw,44px);line-height:1.15;letter-spacing:-.02em;max-width:22ch;margin-bottom:24px}
+.lede p{max-width:65ch;font-size:18px;color:#3a3a4c;margin-bottom:18px}
+/* mechanism */
+.mech{background:var(--navy);color:var(--cream);padding:110px 0;position:relative;overflow:hidden}
+.mech h2{font-weight:400;font-size:clamp(30px,3.6vw,44px);letter-spacing:-.02em;margin:14px 0 44px;max-width:24ch}
+.panel{border:1px solid rgba(250,249,241,.12);border-radius:22px;background:linear-gradient(180deg,rgba(250,249,241,.04),rgba(250,249,241,.01));padding:46px 36px}
+.flow{display:grid;grid-template-columns:1fr 70px 1.2fr 70px 1fr;align-items:center}
+.node{border:1px solid rgba(250,249,241,.2);border-radius:14px;padding:16px 18px;background:rgba(27,27,46,.7);font-size:15px}
+.node .mono{display:block;color:rgba(250,249,241,.55);font-size:10.5px;margin-bottom:6px}
+.stack{display:grid;gap:12px}
+.vault{border:1px solid var(--teal2);background:rgba(0,115,100,.25);border-radius:18px;padding:26px;text-align:center}
+.vault .tag{display:inline-block;color:var(--coral);margin-bottom:8px}
+.vault b{display:block;font-weight:400;font-size:22px;margin-bottom:6px}
+.vault small{color:rgba(250,249,241,.7);font-size:14px}
+.tokens{display:flex;gap:6px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.tokens span{font-family:"DM Mono",monospace;font-size:11px;padding:4px 8px;border-radius:6px;background:rgba(250,249,241,.08);color:var(--teal2)}
+.dashes{height:2px;background-image:linear-gradient(90deg,var(--teal2) 55%,transparent 0);background-size:12px 2px;background-repeat:repeat-x;animation:march .9s linear infinite;opacity:.8}
+@keyframes march{to{background-position:12px 0}}
+/* learn */
+.learn{background:var(--cream);padding:110px 0}
+.learn h2{font-weight:400;font-size:clamp(30px,3.6vw,44px);letter-spacing:-.02em;margin:12px 0 40px}
+.row{display:grid;grid-template-columns:64px 1fr 1.15fr;gap:28px;padding:34px 18px 34px 10px;border-top:1px solid var(--line);position:relative;transition:background .35s var(--ease)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--teal);transition:width .5s var(--ease)}
+.row:hover::before{width:100%}.row:hover{background:rgba(0,115,100,.04)}
+.row .n{color:var(--teal)}.row h3{font-weight:500;font-size:22px;line-height:1.3}.row p{color:#45455a;font-size:17px}
+/* cta */
+.cta{background:var(--teal);color:var(--cream);padding:96px 0;text-align:center;position:relative;overflow:hidden}
+.cta h2{font-weight:400;font-size:clamp(34px,4.6vw,58px);letter-spacing:-.02em;line-height:1.1;max-width:20ch;margin:14px auto 28px}
+/* footer */
+footer{background:var(--navy);color:rgba(250,249,241,.78);padding:80px 0 34px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:28px}
+.fgrid h4{font-family:"DM Mono",monospace;font-weight:400;font-size:12px;letter-spacing:.12em;color:var(--cream);margin-bottom:16px}
+.fgrid a{display:block;margin-bottom:9px}.fgrid a:hover{color:var(--coral)}
+.flogo{width:112px;color:var(--cream);margin-bottom:22px}
+.legal{display:flex;gap:22px;flex-wrap:wrap;border-top:1px solid rgba(250,249,241,.12);margin-top:56px;padding-top:24px;font-size:13px;color:rgba(250,249,241,.55)}
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}.stagger.in>*:nth-child(3){transition-delay:.16s}.stagger.in>*:nth-child(4){transition-delay:.24s}
+@media (max-width:900px){.nav{display:none}.stat .wrap,.lede .wrap{grid-template-columns:1fr}.side{position:static}.flow{grid-template-columns:1fr;gap:14px}.flow .dashes{width:2px;height:40px;margin:0 auto;background-image:linear-gradient(180deg,var(--teal2) 55%,transparent 0);background-size:2px 12px;background-repeat:repeat-y}.row{grid-template-columns:44px 1fr}.row p{grid-column:2}.fgrid{grid-template-columns:1fr 1fr}.announce .wrap{font-size:12.5px;gap:8px}.announce .hide-sm{display:none}}
+@media (max-width:480px){.count div{min-width:64px}.count b{font-size:26px}.wrap{padding:0 20px}header .pill{padding:9px 16px;font-size:14px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.stagger>*{opacity:1;transform:none}.strike::after{transform:none}}
+</style>
+</head>
+<body>
+<div class="announce"><div class="wrap"><span class="hide-sm"><b>Live webinar</b></span><span class="sep hide-sm"></span><span>Agents Break Data Security, January 6</span><a href="#register">Save your seat</a></div></div>
+<header id="top"><div class="wrap">
+<a class="logo" href="https://www.skyflow.com/" target="_blank" aria-label="Skyflow home"><svg viewBox="0 0 120 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M19.7999 26.8365L26.815 16.4394C27.1239 15.981 27.6403 15.7064 28.1932 15.7064H31.5341L26.9957 22.798C26.9041 22.9411 26.8957 23.122 26.9741 23.2728L32.4398 33.8106H29.2824C28.6687 33.8106 28.1045 33.4681 27.8152 32.926L24.3973 26.517C24.3135 26.3594 24.0921 26.3477 23.9916 26.4952L19.0082 33.8106H15.9375L15.9375 6.3999L19.474 6.3999L19.474 26.737C19.474 26.9128 19.7016 26.9823 19.7999 26.8365Z" fill="currentColor"/>
+<path d="M37.0913 42.1038H33.0496L38.9401 30.6339C39.0097 30.4981 39.0101 30.3368 38.9406 30.2006L31.5341 15.7064L34.4609 15.7062C35.0791 15.7062 35.6468 16.0501 35.9333 16.5981L40.9188 26.1179C41.0092 26.2909 41.258 26.2871 41.343 26.1113L45.9189 16.6454C46.1963 16.0714 46.778 15.7062 47.4154 15.7062L50.3445 15.7062L37.0913 42.1038Z" fill="currentColor"/>
+<path d="M56.6651 9.54138L62.4158 9.54138V6.40019L56.4652 6.40019C52.6756 6.46105 50.3455 9.25439 50.3455 13.0702L50.3455 33.8109H53.8823L53.8823 18.7351H58.733L60.2096 15.7065H53.8823V12.8918C53.8823 10.9468 54.923 9.59803 56.6651 9.54138Z" fill="currentColor"/>
+<path d="M7.65412 23.0599C4.91041 22.4115 3.86498 22.0507 3.86498 20.5711C3.86498 19.0919 5.16275 18.4781 7.18829 18.4781C8.99122 18.4781 10.3545 19.0961 11.4346 19.8707L12.8515 17.0486C11.4421 16.0406 9.40906 15.3369 7.18361 15.3369C2.95907 15.3369 0.324209 17.3557 0.324209 20.7846C0.324209 23.6341 2.12713 25.1135 6.35214 26.0836C9.13073 26.732 10.215 27.2715 10.215 28.7512C10.215 30.2994 8.73419 31.022 6.56961 31.022C4.50965 31.022 2.78491 30.3652 1.46959 29.3078L0 32.2348C1.62408 33.4111 3.98413 34.159 6.53028 34.159C10.9688 34.159 13.7867 31.9575 13.7867 28.5333C13.7907 25.801 11.8791 24.0695 7.65412 23.0599Z" fill="currentColor"/>
+<path d="M71.8394 30.8286H70.7573C68.9424 30.8286 67.6294 29.4487 67.6294 27.4519V6.40038H64.0699V27.2724C64.0699 31.0873 66.1132 33.9202 70.2556 33.9824L71.8394 30.8286Z" fill="currentColor"/>
+<path d="M120 15.7066L114.431 15.7066C113.795 15.7066 113.216 16.0661 112.937 16.6373L108.157 26.4382C108.071 26.6166 107.817 26.6166 107.73 26.4382L102.887 16.4858C102.736 16.1733 102.291 16.1733 102.139 16.4858L97.2954 26.4382C97.2087 26.6166 96.955 26.6166 96.8684 26.4382L92.0893 16.6373C91.8105 16.0661 91.2304 15.7066 90.5951 15.7066H87.7042L96.6046 33.6073C96.7593 33.9107 97.1921 33.9132 97.3504 33.6115L102.263 23.8019C102.351 23.6261 102.603 23.6273 102.689 23.8045L107.47 33.6078C107.625 33.9111 108.058 33.9137 108.216 33.612L115.32 19.6003C115.603 19.0591 116.008 18.5907 116.503 18.2323L120 15.7066Z" fill="currentColor"/>
+<path d="M80.2436 31.0162C83.5657 31.0162 85.4106 28.802 85.4106 24.7413C85.4106 20.6811 83.5657 18.4666 80.2436 18.4666C76.9214 18.4666 75.0761 20.6811 75.0761 24.7413C75.0761 28.802 76.9214 31.0162 80.2436 31.0162ZM80.2436 15.3238C85.6769 15.3238 88.9366 18.9463 88.9366 24.7413C88.9366 30.537 85.6769 34.159 80.2436 34.159C74.8102 34.159 71.5504 30.537 71.5504 24.7413C71.5504 18.9463 74.8102 15.3238 80.2436 15.3238Z" fill="currentColor"/></svg></a>
+<nav class="nav"><a href="https://www.skyflow.com/" target="_blank">Products <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></a><a href="https://www.skyflow.com/" target="_blank">Solutions <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></a><a href="https://www.skyflow.com/company" target="_blank">Company <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></a><a href="https://www.skyflow.com/resources" target="_blank">Resources <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></a></nav>
+<a class="pill" href="https://www.skyflow.com/get-demo" target="_blank">Get Demo</a>
+</div></header>
+
+<div class="dark-wrap" id="register"><div class="dots"></div>
+<section class="hero"><div class="wrap">
+<div class="badge mono reveal"><span class="live-dot"></span><span id="badgeText">Live Webinar</span></div>
+<h1 class="reveal">Agents <span class="strike">break</span> data security.</h1>
+<p class="kicker reveal">Securing PII in agentic AI workflows</p>
+<div class="chips reveal"><span class="chip" id="chipDate">Wednesday, January 6, 2027</span><span class="chip">11:00 AM PT</span><span class="chip">60 minutes</span></div>
+<p class="sub reveal">Streaming live and on-demand on skyflow.com</p>
+<p class="local reveal" id="localTime"></p>
+<div class="count reveal" id="count"><div><b id="cd-d">00</b><span>DAYS</span></div><div><b id="cd-h">00</b><span>HOURS</span></div><div><b id="cd-m">00</b><span>MIN</span></div><div><b id="cd-s">00</b><span>SEC</span></div></div>
+<div class="actions reveal" id="actions"><a class="pill" href="#player">Register free</a><a class="ghost" id="gcal" target="_blank" rel="noopener">Google Calendar</a><a class="ghost" id="ics" download="skyflow-webinar.ics">Add to iCal</a></div>
+</div></section>
+<section class="embed-sec" id="player"><div class="wrap"><div class="embed-frame"><div id="sequel_root"></div></div></div></section>
+</div>
+
+<section class="stat"><div class="wrap">
+<div class="big reveal">1,000+</div>
+<div class="reveal"><p>Radisson Hotel Group protects guest data across more than 1,000 properties with Skyflow, with zero downtime. Agents are next.</p><span class="mono src">Source: Skyflow, Radisson Hotel Group announcement</span></div>
+</div></section>
+
+<section class="lede"><div class="wrap">
+<div class="side mono">About the session</div>
+<div class="reveal">
+<h2>Agents don&rsquo;t follow known routes. Your data security can&rsquo;t either.</h2>
+<p>Ask an agent to book a family trip and it might pull a passport number, a credit card and a birthdate, send them to a model, write them into logs, then pass them to a payment API. The next request may take a different route entirely.</p>
+<p>Yes-or-no access rules were built for systems with predictable paths. In this session, Skyflow&rsquo;s team walks through how enterprises invert the problem: protect the sensitive data itself, at runtime, across datastores, models and agents, so AI projects can move past the POC without exposing customer PII.</p>
+</div>
+</div></section>
+
+<section class="mech"><div class="wrap">
+<span class="mono" style="color:var(--teal2)">Runtime AI data control</span>
+<h2 class="reveal">Securing the flow of data across datastores, models, and agents.</h2>
+<div class="panel reveal"><div class="flow">
+<div class="stack"><div class="node"><span class="mono">Agent</span>Customer service agent</div><div class="node"><span class="mono">Datastore</span>CRM, payments, EHR</div></div>
+<div class="dashes"></div>
+<div class="vault"><span class="mono tag">Skyflow</span><b>Sensitive data, governed at runtime</b><small>PII is tokenized before it moves and revealed only to who should see it.</small><div class="tokens"><span>tok_9f2a&hellip;</span><span>name: ****</span><span>card: ****4417</span></div></div>
+<div class="dashes"></div>
+<div class="stack"><div class="node"><span class="mono">MCP</span>Tools and other agents</div><div class="node"><span class="mono">Model</span>LLMs, logs, analytics</div></div>
+</div></div>
+</div></section>
+
+<section class="learn"><div class="wrap">
+<span class="mono" style="color:var(--teal)">What you&rsquo;ll learn</span>
+<h2 class="reveal">Four things to take back to your team</h2>
+<div class="stagger">
+<div class="row"><span class="mono n">01</span><h3>Why agents break traditional data security</h3><p>Where sensitive data leaks across tool calls, MCP servers, prompts and logs once agents act on their own.</p></div>
+<div class="row"><span class="mono n">02</span><h3>Protect the data, not every path</h3><p>How runtime data control keeps PII protected whichever route an agent takes.</p></div>
+<div class="row"><span class="mono n">03</span><h3>Keep models useful with protected data</h3><p>How tokenization with referential integrity lets LLMs and analytics work without seeing raw PII.</p></div>
+<div class="row"><span class="mono n">04</span><h3>From POC to production</h3><p>The architecture patterns enterprises use to satisfy compliance and scale agentic AI with confidence.</p></div>
+</div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+<span class="mono">January 6 &middot; 11:00 AM PT &middot; Live on skyflow.com</span>
+<h2 class="reveal">Scale AI without exposing your customers&rsquo; data.</h2>
+<a class="pill" href="#player">Save your seat</a>
+</div></section>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><div class="flogo"><svg viewBox="0 0 120 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M19.7999 26.8365L26.815 16.4394C27.1239 15.981 27.6403 15.7064 28.1932 15.7064H31.5341L26.9957 22.798C26.9041 22.9411 26.8957 23.122 26.9741 23.2728L32.4398 33.8106H29.2824C28.6687 33.8106 28.1045 33.4681 27.8152 32.926L24.3973 26.517C24.3135 26.3594 24.0921 26.3477 23.9916 26.4952L19.0082 33.8106H15.9375L15.9375 6.3999L19.474 6.3999L19.474 26.737C19.474 26.9128 19.7016 26.9823 19.7999 26.8365Z" fill="currentColor"/>
+<path d="M37.0913 42.1038H33.0496L38.9401 30.6339C39.0097 30.4981 39.0101 30.3368 38.9406 30.2006L31.5341 15.7064L34.4609 15.7062C35.0791 15.7062 35.6468 16.0501 35.9333 16.5981L40.9188 26.1179C41.0092 26.2909 41.258 26.2871 41.343 26.1113L45.9189 16.6454C46.1963 16.0714 46.778 15.7062 47.4154 15.7062L50.3445 15.7062L37.0913 42.1038Z" fill="currentColor"/>
+<path d="M56.6651 9.54138L62.4158 9.54138V6.40019L56.4652 6.40019C52.6756 6.46105 50.3455 9.25439 50.3455 13.0702L50.3455 33.8109H53.8823L53.8823 18.7351H58.733L60.2096 15.7065H53.8823V12.8918C53.8823 10.9468 54.923 9.59803 56.6651 9.54138Z" fill="currentColor"/>
+<path d="M7.65412 23.0599C4.91041 22.4115 3.86498 22.0507 3.86498 20.5711C3.86498 19.0919 5.16275 18.4781 7.18829 18.4781C8.99122 18.4781 10.3545 19.0961 11.4346 19.8707L12.8515 17.0486C11.4421 16.0406 9.40906 15.3369 7.18361 15.3369C2.95907 15.3369 0.324209 17.3557 0.324209 20.7846C0.324209 23.6341 2.12713 25.1135 6.35214 26.0836C9.13073 26.732 10.215 27.2715 10.215 28.7512C10.215 30.2994 8.73419 31.022 6.56961 31.022C4.50965 31.022 2.78491 30.3652 1.46959 29.3078L0 32.2348C1.62408 33.4111 3.98413 34.159 6.53028 34.159C10.9688 34.159 13.7867 31.9575 13.7867 28.5333C13.7907 25.801 11.8791 24.0695 7.65412 23.0599Z" fill="currentColor"/>
+<path d="M71.8394 30.8286H70.7573C68.9424 30.8286 67.6294 29.4487 67.6294 27.4519V6.40038H64.0699V27.2724C64.0699 31.0873 66.1132 33.9202 70.2556 33.9824L71.8394 30.8286Z" fill="currentColor"/>
+<path d="M120 15.7066L114.431 15.7066C113.795 15.7066 113.216 16.0661 112.937 16.6373L108.157 26.4382C108.071 26.6166 107.817 26.6166 107.73 26.4382L102.887 16.4858C102.736 16.1733 102.291 16.1733 102.139 16.4858L97.2954 26.4382C97.2087 26.6166 96.955 26.6166 96.8684 26.4382L92.0893 16.6373C91.8105 16.0661 91.2304 15.7066 90.5951 15.7066H87.7042L96.6046 33.6073C96.7593 33.9107 97.1921 33.9132 97.3504 33.6115L102.263 23.8019C102.351 23.6261 102.603 23.6273 102.689 23.8045L107.47 33.6078C107.625 33.9111 108.058 33.9137 108.216 33.612L115.32 19.6003C115.603 19.0591 116.008 18.5907 116.503 18.2323L120 15.7066Z" fill="currentColor"/>
+<path d="M80.2436 31.0162C83.5657 31.0162 85.4106 28.802 85.4106 24.7413C85.4106 20.6811 83.5657 18.4666 80.2436 18.4666C76.9214 18.4666 75.0761 20.6811 75.0761 24.7413C75.0761 28.802 76.9214 31.0162 80.2436 31.0162ZM80.2436 15.3238C85.6769 15.3238 88.9366 18.9463 88.9366 24.7413C88.9366 30.537 85.6769 34.159 80.2436 34.159C74.8102 34.159 71.5504 30.537 71.5504 24.7413C71.5504 18.9463 74.8102 15.3238 80.2436 15.3238Z" fill="currentColor"/></svg></div><a class="pill" href="https://www.skyflow.com/get-demo" target="_blank" style="color:var(--ink);display:inline-flex">Get Demo</a></div>
+<div><h4>PRODUCTS</h4><a href="https://www.skyflow.com/" target="_blank">PII</a><a href="https://www.skyflow.com/product/skyflow-for-agents" target="_blank">Agents &amp; AI Security</a><a href="https://www.skyflow.com/product/skyflow-for-healthcare" target="_blank">Healthcare</a><a href="https://www.skyflow.com/product/skyflow-for-payments" target="_blank">Payments</a><a href="https://www.skyflow.com/" target="_blank">Data Residency</a></div>
+<div><h4>COMPANY</h4><a href="https://www.skyflow.com/company" target="_blank">About Us</a><a href="https://www.skyflow.com/press" target="_blank">News</a><a href="https://www.skyflow.com/careers" target="_blank">Careers</a><a href="https://www.skyflow.com/customers" target="_blank">Customers</a><a href="https://www.skyflow.com/partners" target="_blank">Partners</a><a href="https://www.skyflow.com/security" target="_blank">Security</a></div>
+<div><h4>RESOURCES</h4><a href="https://www.skyflow.com/resources" target="_blank">Resource Library</a><a href="https://docs.skyflow.com/" target="_blank">Docs</a><a href="https://www.skyflow.com/blog" target="_blank">Blogs</a><a href="https://www.skyflow.com/events" target="_blank">Events</a><a href="https://www.skyflow.com/podcast" target="_blank">Partially Redacted</a><a href="https://www.youtube.com/@SkyflowAPI" target="_blank">YouTube</a></div>
+<div><h4>SKYFLOW FOR</h4><a href="https://www.skyflow.com/partners/aws" target="_blank">AWS</a><a href="https://www.skyflow.com/solutions/by-use-case/skyflow-for-google-bigquery" target="_blank">Google Cloud</a><a href="https://www.skyflow.com/solutions/by-use-case/skyflow-for-snowflake" target="_blank">Snowflake</a><a href="https://www.skyflow.com/solutions/skyflow-for-glean" target="_blank">Glean</a><a href="https://www.skyflow.com/solutions/by-use-case/skyflow-for-hubspot" target="_blank">HubSpot</a></div>
+</div>
+<div class="legal"><span>&copy; 2026 Skyflow, Inc. All rights reserved.</span><a href="https://www.skyflow.com/terms-of-service" target="_blank">Terms of Service</a><a href="https://www.skyflow.com/privacy" target="_blank">Privacy Policy</a><a href="https://www.skyflow.com/cookie-policy" target="_blank">Cookie Policy</a></div>
+</div></footer>
+
+<script src="https://prod-assets.sequelvideo.com/uploads/toolkit/sequel.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{Sequel.renderEvent({eventId:"583c280a-90e7-409f-8250-ff45a00f6446"})});
+(function stripBorder(){const r=document.getElementById("sequel_root");const c=r&&r.firstElementChild;if(c&&c.shadowRoot){const st=document.createElement("style");st.textContent="iframe.sequel-iframe{border:none !important}";c.shadowRoot.appendChild(st)}else{setTimeout(stripBorder,200)}})();
+const EVENT={title:"Agents Break Data Security: Securing PII in Agentic AI Workflows",start:new Date("2027-01-06T11:00:00-08:00"),end:new Date("2027-01-06T12:00:00-08:00"),url:"https://sequel-demo.github.io/webinar-on/skyflow/",details:"Live on skyflow.com. Securing the flow of data across datastores, models, and agents."};
+const z=d=>d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+document.getElementById("gcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(EVENT.title)+"&dates="+z(EVENT.start)+"/"+z(EVENT.end)+"&details="+encodeURIComponent(EVENT.details+" "+EVENT.url)+"&location="+encodeURIComponent(EVENT.url);
+const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Skyflow//Webinar//EN","BEGIN:VEVENT","UID:skyflow-agents-20270106@skyflow.com","DTSTAMP:"+z(new Date()),"DTSTART:"+z(EVENT.start),"DTEND:"+z(EVENT.end),"SUMMARY:"+EVENT.title,"DESCRIPTION:"+EVENT.details,"URL:"+EVENT.url,"LOCATION:"+EVENT.url,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+document.getElementById("ics").href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+try{const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;if(!/Los_Angeles|Vancouver|Tijuana/.test(tz)){document.getElementById("localTime").textContent="That's "+EVENT.start.toLocaleString([], {weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"})+" where you are"}}catch(e){}
+const pad=n=>String(n).padStart(2,"0");
+function tick(){const now=Date.now(),s=EVENT.start.getTime(),e=EVENT.end.getTime();
+if(now>=e){document.getElementById("badgeText").textContent="On Demand";document.getElementById("count").outerHTML='<p class="live-now">Watch the recording below</p>';document.getElementById("gcal").style.display="none";document.getElementById("ics").style.display="none";return}
+if(now>=s){const c=document.getElementById("count");if(c)c.outerHTML='<p class="live-now">We\u2019re live now. Join below.</p>';setTimeout(tick,30000);return}
+let d=Math.floor((s-now)/1000);document.getElementById("cd-d").textContent=pad(Math.floor(d/86400));d%=86400;document.getElementById("cd-h").textContent=pad(Math.floor(d/3600));d%=3600;document.getElementById("cd-m").textContent=pad(Math.floor(d/60));document.getElementById("cd-s").textContent=pad(d%60);setTimeout(tick,1000)}
+tick();
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.15});
+document.querySelectorAll(".reveal,.stagger").forEach(el=>io.observe(el));
+const hd=document.querySelector("header");addEventListener("scroll",()=>hd.classList.toggle("scrolled",scrollY>8),{passive:true});
+</script>
+</body>
+</html>
